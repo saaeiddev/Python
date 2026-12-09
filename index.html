@@ -1,28 +1,430 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080d18"><meta name="description" content="Amir Saeid Dehghan — Python project archive, interactive code library.">
-<title>Python Lab — Amir Saeid Dehghan</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d19">
+<meta name="description" content="Explore the Python coursework archive of Amir Saeid Dehghan — interactive 3D, categorized source code and learning projects.">
+<title>Python Universe — Amir Saeid Dehghan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
 <style>
-:root{--bg:#080d18;--panel:#101a2b;--line:#1b3045;--cyan:#35d9ff;--blue:#357bff;--yellow:#ffe873;--muted:#8ca2bb;--text:#eaf5ff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#173354 0,transparent 45%),var(--bg);color:var(--text);font-family:'Space Grotesk',sans-serif;min-height:100vh;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:linear-gradient(#25415c 1px,transparent 1px),linear-gradient(90deg,#25415c 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 80%)}.wrap{width:min(1180px,92%);margin:auto;position:relative}.top{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #20354b}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.08em}.brand svg{width:34px;filter:drop-shadow(0 0 10px #39cfff88)}.brand span{font-size:14px}.top small{color:var(--muted);font:11px 'DM Mono';letter-spacing:.12em}.hero{min-height:440px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:25px;padding:42px 0 26px}.eyebrow{color:var(--cyan);font:11px 'DM Mono';letter-spacing:.22em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.06em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 28px #35d9ff55}.hero p{color:#9db2c8;line-height:1.7;max-width:540px}.stats{display:flex;gap:26px;margin-top:28px}.stat b{display:block;font-size:25px;color:white}.stat span{font:10px 'DM Mono';color:var(--muted);letter-spacing:.12em}.orbital{height:350px;display:grid;place-items:center;position:relative;perspective:900px}.orbit{position:absolute;border:1px solid #35d9ff55;border-radius:50%;transform:rotateX(68deg);box-shadow:0 0 22px #168cba22;animation:spin 20s linear infinite}.o1{width:290px;height:290px}.o2{width:360px;height:360px;transform:rotateX(68deg) rotateZ(65deg);animation-duration:27s;border-color:#397dff66}.o3{width:225px;height:225px;transform:rotateX(68deg) rotateZ(-42deg);animation-duration:15s;border-color:#ffe87355}.core{width:150px;height:150px;display:grid;place-items:center;background:linear-gradient(145deg,#173958,#0b1728);border:1px solid #48dfff88;border-radius:32px;box-shadow:0 0 35px #22c8ff44,inset 0 0 35px #2b9fff22;transform:rotateY(-12deg) rotateX(8deg);animation:float 5s ease-in-out infinite}.core svg{width:94px;filter:drop-shadow(0 0 15px #ffd94b88)}.sat{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}.s1{top:44px;left:50%}.s2{bottom:40px;right:16% ;background:var(--yellow);box-shadow:0 0 18px var(--yellow)}@keyframes spin{to{rotate:360deg}}@keyframes float{50%{translate:0 -12px;transform:rotateY(12deg) rotateX(-4deg)}}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:30px 0 18px}.sectionhead h2{font-size:24px;margin:0}.sectionhead p{color:var(--muted);font-size:12px;margin:6px 0 0}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.search{flex:1;min-width:220px;background:#0d1726;border:1px solid var(--line);border-radius:12px;color:white;padding:13px 15px;font:13px 'DM Mono';outline:none}.search:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #35d9ff18}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:#0d1726;color:#a9bfd3;padding:10px 13px;border-radius:999px;font:11px 'DM Mono';cursor:pointer;transition:.2s}.filter:hover,.filter.active{color:#06111d;background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 18px #35d9ff33}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:18px 0 65px}.card{background:linear-gradient(145deg,#111f32,#0c1523);border:1px solid #1c344b;border-radius:16px;padding:18px;min-height:150px;cursor:pointer;transition:.22s;position:relative;overflow:hidden}.card:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-55px;top:-55px;background:#25cfff0c;filter:blur(8px)}.card:hover{transform:translateY(-4px);border-color:#35d9ff88;box-shadow:0 12px 34px #0007,0 0 22px #35d9ff12}.cardtop{display:flex;justify-content:space-between;align-items:center}.tag{font:9px 'DM Mono';color:var(--cyan);letter-spacing:.08em;text-transform:uppercase}.num{font:10px 'DM Mono';color:#647e99}.card h3{font-size:16px;margin:19px 0 7px;overflow-wrap:anywhere}.card p{font-size:11px;line-height:1.5;color:var(--muted);margin:0}.empty{grid-column:1/-1;text-align:center;padding:45px;color:var(--muted);border:1px dashed var(--line);border-radius:16px}.foot{border-top:1px solid #20354b;padding:25px 0 36px;color:var(--muted);font:10px 'DM Mono';display:flex;justify-content:space-between;gap:15px}.modal{position:fixed;inset:0;background:#030811d9;backdrop-filter:blur(12px);z-index:5;display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.dialog{width:min(900px,100%);max-height:90vh;background:#0c1625;border:1px solid #2b506b;border-radius:18px;overflow:hidden;box-shadow:0 25px 90px #000b}.dhead{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}.dhead h3{margin:0;font-size:15px}.close{background:#17283a;color:white;border:1px solid var(--line);border-radius:9px;padding:7px 11px;cursor:pointer}.meta{padding:12px 20px;color:var(--muted);font:10px 'DM Mono';border-bottom:1px solid var(--line)}pre{margin:0;padding:20px;overflow:auto;max-height:62vh;color:#d9eaff;font:12px/1.7 'DM Mono';tab-size:4;white-space:pre}.actions{display:flex;gap:8px;padding:12px 20px;border-top:1px solid var(--line)}.actions a,.actions button{color:var(--cyan);background:#12263a;border:1px solid #27516b;border-radius:8px;padding:8px 12px;text-decoration:none;font:11px 'DM Mono';cursor:pointer}.notice{color:#ffdc78;font-size:11px;margin:12px 0}@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:45px}.orbital{height:260px;grid-row:1}.o2{width:270px;height:270px}.o1{width:220px;height:220px}.o3{width:180px;height:180px}.core{width:115px;height:115px}.core svg{width:76px}.grid{grid-template-columns:repeat(2,1fr)}.top small{display:none}}@media(max-width:480px){.grid{grid-template-columns:1fr}.hero{min-height:auto}.orbital{height:235px}.stats{gap:17px}.stat b{font-size:21px}.foot{flex-direction:column}}
+:root{--bg:#080d19;--panel:#0d1729;--panel2:#111e34;--line:rgba(153,184,221,.14);--text:#eff6ff;--muted:#90a3bf;--cyan:#54e5dc;--blue:#5d9cff;--gold:#ffd36c;--violet:#ab93ff;--mono:"DM Mono",monospace;--sans:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--text);font-family:var(--sans);overflow-x:hidden;background:radial-gradient(ellipse at 88% 0%,rgba(61,107,198,.17),transparent 35%),radial-gradient(ellipse at 3% 38%,rgba(55,207,195,.075),transparent 32%),linear-gradient(180deg,#080d19 0%,#0a1020 54%,#080d19 100%)}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.18;background-image:radial-gradient(rgba(165,195,229,.5) .65px,transparent .65px);background-size:29px 29px;mask-image:linear-gradient(#000,transparent 82%)}
+a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.shell{width:min(1210px,calc(100% - 52px));margin:auto}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(153,184,221,.11)}
+.brand{display:flex;align-items:center;gap:12px;font:500 12px var(--mono);letter-spacing:.1em;color:#e6f2ff}
+.brand-icon{width:36px;height:36px;display:grid;place-items:center;border:1px solid rgba(84,229,220,.29);border-radius:12px;background:linear-gradient(145deg,rgba(84,229,220,.13),rgba(93,156,255,.1));box-shadow:0 0 24px rgba(84,229,220,.1)}
+.brand-icon img{width:25px;height:25px}.brand b{color:var(--cyan);font-weight:500}
+.nav{display:flex;align-items:center;gap:27px;color:#9aadc6;font-size:11px;font-weight:700}.nav a:hover{color:var(--cyan)}
+.nav .repo-link{border:1px solid var(--line);background:rgba(15,26,46,.72);border-radius:999px;padding:10px 14px;color:#d9eaff}
+.hero{min-height:530px;padding:65px 0 38px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:20px}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--cyan);font:10px var(--mono);letter-spacing:.19em;text-transform:uppercase}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+h1{font-size:clamp(44px,6vw,76px);line-height:.98;letter-spacing:-.07em;margin:23px 0 19px;font-weight:800}
+h1 span{display:block;background:linear-gradient(100deg,#f4f9ff 5%,#69e9dd 52%,#81a8ff 91%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:8px}
+.hero-copy{max-width:520px;color:#96a9c3;font-size:13px;line-height:1.9;margin:0 0 25px}
+.hero-actions{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.btn-main,.btn-ghost{display:inline-flex;align-items:center;gap:10px;padding:13px 17px;border:1px solid transparent;border-radius:11px;font-size:11px;font-weight:800;transition:transform .2s,box-shadow .2s,border .2s}
+.btn-main{color:#071421;background:linear-gradient(110deg,#6dece0,#79b7ff);box-shadow:0 8px 29px rgba(84,229,220,.18)}
+.btn-main:hover{transform:translateY(-3px);box-shadow:0 12px 34px rgba(84,229,220,.28)}
+.btn-ghost{color:#d6e7fa;background:rgba(15,27,48,.65);border-color:var(--line)}.btn-ghost:hover{border-color:rgba(84,229,220,.4);transform:translateY(-2px)}
+.hero-note{display:flex;align-items:center;gap:9px;color:#7186a2;font:9px var(--mono);letter-spacing:.1em;margin-top:27px}
+.pulse{width:7px;height:7px;border-radius:50%;background:#62e2b8;box-shadow:0 0 12px #62e2b8}
+.hero-art{height:410px;position:relative;isolation:isolate;touch-action:pan-y}
+#universe{position:absolute;inset:0;width:100%;height:100%;display:block;outline:0}
+.orbit-halo{position:absolute;z-index:-1;left:50%;top:50%;width:340px;height:340px;border:1px solid rgba(84,229,220,.2);border-radius:50%;transform:translate(-50%,-50%) rotateX(68deg) rotateZ(-19deg);box-shadow:0 0 33px rgba(84,229,220,.07),inset 0 0 30px rgba(84,229,220,.035)}
+.orbit-halo:before,.orbit-halo:after{content:"";position:absolute;inset:28px;border:1px solid rgba(93,156,255,.2);border-radius:50%;transform:rotateY(64deg)}
+.orbit-halo:after{inset:-25px 42px;border-color:rgba(255,211,108,.21);transform:rotateY(-58deg)}
+.art-label{position:absolute;z-index:2;border:1px solid rgba(145,186,228,.18);border-radius:8px;padding:8px 10px;background:rgba(7,15,31,.68);backdrop-filter:blur(12px);font:9px var(--mono);letter-spacing:.1em;color:#a8bed8}
+.art-label.a{left:1%;top:14%}.art-label.b{right:0;top:29%}.art-label.c{left:11%;bottom:7%}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:0 0 78px}
+.metric{position:relative;overflow:hidden;padding:18px 19px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,rgba(17,31,54,.82),rgba(10,18,35,.8))}
+.metric:after{content:"";position:absolute;width:70px;height:70px;right:-30px;top:-40px;border-radius:50%;background:rgba(84,229,220,.12);filter:blur(14px)}
+.metric-value{font:500 26px var(--mono);letter-spacing:-.06em;color:#f0f8ff}.metric-label{margin-top:7px;color:#8095b1;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+.kicker{color:var(--cyan);font:10px var(--mono);letter-spacing:.19em;text-transform:uppercase;margin-bottom:10px}
+h2{margin:0;font-size:clamp(28px,3.6vw,40px);letter-spacing:-.055em;line-height:1.07}
+.section-sub{margin:10px 0 0;color:#8498b3;font-size:11px;line-height:1.7}
+.explorer{scroll-margin-top:25px;padding-bottom:83px}
+.archive-status{display:flex;align-items:center;gap:12px;padding:13px 15px;margin-bottom:17px;border:1px solid rgba(84,229,220,.16);border-radius:14px;background:linear-gradient(100deg,rgba(84,229,220,.055),rgba(93,156,255,.045))}
+.status-icon{width:33px;height:33px;border-radius:10px;display:grid;place-items:center;color:var(--cyan);background:rgba(84,229,220,.1);font-size:15px}
+.status-copy{min-width:0;flex:1}.status-title{color:#dbf6f1;font:10px var(--mono);letter-spacing:.04em}.status-detail{margin-top:4px;color:#788eaa;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.status-pill{padding:6px 9px;border:1px solid var(--line);border-radius:999px;color:#8ba2bd;font:9px var(--mono);white-space:nowrap}
+.explorer-layout{display:grid;grid-template-columns:226px minmax(0,1fr);gap:21px;align-items:start}
+.sidebar{position:sticky;top:18px;padding:15px;border:1px solid var(--line);border-radius:15px;background:rgba(12,21,39,.72);backdrop-filter:blur(15px)}
+.side-heading{padding:5px 8px 12px;color:#7c91ac;font:9px var(--mono);letter-spacing:.17em;text-transform:uppercase}
+.category-list{display:grid;gap:4px}
+.category-button{width:100%;display:flex;align-items:center;gap:9px;padding:10px 9px;border:1px solid transparent;border-radius:9px;background:transparent;color:#96a9c1;text-align:left;font-size:10px;transition:.18s}
+.category-button:hover{color:#eff9ff;background:rgba(84,229,220,.055)}
+.category-button.active{color:var(--cyan);background:rgba(84,229,220,.08);border-color:rgba(84,229,220,.16)}
+.category-glyph{width:18px;display:inline-grid;place-items:center;color:var(--gold);font-size:13px}
+.category-count{margin-left:auto;color:#6f84a0;font:9px var(--mono)}
+.side-foot{margin-top:14px;padding:13px 8px 2px;border-top:1px solid var(--line);color:#6e839f;font:8px/1.8 var(--mono)}
+.main-panel{min-width:0}
+.toolbar{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+.search-wrap{position:relative;flex:1}
+.search-symbol{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#8297b3;font-size:16px}
+.search{width:100%;padding:13px 14px 13px 39px;outline:none;color:#eaf4ff;background:rgba(13,23,42,.82);border:1px solid var(--line);border-radius:11px;font-size:10px}
+.search::placeholder{color:#637995}.search:focus{border-color:rgba(84,229,220,.5);box-shadow:0 0 0 3px rgba(84,229,220,.07)}
+.sort{appearance:none;padding:13px 31px 13px 12px;border:1px solid var(--line);border-radius:11px;background:#0d1729;color:#b7c9dd;outline:none;font-size:9px;background-image:linear-gradient(45deg,transparent 50%,#91a8c2 50%),linear-gradient(135deg,#91a8c2 50%,transparent 50%);background-position:calc(100% - 14px) 16px,calc(100% - 10px) 16px;background-size:4px 4px;background-repeat:no-repeat}
+.result-line{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:0 2px 12px;color:#7287a3;font:9px var(--mono)}
+.result-line strong{color:#d3e6f8;font-weight:500}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.project-card{position:relative;isolation:isolate;min-height:178px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:17px;border:1px solid rgba(146,181,223,.15);border-radius:15px;background:linear-gradient(145deg,rgba(18,32,56,.91),rgba(9,17,33,.94));cursor:pointer;transform-style:preserve-3d;transition:border-color .22s,box-shadow .22s,transform .22s}
+.project-card:before{content:"";position:absolute;z-index:-1;width:155px;height:155px;right:-80px;top:-88px;border-radius:50%;background:var(--glow,rgba(84,229,220,.18));filter:blur(23px)}
+.project-card:hover{border-color:rgba(84,229,220,.47);box-shadow:0 14px 37px rgba(0,0,0,.25),0 0 25px rgba(84,229,220,.07)}
+.project-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.project-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;border:1px solid rgba(84,229,220,.18);background:rgba(84,229,220,.075);color:var(--cyan);font-size:16px;transform:translateZ(13px)}
+.project-index{color:#697f9b;font:9px var(--mono)}
+.project-title{margin:18px 0 7px;color:#eff6ff;font-size:14px;font-weight:800;letter-spacing:-.035em;line-height:1.4;transform:translateZ(10px)}
+.project-description{min-height:30px;color:#8498b2;font-size:9px;line-height:1.7}
+.project-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(146,181,223,.1)}
+.project-category{color:#a2bdd3;font:8px var(--mono)}.project-meta{color:#7187a4;font:8px var(--mono);white-space:nowrap}
+.empty{grid-column:1/-1;padding:43px 20px;text-align:center;color:#8a9db7;border:1px dashed rgba(146,181,223,.22);border-radius:14px;font-size:11px;line-height:1.8}
+.about-panel{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin:0 0 76px;padding:27px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(120deg,rgba(17,30,52,.72),rgba(10,18,34,.72))}
+.about-panel h3{margin:0 0 8px;font-size:18px;letter-spacing:-.04em}.about-panel p{margin:0;color:#8397b1;font-size:10px;line-height:1.8}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.step{padding:12px 10px;background:rgba(4,11,24,.45);border:1px solid rgba(146,181,223,.1);border-radius:10px}
+.step b{display:block;color:var(--cyan);font:10px var(--mono);margin-bottom:8px}.step span{color:#8da1bc;font-size:8px;line-height:1.5}
+footer{display:flex;justify-content:space-between;gap:16px;padding:24px 0 32px;border-top:1px solid rgba(146,181,223,.11);color:#6e839f;font:9px var(--mono);letter-spacing:.07em}
+footer a{color:#9ab1ca}footer a:hover{color:var(--cyan)}
+.modal-backdrop{display:none;position:fixed;inset:0;z-index:20;align-items:center;justify-content:center;padding:4vh 3vw;background:rgba(3,7,16,.84);backdrop-filter:blur(15px)}
+.modal-backdrop.open{display:flex}
+.modal{width:min(1120px,100%);height:min(790px,92vh);min-height:500px;display:grid;grid-template-rows:auto 1fr;overflow:hidden;border:1px solid rgba(132,179,227,.25);border-radius:18px;background:#0a1324;box-shadow:0 30px 100px rgba(0,0,0,.62),0 0 65px rgba(65,151,224,.08)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:17px 20px;border-bottom:1px solid var(--line);background:rgba(17,30,52,.83)}
+.modal-kicker{margin-bottom:5px;color:var(--cyan);font:9px var(--mono);letter-spacing:.15em}.modal-title{font-size:16px;font-weight:800;letter-spacing:-.04em}
+.modal-desc{max-width:690px;margin-top:5px;color:#8296b1;font-size:9px;line-height:1.6}
+.icon-button{width:34px;height:34px;border:1px solid var(--line);border-radius:9px;background:#0a1629;color:#b8c9dd;font-size:16px}.icon-button:hover{color:var(--cyan);border-color:rgba(84,229,220,.4)}
+.modal-body{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:0}
+.file-sidebar{overflow:auto;padding:13px 10px;border-right:1px solid var(--line);background:rgba(5,12,24,.5)}
+.file-heading{padding:6px 8px 11px;color:#7186a2;font:9px var(--mono);letter-spacing:.15em}
+.file-button{width:100%;display:flex;align-items:flex-start;gap:8px;padding:9px 8px;border:1px solid transparent;border-radius:8px;background:transparent;color:#93a7c1;text-align:left;font:9px/1.55 var(--mono);overflow-wrap:anywhere}
+.file-button:before{content:"PY";flex:none;margin-top:1px;padding:2px 3px;border:1px solid rgba(255,211,108,.23);border-radius:4px;color:var(--gold);font-size:7px}
+.file-button:hover,.file-button.active{color:#e8f8ff;background:rgba(84,229,220,.065);border-color:rgba(84,229,220,.16)}
+.code-area{display:grid;grid-template-rows:auto 1fr;min-width:0;min-height:0}
+.code-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 14px;border-bottom:1px solid rgba(146,181,223,.1);color:#8095b0;font:8px var(--mono)}
+.code-toolbar-actions{display:flex;gap:6px}.small-button{padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#0a172a;color:#b4c7dc;font-size:8px;font-weight:700}
+.small-button:hover{color:var(--cyan);border-color:rgba(84,229,220,.38)}
+.code-scroll{overflow:auto;min-height:0;background:#080f1c}
+pre[class*=language-]{min-height:100%;margin:0!important;padding:20px!important;border-radius:0!important;background:transparent!important;font:10px/1.8 var(--mono)!important;tab-size:4}
+code[class*=language-]{font:inherit!important;text-shadow:none!important}
+.toast{position:fixed;z-index:50;left:50%;bottom:22px;padding:10px 14px;border:1px solid rgba(84,229,220,.24);border-radius:9px;background:#14243b;color:#e2faf5;font-size:10px;opacity:0;transform:translate(-50%,16px);pointer-events:none;transition:.22s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.hero{grid-template-columns:1fr .9fr;min-height:490px}.hero-art{height:350px}.explorer-layout{grid-template-columns:190px minmax(0,1fr)}.about-panel{grid-template-columns:1fr}}
+@media(max-width:700px){.shell{width:calc(100% - 32px)}.topbar{height:65px}.nav{gap:12px;font-size:9px}.nav a:not(.repo-link){display:none}.repo-link{padding:8px 10px}
+.hero{grid-template-columns:1fr;min-height:0;padding:48px 0 22px}h1{font-size:clamp(43px,12vw,61px)}.hero-copy{font-size:12px}.hero-art{height:295px;margin-top:6px}.orbit-halo{width:270px;height:270px}
+.metrics{grid-template-columns:repeat(2,1fr);gap:8px;margin:7px 0 60px}.metric{padding:15px}.metric-value{font-size:23px}
+.section-head{display:block}.explorer-layout{grid-template-columns:1fr;gap:13px}.sidebar{position:static;overflow:auto;padding:10px}.side-heading{padding-bottom:8px}.category-list{display:flex;width:max-content}.category-button{width:auto;white-space:nowrap;padding:9px 10px}.side-foot{display:none}
+.toolbar{flex-wrap:wrap}.search-wrap{flex-basis:100%}.sort{flex:1}.project-grid{grid-template-columns:1fr}.project-card{min-height:160px}
+.status-pill{display:none}.about-panel{padding:19px}.steps{gap:6px}.step{padding:10px 7px}.step span{font-size:7px}
+footer{flex-direction:column}.modal-backdrop{padding:0;align-items:stretch}.modal{width:100%;height:100%;min-height:0;border-radius:0}
+.modal-body{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}.file-sidebar{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:7px}.file-heading{display:none}.file-button{width:auto;min-width:max-content;max-width:220px}.modal-head{padding:13px}.modal-title{font-size:14px}.modal-desc{max-width:68vw}.code-toolbar{padding:8px 10px}pre[class*=language-]{padding:14px!important;font-size:9px!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 </style>
 </head>
-<body><div class="wrap">
-<header class="top"><div class="brand"><svg viewBox="0 0 256 255" aria-label="Python"><path fill="#3776ab" d="M126 0C61 0 65 28 65 28l1 29h61v9H42S0 61 0 128s37 65 37 65h22v-31s-1-37 36-37h64s35 1 35-34V35s5-35-68-35zm-34 20a13 13 0 1 1 0 26 13 13 0 0 1 0-26z"/><path fill="#ffd343" d="M130 255c65 0 61-28 61-28l-1-29h-61v-9h85s42 5 42-62-37-65-37-65h-22v31s1 37-36 37H97s-35-1-35 34v56s-5 35 68 35zm34-20a13 13 0 1 1 0-26 13 13 0 0 1 0 26z"/></svg><span>PYTHON LAB</span></div><small>AMIR SAEID DEHGHAN / CODE ARCHIVE</small></header>
-<section class="hero"><div><div class="eyebrow">PERSONAL PROGRAMMING ARCHIVE · 2020—</div><h1>Ideas into<br><em>Python.</em></h1><p>An interactive archive of experiments, coursework and code — organized by topic, searchable, and ready to explore line by line.</p><div class="stats"><div class="stat"><b id="total">—</b><span>PROJECT FILES</span></div><div class="stat"><b id="cats">—</b><span>CATEGORIES</span></div><div class="stat"><b>01</b><span>CODE LIBRARY</span></div></div></div><div class="orbital"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="core"><svg viewBox="0 0 256 255"><path fill="#3776ab" d="M126 0C61 0 65 28 65 28l1 29h61v9H42S0 61 0 128s37 65 37 65h22v-31s-1-37 36-37h64s35 1 35-34V35s5-35-68-35zm-34 20a13 13 0 1 1 0 26 13 13 0 0 1 0-26z"/><path fill="#ffd343" d="M130 255c65 0 61-28 61-28l-1-29h-61v-9h85s42 5 42-62-37-65-37-65h-22v31s1 37-36 37H97s-35-1-35 34v56s-5 35 68 35zm34-20a13 13 0 1 1 0-26 13 13 0 0 1 0 26z"/></svg></div><i class="sat s1"></i><i class="sat s2"></i></div></section>
-<div class="sectionhead"><div><div class="eyebrow">EXPLORE THE ARCHIVE</div><h2>Project collection</h2><p id="sub">Loading source files…</p></div></div>
-<div class="tools"><input id="search" class="search" placeholder="Search projects, filenames, topics…" autocomplete="off"></div><div id="filters" class="filters"></div><div id="grid" class="grid"><div class="empty">Loading Python projects…</div></div>
-<footer class="foot"><span>© AMIR SAEID DEHGHAN · PYTHON PROJECTS</span><span>BUILT FOR CURIOSITY <span style="color:var(--cyan)">✦</span></span></footer>
+<body>
+<div class="shell">
+<header class="topbar">
+<a class="brand" href="#"><span class="brand-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo"></span><span>PYTHON <b>//</b> UNIVERSE</span></a>
+<nav class="nav"><a href="#explorer">PROJECTS</a><a href="#about">ABOUT</a><a class="repo-link" href="https://github.com/saaeiddev/Python" target="_blank" rel="noreferrer">⌘ &nbsp; GITHUB REPO</a></nav>
+</header>
+<section class="hero">
+<div class="hero-copy-block">
+<div class="eyebrow">AMIR SAEID DEHGHAN · PYTHON ARCHIVE</div>
+<h1>Ideas become <span>executable.</span></h1>
+<p class="hero-copy">A curated space for Python coursework, experiments and source code. Explore the journey from programming fundamentals to databases, data science and beyond — organized by topic, one source file at a time.</p>
+<div class="hero-actions"><a class="btn-main" href="#explorer">Explore the projects <span>↗</span></a><a class="btn-ghost" href="https://github.com/saaeiddev/python-course-projects" target="_blank" rel="noreferrer">Original archive ↗</a></div>
+<div class="hero-note"><span class="pulse"></span><span>12 COURSE FOLDERS · SOURCE-CODE INDEXED</span></div>
 </div>
-<div class="modal" id="modal"><div class="dialog"><div class="dhead"><h3 id="modalTitle">Source code</h3><button class="close" id="close">✕</button></div><div class="meta" id="modalMeta"></div><pre><code id="code"></code></pre><div class="actions"><button id="copy">COPY CODE</button><a id="raw" target="_blank" rel="noopener">OPEN RAW FILE ↗</a></div></div></div>
-<script>
-const DATA_URL='./project-catalog.json';let projects=[],active='All';const $=s=>document.querySelector(s);
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function classify(f,group){return group.category||'Python Fundamentals & Algorithms'}
-function render(){const q=$('#search').value.toLowerCase();const list=projects.filter(p=>(active==='All'||p.category===active)&&[p.title,p.path,p.category,p.lesson].join(' ').toLowerCase().includes(q));$('#sub').textContent=list.length+' source files · grouped from the original coursework archive';$('#grid').innerHTML=list.length?list.map((p,i)=>'<article class="card" data-id="'+i+'"><div class="cardtop"><span class="tag">'+esc(p.category)+'</span><span class="num">'+String(i+1).padStart(3,'0')+'</span></div><h3>'+esc(p.title)+'</h3><p>'+esc(p.lesson)+' · '+esc(p.path)+'</p></article>').join(''):'<div class="empty">No projects match this search.</div>';document.querySelectorAll('.card').forEach((el,i)=>el.addEventListener('click',()=>openProject(list[i])))}
-function filters(){const cats=['All',...new Set(projects.map(p=>p.category))];$('#filters').innerHTML=cats.map(c=>'<button class="filter '+(c===active?'active':'')+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>').join('');document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{active=b.dataset.cat;filters();render()});$('#cats').textContent=cats.length-1}
-async function openProject(p){$('#modalTitle').textContent=p.title;$('#modalMeta').textContent=p.category+' · '+p.lesson+' · '+p.path;$('#code').textContent='Loading source code…';$('#raw').href='https://github.com/saaeiddev/Python/blob/main/'+encodeURI(p.path).replace(/#/g,'%23');$('#modal').classList.add('open');try{const r=await fetch('https://raw.githubusercontent.com/saaeiddev/Python/main/'+p.path.split('/').map(encodeURIComponent).join('/'));if(!r.ok)throw Error('Could not load source');$('#code').textContent=await r.text()}catch(e){$('#code').textContent='Unable to load this file in the embedded viewer. Use OPEN SOURCE FILE to view it on GitHub.'}}
-$('#close').onclick=()=>$('#modal').classList.remove('open');$('#modal').onclick=e=>{if(e.target.id==='modal')$('#modal').classList.remove('open')};$('#search').oninput=render;$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#code').textContent);$('#copy').textContent='COPIED ✓';setTimeout(()=>$('#copy').textContent='COPY CODE',1300)}catch(e){$('#copy').textContent='COPY UNAVAILABLE'}};
-fetch(DATA_URL).then(r=>{if(!r.ok)throw Error('No project catalogue');return r.json()}).then(d=>{projects=(d.projects||[]).flatMap(group=>(group.sourceFiles||[]).map(f=>({title:f.name, path:f.path, lesson:group.title, category:classify(f,group), raw:f.raw, lines:f.lines})));$('#total').textContent=projects.length;filters();render()}).catch(()=>{$('#sub').textContent='Project catalogue is not ready';$('#grid').innerHTML='<div class="empty">The source archive has not yet been imported. Check the repository Actions tab.</div>';$('#total').textContent='—'});</script></body></html>
+<div class="hero-art"><div class="orbit-halo"></div><canvas id="universe" aria-label="Interactive 3D Python logo with neon orbital rings"></canvas><div class="art-label a">PYTHON / 3D CORE</div><div class="art-label b">CODE · DATA · LOGIC</div><div class="art-label c">SOURCE → IDEAS → OUTPUT</div></div>
+</section>
+<section class="metrics" aria-label="Project statistics">
+<div class="metric"><div class="metric-value" id="metric-projects">—</div><div class="metric-label">Project collections</div></div>
+<div class="metric"><div class="metric-value" id="metric-files">—</div><div class="metric-label">Python source files</div></div>
+<div class="metric"><div class="metric-value" id="metric-categories">—</div><div class="metric-label">Topic categories</div></div>
+<div class="metric"><div class="metric-value">2020</div><div class="metric-label">Coursework archive</div></div>
+</section>
+<section class="explorer" id="explorer">
+<div class="section-head"><div><div class="kicker">01 / THE COLLECTION</div><h2>Explore the projects.</h2><p class="section-sub">Browse by subject, search filenames and open each collection to read its Python source.</p></div></div>
+<div class="archive-status"><div class="status-icon" id="status-icon">✓</div><div class="status-copy"><div class="status-title" id="status-title">CONNECTING TO PROJECT INDEX</div><div class="status-detail" id="status-detail">Loading the categorized Python source catalogue…</div></div><div class="status-pill" id="status-pill">INDEX</div></div>
+<div class="explorer-layout">
+<aside class="sidebar"><div class="side-heading">Browse categories</div><div class="category-list" id="category-list"><button class="category-button active" data-category="All"><span class="category-glyph">✳</span>All projects</button></div><div class="side-foot">TOPIC CLASSIFICATION<br>LESSON FOLDERS PRESERVED<br>ORIGINAL SOURCE CODE</div></aside>
+<div class="main-panel">
+<div class="toolbar"><div class="search-wrap"><span class="search-symbol">⌕</span><input class="search" id="search" type="search" placeholder="Search projects, filenames, libraries..." autocomplete="off"></div><select class="sort" id="sort"><option value="name">Sort: Name</option><option value="files">Sort: Most files</option><option value="category">Sort: Category</option></select></div>
+<div class="result-line"><span id="result-count">Loading projects…</span><span>SELECT A CARD TO OPEN SOURCE ↗</span></div>
+<div class="project-grid" id="project-grid"><div class="empty">Loading the Python project catalogue…</div></div>
+</div></div>
+</section>
+<section class="about-panel" id="about">
+<div><div class="kicker">02 / HOW IT WORKS</div><h3>One archive. A universe of code.</h3><p>The original RAR archive is extracted into this repository. The project index groups related files by their course folder and detected topic. Open a collection to browse its source files, inspect syntax-highlighted code, copy snippets or download individual scripts.</p></div>
+<div class="steps"><div class="step"><b>01 / IMPORT</b><span>Extract the original coursework archive.</span></div><div class="step"><b>02 / CATEGORISE</b><span>Group source files by topic and lesson.</span></div><div class="step"><b>03 / EXPLORE</b><span>Search, inspect and download code.</span></div></div>
+</section>
+<footer><span>AMIR SAEID DEHGHAN · PYTHON PROJECT UNIVERSE</span><span><a href="https://github.com/saaeiddev" target="_blank" rel="noreferrer">GITHUB</a> &nbsp;·&nbsp; <a href="https://github.com/saaeiddev/python-course-projects" target="_blank" rel="noreferrer">SOURCE ARCHIVE</a></span></footer>
+</div>
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+<div class="modal">
+<div class="modal-head"><div><div class="modal-kicker" id="modal-kicker">PROJECT SOURCE</div><div class="modal-title" id="modal-title">Project collection</div><div class="modal-desc" id="modal-description"></div></div><button class="icon-button" id="close-modal" type="button" aria-label="Close source viewer">×</button></div>
+<div class="modal-body"><aside class="file-sidebar"><div class="file-heading">SOURCE FILES</div><div id="file-list"></div></aside><div class="code-area"><div class="code-toolbar"><span id="active-file">SOURCE.PY</span><div class="code-toolbar-actions"><button class="small-button" id="copy-code" type="button">COPY</button><button class="small-button" id="download-code" type="button">DOWNLOAD</button><a class="small-button" id="open-raw" target="_blank" rel="noreferrer">RAW ↗</a></div></div><div class="code-scroll"><pre class="language-python"><code class="language-python" id="code-content"># Select a file to inspect its source code.</code></pre></div></div></div>
+</div></div>
+<div class="toast" id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script type="module">
+import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js";
+
+const DATA_URL = "./data/projects.json";
+const PYTHON_LOGO = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg";
+const $ = (selector) => document.querySelector(selector);
+const state = { projects: [], categories: [], category: "All", currentProject: null, currentFile: null };
+
+function esc(value) {
+  return String(value === undefined || value === null ? "" : value).replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
+}
+function notify(message) {
+  const el = $("#toast"); el.textContent = message; el.classList.add("show");
+  clearTimeout(notify.timer); notify.timer = setTimeout(() => el.classList.remove("show"), 2200);
+}
+function categoryIcon(name) {
+  const icons = {
+    "Python Fundamentals & Algorithms": "⌘",
+    "Object-Oriented Programming": "⬡",
+    "Data Analysis & Visualization": "▥",
+    "Databases & SQL": "▤",
+    "Machine Learning & AI": "✧",
+    "Natural Language Processing": "文",
+    "Computer Vision & Image Processing": "◉",
+    "Web Development & APIs": "⌁",
+    "Games & Interactive Projects": "◈",
+    "Automation & Utilities": "⚙"
+  };
+  return icons[name] || "⌘";
+}
+function renderCategories() {
+  const counts = new Map();
+  state.projects.forEach((project) => counts.set(project.category, (counts.get(project.category) || 0) + project.fileCount));
+  const names = ["All", ...state.categories.map((item) => item.name)];
+  $("#category-list").innerHTML = names.map((name) => {
+    const count = name === "All" ? state.projects.reduce((sum, p) => sum + p.fileCount, 0) : (counts.get(name) || 0);
+    const label = name === "All" ? "All projects" : name;
+    return '<button class="category-button ' + (state.category === name ? "active" : "") + '" data-category="' + esc(name) + '">' +
+      '<span class="category-glyph">' + (name === "All" ? "✳" : categoryIcon(name)) + '</span><span>' + esc(label) + '</span><span class="category-count">' + count + '</span></button>';
+  }).join("");
+  document.querySelectorAll(".category-button").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.category = button.dataset.category;
+      renderCategories(); renderProjects();
+    });
+  });
+}
+function renderProjects() {
+  const query = $("#search").value.trim().toLowerCase();
+  const sort = $("#sort").value;
+  const list = state.projects.filter((project) => {
+    if (state.category !== "All" && project.category !== state.category) return false;
+    if (!query) return true;
+    const haystack = [
+      project.title, project.category, project.lesson, project.description, project.keywords,
+      ...project.files.map((file) => file.name + " " + file.path)
+    ].join(" ").toLowerCase();
+    return haystack.includes(query);
+  });
+  list.sort((a, b) => {
+    if (sort === "files") return b.fileCount - a.fileCount || a.title.localeCompare(b.title);
+    if (sort === "category") return a.category.localeCompare(b.category) || a.title.localeCompare(b.title);
+    return a.title.localeCompare(b.title);
+  });
+  $("#result-count").innerHTML = "<strong>" + list.length + "</strong> collection" + (list.length === 1 ? "" : "s") + " found";
+  const grid = $("#project-grid");
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">No project collections match this search. Try another keyword or choose a different category.</div>';
+    return;
+  }
+  const glowFor = (category) => {
+    if (category.includes("Data")) return "rgba(93,156,255,.21)";
+    if (category.includes("Object") || category.includes("Database")) return "rgba(255,211,108,.18)";
+    if (category.includes("Machine") || category.includes("Vision")) return "rgba(171,147,255,.21)";
+    return "rgba(84,229,220,.17)";
+  };
+  grid.innerHTML = list.map((project, index) =>
+    '<article class="project-card" data-id="' + esc(project.id) + '" tabindex="0" role="button" aria-label="Open ' + esc(project.title) + '" style="--glow:' + glowFor(project.category) + '">' +
+      '<div><div class="project-top"><span class="project-icon">' + categoryIcon(project.category) + '</span><span class="project-index">PY / ' + String(index + 1).padStart(2, "0") + '</span></div>' +
+      '<div class="project-title">' + esc(project.title) + '</div><div class="project-description">' + esc(project.description) + '</div></div>' +
+      '<div class="project-bottom"><span class="project-category">' + esc(project.category) + '</span><span class="project-meta">' + project.fileCount + ' FILE' + (project.fileCount === 1 ? "" : "S") + ' · ' + project.lineCount + ' LINES ↗</span></div>' +
+    '</article>'
+  ).join("");
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener("click", () => openProject(card.dataset.id));
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openProject(card.dataset.id); }
+    });
+    card.addEventListener("pointermove", (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      card.style.transform = "perspective(850px) rotateY(" + (x * 4.5) + "deg) rotateX(" + (-y * 4.5) + "deg) translateY(-2px)";
+    });
+    card.addEventListener("pointerleave", () => { card.style.transform = ""; });
+  });
+}
+function openProject(id) {
+  const project = state.projects.find((item) => item.id === id);
+  if (!project) return;
+  state.currentProject = project;
+  $("#modal-kicker").textContent = project.category.toUpperCase() + " / " + project.lesson.toUpperCase();
+  $("#modal-title").textContent = project.title;
+  $("#modal-description").textContent = project.description + " " + project.fileCount + " Python source file(s) in this collection.";
+  $("#file-list").innerHTML = project.files.map((file, index) =>
+    '<button class="file-button ' + (index === 0 ? "active" : "") + '" data-file="' + index + '" type="button">' + esc(file.name) + '</button>'
+  ).join("");
+  document.querySelectorAll(".file-button").forEach((button) => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".file-button").forEach((item) => item.classList.remove("active"));
+      button.classList.add("active"); showFile(project.files[Number(button.dataset.file)]);
+    });
+  });
+  showFile(project.files[0]);
+  $("#modal").classList.add("open"); document.body.style.overflow = "hidden";
+}
+function showFile(file) {
+  state.currentFile = file;
+  $("#active-file").textContent = file.path + " · " + file.lines + " LINES";
+  $("#open-raw").href = file.raw;
+  const code = $("#code-content"); code.textContent = file.code || "# Empty source file";
+  if (window.Prism) window.Prism.highlightElement(code);
+}
+function closeModal() { $("#modal").classList.remove("open"); document.body.style.overflow = ""; }
+
+$("#search").addEventListener("input", renderProjects);
+$("#sort").addEventListener("change", renderProjects);
+$("#close-modal").addEventListener("click", closeModal);
+$("#modal").addEventListener("click", (event) => { if (event.target === $("#modal")) closeModal(); });
+document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeModal(); });
+$("#copy-code").addEventListener("click", async () => {
+  if (!state.currentFile) return;
+  try { await navigator.clipboard.writeText(state.currentFile.code); notify("Source code copied."); }
+  catch (error) { notify("Clipboard access is unavailable in this browser."); }
+});
+$("#download-code").addEventListener("click", () => {
+  if (!state.currentFile) return;
+  const url = URL.createObjectURL(new Blob([state.currentFile.code], { type: "text/x-python;charset=utf-8" }));
+  const anchor = document.createElement("a"); anchor.href = url; anchor.download = state.currentFile.name; anchor.click();
+  URL.revokeObjectURL(url);
+});
+
+async function loadCatalogue() {
+  try {
+    const response = await fetch(DATA_URL, { cache: "no-cache" });
+    if (!response.ok) throw new Error("Catalogue request failed with HTTP " + response.status);
+    const data = await response.json();
+    state.projects = Array.isArray(data.projects) ? data.projects : [];
+    state.categories = Array.isArray(data.categories) ? data.categories : [];
+    const totalLines = Number(data.totalLines || state.projects.reduce((sum, p) => sum + Number(p.lineCount || 0), 0));
+    $("#metric-projects").textContent = state.projects.length.toLocaleString();
+    $("#metric-files").textContent = Number(data.totalFiles || 0).toLocaleString();
+    $("#metric-categories").textContent = state.categories.length.toString();
+    $("#status-icon").textContent = "✓";
+    $("#status-title").textContent = "PYTHON SOURCE INDEX READY";
+    $("#status-detail").textContent = Number(data.totalFiles || 0) + " source files · " + totalLines.toLocaleString() + " lines of code · " + Number(data.redactedCredentials || 0) + " embedded credential(s) protected.";
+    $("#status-pill").textContent = "ONLINE";
+    renderCategories(); renderProjects();
+  } catch (error) {
+    console.error(error);
+    $("#status-icon").textContent = "!";
+    $("#status-title").textContent = "PROJECT INDEX UNAVAILABLE";
+    $("#status-detail").textContent = "The repository contains the extracted code. Run the import workflow in GitHub Actions to rebuild data/projects.json.";
+    $("#status-pill").textContent = "REBUILD";
+    $("#project-grid").innerHTML = '<div class="empty">The project catalogue is not available yet. Open the repository Actions tab and run <b>Import and catalogue Python coursework</b>.</div>';
+  }
+}
+
+function init3D() {
+  const canvas = $("#universe"), host = canvas.parentElement;
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, host.clientWidth / host.clientHeight, .1, 100);
+  camera.position.set(0, 0, 10.8);
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setSize(host.clientWidth, host.clientHeight);
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+
+  const root = new THREE.Group(); scene.add(root);
+  const core = new THREE.Mesh(
+    new THREE.BoxGeometry(2.55, 2.55, .23),
+    new THREE.MeshStandardMaterial({ color: 0x102b44, metalness: .77, roughness: .26, emissive: 0x082535, emissiveIntensity: .65 })
+  );
+  root.add(core);
+  root.add(new THREE.LineSegments(new THREE.EdgesGeometry(core.geometry), new THREE.LineBasicMaterial({ color: 0x54e5dc, transparent: true, opacity: .72 })));
+  const logoTexture = new THREE.TextureLoader().load(PYTHON_LOGO, () => renderer.render(scene, camera));
+  logoTexture.colorSpace = THREE.SRGBColorSpace;
+  const logo = new THREE.Mesh(new THREE.PlaneGeometry(1.96, 1.96), new THREE.MeshBasicMaterial({ map: logoTexture, transparent: true, side: THREE.DoubleSide, depthWrite: false }));
+  logo.position.z = .13; root.add(logo);
+
+  const ringMaterials = [
+    new THREE.MeshStandardMaterial({ color: 0x54e5dc, emissive: 0x169a96, emissiveIntensity: .9, metalness: .8, roughness: .24 }),
+    new THREE.MeshStandardMaterial({ color: 0x659dff, emissive: 0x2453c2, emissiveIntensity: .75, metalness: .8, roughness: .26 }),
+    new THREE.MeshStandardMaterial({ color: 0xffd36c, emissive: 0x9b6b20, emissiveIntensity: .55, metalness: .75, roughness: .28 })
+  ];
+  const ringDefs = [
+    { radius: 1.93, tube: .025, x: 1.06, y: .25, z: -.42 },
+    { radius: 2.25, tube: .018, x: .38, y: 1.17, z: .52 },
+    { radius: 2.52, tube: .014, x: 1.32, y: -.36, z: -.12 }
+  ];
+  const rings = [];
+  ringDefs.forEach((definition, index) => {
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(definition.radius, definition.tube, 10, 180), ringMaterials[index]);
+    ring.rotation.set(definition.x, definition.y, definition.z); root.add(ring); rings.push(ring);
+  });
+
+  const cyanLight = new THREE.PointLight(0x54e5dc, 28, 14); cyanLight.position.set(-3.1, 2.2, 3.7); scene.add(cyanLight);
+  const blueLight = new THREE.PointLight(0x528dff, 21, 14); blueLight.position.set(3, -2.2, -1); scene.add(blueLight);
+  const goldLight = new THREE.PointLight(0xffcb68, 9, 10); goldLight.position.set(1.4, 3.2, -3); scene.add(goldLight);
+  scene.add(new THREE.AmbientLight(0x829ebf, 1.3));
+
+  const starsPositions = [];
+  for (let i = 0; i < 900; i++) starsPositions.push((Math.random() - .5) * 18, (Math.random() - .5) * 11, (Math.random() - .5) * 12);
+  const starGeometry = new THREE.BufferGeometry();
+  starGeometry.setAttribute("position", new THREE.Float32BufferAttribute(starsPositions, 3));
+  const stars = new THREE.Points(starGeometry, new THREE.PointsMaterial({ color: 0x91bfe9, size: .018, transparent: true, opacity: .58 }));
+  scene.add(stars);
+
+  let pointerX = 0, pointerY = 0, dragging = false, lastX = 0;
+  host.addEventListener("pointermove", (event) => {
+    const rect = host.getBoundingClientRect();
+    pointerX = ((event.clientX - rect.left) / rect.width - .5) * 1.05;
+    pointerY = ((event.clientY - rect.top) / rect.height - .5) * .68;
+    if (dragging) { root.rotation.y += (event.clientX - lastX) * .009; lastX = event.clientX; }
+  });
+  host.addEventListener("pointerdown", (event) => { dragging = true; lastX = event.clientX; });
+  window.addEventListener("pointerup", () => { dragging = false; });
+  host.addEventListener("pointerleave", () => { if (!dragging) { pointerX = 0; pointerY = 0; } });
+  const resize = () => {
+    const width = host.clientWidth, height = host.clientHeight;
+    camera.aspect = width / height; camera.updateProjectionMatrix(); renderer.setSize(width, height);
+  };
+  new ResizeObserver(resize).observe(host);
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function animate() {
+    requestAnimationFrame(animate);
+    if (!reduceMotion) {
+      if (!dragging) root.rotation.y += .0025;
+      root.rotation.x += (pointerY * .13 - root.rotation.x) * .025;
+      root.rotation.z += (pointerX * .09 - root.rotation.z) * .025;
+      rings[0].rotation.z += .0029; rings[1].rotation.y -= .0021; rings[2].rotation.x += .0015;
+      stars.rotation.y += .00012;
+    }
+    renderer.render(scene, camera);
+  }
+  animate();
+}
+try { init3D(); } catch (error) { console.warn("3D renderer unavailable:", error); }
+loadCatalogue();
+</script>
+</body>
+</html>
