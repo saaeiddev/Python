@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:44:56.917013+00:00",
+  "generatedAt": "2026-12-09T09:47:39.409806+00:00",
   "source": "https://github.com/saaeiddev/python-course-projects",
   "repository": "saaeiddev/Python",
   "totalProjects": 38,
@@ -20,15 +20,15 @@
     {
       "name": "Databases & SQL",
       "projectCount": 3,
-      "fileCount": 67
+      "fileCount": 65
+    },
+    {
+      "name": "Desktop Applications & GUI",
+      "projectCount": 1,
+      "fileCount": 1
     },
     {
       "name": "Games & Interactive Projects",
-      "projectCount": 2,
-      "fileCount": 2
-    },
-    {
-      "name": "Machine Learning & AI",
       "projectCount": 1,
       "fileCount": 1
     },
@@ -40,11 +40,11 @@
     {
       "name": "Python Fundamentals & Algorithms",
       "projectCount": 8,
-      "fileCount": 64
+      "fileCount": 67
     },
     {
       "name": "Web Development & APIs",
-      "projectCount": 6,
+      "projectCount": 7,
       "fileCount": 18
     }
   ],
@@ -165,8 +165,8 @@
       "lesson": "Review Till 12th Class",
       "path": "projects/Python Course Reviews/Review Till 12th Class/11.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 6,
-      "lineCount": 194,
+      "fileCount": 5,
+      "lineCount": 118,
       "sourceFiles": [
         {
           "name": "11.py",
@@ -197,13 +197,6 @@
           "bytes": 373
         },
         {
-          "name": "6.py",
-          "path": "projects/Python Course Reviews/Review Till 12th Class/6.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/6.py",
-          "lines": 76,
-          "bytes": 2021
-        },
-        {
           "name": "reviews_pandas_library.py",
           "path": "projects/Python Course Reviews/Review Till 12th Class/reviews_pandas_library.py",
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/reviews_pandas_library.py",
@@ -219,8 +212,8 @@
       "lesson": "Review Till 14th Class",
       "path": "projects/Python Course Reviews/Review Till 14th Class/numpy & pandas data science.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 6,
-      "lineCount": 294,
+      "fileCount": 5,
+      "lineCount": 218,
       "sourceFiles": [
         {
           "name": "numpy & pandas data science.py",
@@ -256,13 +249,6 @@
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2014th%20Class/numpy%20%26%20pandas.py",
           "lines": 57,
           "bytes": 1610
-        },
-        {
-          "name": "Reviews.py",
-          "path": "projects/Python Course Reviews/Review Till 14th Class/Reviews.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2014th%20Class/Reviews.py",
-          "lines": 76,
-          "bytes": 2021
         }
       ]
     },
@@ -341,8 +327,8 @@
       "lesson": "Review Till 16th Class",
       "path": "projects/Python Course Reviews/Review Till 16th Class/11.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 2,
-      "lineCount": 96,
+      "fileCount": 3,
+      "lineCount": 143,
       "sourceFiles": [
         {
           "name": "11.py",
@@ -357,6 +343,13 @@
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2016th%20Class/15.py",
           "lines": 63,
           "bytes": 1245
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/4.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2016th%20Class/4.py",
+          "lines": 47,
+          "bytes": 825
         }
       ]
     },
@@ -367,8 +360,8 @@
       "lesson": "Review Till 17th Class",
       "path": "projects/Python Course Reviews/Review Till 17th Class/14.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 12,
-      "lineCount": 148,
+      "fileCount": 13,
+      "lineCount": 195,
       "sourceFiles": [
         {
           "name": "14.py",
@@ -434,6 +427,13 @@
           "bytes": 111
         },
         {
+          "name": "np & pd & plt.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd & plt.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/np%20%26%20pd%20%26%20plt.py",
+          "lines": 47,
+          "bytes": 825
+        },
+        {
           "name": "np & pd.py",
           "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd.py",
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/np%20%26%20pd.py",
@@ -496,8 +496,8 @@
       "lesson": "Review Till 16th Class",
       "path": "projects/Python Course Reviews/Review Till 16th Class/1.py",
       "description": "Relational database connections, SQL queries, cursors and data persistence.",
-      "fileCount": 26,
-      "lineCount": 260,
+      "fileCount": 25,
+      "lineCount": 213,
       "sourceFiles": [
         {
           "name": "1.py",
@@ -561,13 +561,6 @@
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2016th%20Class/22.py",
           "lines": 6,
           "bytes": 195
-        },
-        {
-          "name": "4.py",
-          "path": "projects/Python Course Reviews/Review Till 16th Class/4.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2016th%20Class/4.py",
-          "lines": 47,
-          "bytes": 825
         },
         {
           "name": "6.py",
@@ -690,8 +683,8 @@
       "lesson": "Review Till 17th Class",
       "path": "projects/Python Course Reviews/Review Till 17th Class/10.py",
       "description": "Relational database connections, SQL queries, cursors and data persistence.",
-      "fileCount": 38,
-      "lineCount": 492,
+      "fileCount": 37,
+      "lineCount": 445,
       "sourceFiles": [
         {
           "name": "10.py",
@@ -841,13 +834,6 @@
           "bytes": 1155
         },
         {
-          "name": "np & pd & plt.py",
-          "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd & plt.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/np%20%26%20pd%20%26%20plt.py",
-          "lines": 47,
-          "bytes": 825
-        },
-        {
           "name": "Review__DataBase_17th_18.py",
           "path": "projects/Python Course Reviews/Review Till 17th Class/Review__DataBase_17th_18.py",
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/Review__DataBase_17th_18.py",
@@ -962,31 +948,12 @@
       ]
     },
     {
-      "id": "review-till-6th-class-games-interactive-projects",
-      "title": "Review Till 6th Class — Games & Interactive Projects",
-      "category": "Games & Interactive Projects",
-      "lesson": "Review Till 6th Class",
-      "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
-      "description": "Game logic, interactive exercises, graphical interfaces and simulations.",
-      "fileCount": 1,
-      "lineCount": 21,
-      "sourceFiles": [
-        {
-          "name": "SkQ_Game(Function).py",
-          "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/SkQ_Game%28Function%29.py",
-          "lines": 21,
-          "bytes": 459
-        }
-      ]
-    },
-    {
-      "id": "review-till-7th-class-games-interactive-projects",
-      "title": "Review Till 7th Class — Games & Interactive Projects",
-      "category": "Games & Interactive Projects",
+      "id": "review-till-7th-class-desktop-applications-gui",
+      "title": "Review Till 7th Class — Desktop Applications & GUI",
+      "category": "Desktop Applications & GUI",
       "lesson": "Review Till 7th Class",
       "path": "projects/Python Course Reviews/Review Till 7th Class/12.py",
-      "description": "Game logic, interactive exercises, graphical interfaces and simulations.",
+      "description": "Desktop interfaces and graphical applications built with Python GUI toolkits.",
       "fileCount": 1,
       "lineCount": 19,
       "sourceFiles": [
@@ -1000,21 +967,21 @@
       ]
     },
     {
-      "id": "review-till-6th-class-machine-learning-ai",
-      "title": "Review Till 6th Class — Machine Learning & AI",
-      "category": "Machine Learning & AI",
+      "id": "review-till-6th-class-games-interactive-projects",
+      "title": "Review Till 6th Class — Games & Interactive Projects",
+      "category": "Games & Interactive Projects",
       "lesson": "Review Till 6th Class",
-      "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
-      "description": "Machine-learning workflows, predictive models and artificial-intelligence experiments.",
+      "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
+      "description": "Game logic, interactive exercises and simulations.\n",
       "fileCount": 1,
-      "lineCount": 24,
+      "lineCount": 21,
       "sourceFiles": [
         {
-          "name": "1.py",
-          "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/1.py",
-          "lines": 24,
-          "bytes": 512
+          "name": "SkQ_Game(Function).py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/SkQ_Game%28Function%29.py",
+          "lines": 21,
+          "bytes": 459
         }
       ]
     },
@@ -1511,11 +1478,18 @@
       "title": "Review Till 12th Class — Python Fundamentals & Algorithms",
       "category": "Python Fundamentals & Algorithms",
       "lesson": "Review Till 12th Class",
-      "path": "projects/Python Course Reviews/Review Till 12th Class/7.py",
+      "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
       "description": "Core Python syntax, data types, functions, collections and problem-solving exercises.",
-      "fileCount": 4,
-      "lineCount": 33,
+      "fileCount": 5,
+      "lineCount": 45,
       "sourceFiles": [
+        {
+          "name": "15.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/15.py",
+          "lines": 12,
+          "bytes": 226
+        },
         {
           "name": "7.py",
           "path": "projects/Python Course Reviews/Review Till 12th Class/7.py",
@@ -1877,11 +1851,18 @@
       "title": "Review Till 6th Class — Python Fundamentals & Algorithms",
       "category": "Python Fundamentals & Algorithms",
       "lesson": "Review Till 6th Class",
-      "path": "projects/Python Course Reviews/Review Till 6th Class/2.py",
+      "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
       "description": "Core Python syntax, data types, functions, collections and problem-solving exercises.",
-      "fileCount": 6,
-      "lineCount": 96,
+      "fileCount": 7,
+      "lineCount": 120,
       "sourceFiles": [
+        {
+          "name": "1.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/1.py",
+          "lines": 24,
+          "bytes": 512
+        },
         {
           "name": "2.py",
           "path": "projects/Python Course Reviews/Review Till 6th Class/2.py",
@@ -1933,8 +1914,8 @@
       "lesson": "Review Till 7th Class",
       "path": "projects/Python Course Reviews/Review Till 7th Class/10.py",
       "description": "Core Python syntax, data types, functions, collections and problem-solving exercises.",
-      "fileCount": 16,
-      "lineCount": 216,
+      "fileCount": 17,
+      "lineCount": 242,
       "sourceFiles": [
         {
           "name": "10.py",
@@ -1956,6 +1937,13 @@
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%207th%20Class/13.py",
           "lines": 13,
           "bytes": 342
+        },
+        {
+          "name": "17.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/17.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%207th%20Class/17.py",
+          "lines": 26,
+          "bytes": 597
         },
         {
           "name": "2.py",
@@ -2055,17 +2043,36 @@
       "title": "Review Till 12th Class — Web Development & APIs",
       "category": "Web Development & APIs",
       "lesson": "Review Till 12th Class",
-      "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
+      "path": "projects/Python Course Reviews/Review Till 12th Class/6.py",
       "description": "HTTP requests, external services, web APIs and web-related Python tools.",
       "fileCount": 1,
-      "lineCount": 12,
+      "lineCount": 76,
       "sourceFiles": [
         {
-          "name": "15.py",
-          "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/15.py",
-          "lines": 12,
-          "bytes": 226
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/6.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/6.py",
+          "lines": 76,
+          "bytes": 2021
+        }
+      ]
+    },
+    {
+      "id": "review-till-14th-class-web-development-apis",
+      "title": "Review Till 14th Class — Web Development & APIs",
+      "category": "Web Development & APIs",
+      "lesson": "Review Till 14th Class",
+      "path": "projects/Python Course Reviews/Review Till 14th Class/Reviews.py",
+      "description": "HTTP requests, external services, web APIs and web-related Python tools.",
+      "fileCount": 1,
+      "lineCount": 76,
+      "sourceFiles": [
+        {
+          "name": "Reviews.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/Reviews.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2014th%20Class/Reviews.py",
+          "lines": 76,
+          "bytes": 2021
         }
       ]
     },
@@ -2114,8 +2121,8 @@
       "lesson": "Review Till 7th Class",
       "path": "projects/Python Course Reviews/Review Till 7th Class/1.py",
       "description": "HTTP requests, external services, web APIs and web-related Python tools.",
-      "fileCount": 12,
-      "lineCount": 120,
+      "fileCount": 11,
+      "lineCount": 94,
       "sourceFiles": [
         {
           "name": "1.py",
@@ -2144,13 +2151,6 @@
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%207th%20Class/16.py",
           "lines": 4,
           "bytes": 92
-        },
-        {
-          "name": "17.py",
-          "path": "projects/Python Course Reviews/Review Till 7th Class/17.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%207th%20Class/17.py",
-          "lines": 26,
-          "bytes": 597
         },
         {
           "name": "18.py",

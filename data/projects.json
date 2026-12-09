@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:44:56.917013+00:00",
+  "generatedAt": "2026-12-09T09:47:39.409806+00:00",
   "source": "https://github.com/saaeiddev/python-course-projects",
   "repository": "saaeiddev/Python",
   "totalProjects": 38,
@@ -20,15 +20,15 @@
     {
       "name": "Databases & SQL",
       "projectCount": 3,
-      "fileCount": 67
+      "fileCount": 65
+    },
+    {
+      "name": "Desktop Applications & GUI",
+      "projectCount": 1,
+      "fileCount": 1
     },
     {
       "name": "Games & Interactive Projects",
-      "projectCount": 2,
-      "fileCount": 2
-    },
-    {
-      "name": "Machine Learning & AI",
       "projectCount": 1,
       "fileCount": 1
     },
@@ -40,11 +40,11 @@
     {
       "name": "Python Fundamentals & Algorithms",
       "projectCount": 8,
-      "fileCount": 64
+      "fileCount": 67
     },
     {
       "name": "Web Development & APIs",
-      "projectCount": 6,
+      "projectCount": 7,
       "fileCount": 18
     }
   ],
@@ -177,8 +177,8 @@
       "lesson": "Review Till 12th Class",
       "path": "projects/Python Course Reviews/Review Till 12th Class/11.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 6,
-      "lineCount": 194,
+      "fileCount": 5,
+      "lineCount": 118,
       "files": [
         {
           "name": "11.py",
@@ -213,14 +213,6 @@
           "bytes": 373
         },
         {
-          "name": "6.py",
-          "path": "projects/Python Course Reviews/Review Till 12th Class/6.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/6.py",
-          "code": "import random\nimport requests\nimport time\n\n#  Lists :\n\nList1 = [\"saeid\", \"oop\", \"ml\", \"ai\"]\nList1.insert(2, \"python\")\nList1.append(\"ui\")\nList1.extend([\"pandas\", \"numpy\", \"matplotlib\"])\nprint(List1)\n\nList2 = [3, 6, 66, 6666, 3.3, 1.3, 9.1 , 99, 999, 10000000000 ]\nList2.reverse()\nList2.sort()\nprint(List2)\n\nprint(random.choice(List2))\nprint(random.choices(List2))\nprint(random.uniform(3.3, 9.9))\nprint(random.randint(3, 9))\n\n\n\n\n\nList3 = [\"Telegram_Bot\", \"Instagram\", \"YouTube\", 21]\nList3.remove(21)\nprint(List3)\n\nif \"Telegram_Bot\" in List3:\n    for x in List3:\n        print(x, type(x))\n        print(x, \"check\")\n\n#  Inputs ===>>> Loops ====>>>> While :\n\nUsername = str(input(\"Enter Your Username : \"))\nwhile Username != \"saeiddehghan\":\n    print(\"This is Wrong, Please Retry\")\n    Username = str(input(\"Enter Your Username : \"))\n\nPassword = int(input(\"Enter Your Password : \"))\nwhile Password != 6969669:\n    print(\"This is False\")\n    Password = int(input(\"Enter Your Password : \"))\n\nPhone_Number = int(input(\"Enter Your Phone Number : \"))\nwhile Phone_Number != 9103980037:\n    print(\"Wrong Phone Number\")\n    Phone_Number = int(input(\"Enter Your Phone Number\"))\n\nEmail_Adress = str(input(\"Enter Your Email Adress : \"))\nwhile Email_Adress != \"saeiddehghanbusiness@gmail.com\":\n    print(\"Wrong Structure, Retry\")\n    Email_Adress = str(input(\"Enter Your Email Adress : \"))\n\n#  requests :\n\nurl1 = \"https://www.samsung.com/us/mobile/galaxy-fold/\"\ndata1 = requests.get(url1)\nprint(data1.text)\n\nurl2 = \"https://gadgets.ndtv.com/samsung-galaxy-fold-12084#:~:text=Samsung%20Galaxy%20Fold%20is%20powered,Quick%20Charge%202.0%20fast%20charging.\"\ndata2 = requests.get(url2)\ndata2_j = data2.json()\nprint(data2_j)\n\nToken = \"8fb3142b589b277713e3955ffb213233\"\nurl = f\"https://api.openweathermap.org/data/2.5/weather?lat=35&lon=51&appid={Token}\"\ndata = requests.get(url)\ndataj = data.json()\nprint(data_j[\"weather\"][0][\"main\"])\nprint(data_j[\"coord\"][\"lon\"])\n\n\n",
-          "lines": 76,
-          "bytes": 2021
-        },
-        {
           "name": "reviews_pandas_library.py",
           "path": "projects/Python Course Reviews/Review Till 12th Class/reviews_pandas_library.py",
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/reviews_pandas_library.py",
@@ -229,7 +221,7 @@
           "bytes": 551
         }
       ],
-      "keywords": "11.py 12.py 14.py 16.py 6.py reviews_pandas_library.py"
+      "keywords": "11.py 12.py 14.py 16.py reviews_pandas_library.py"
     },
     {
       "id": "review-till-14th-class-data-analysis-visualization",
@@ -238,8 +230,8 @@
       "lesson": "Review Till 14th Class",
       "path": "projects/Python Course Reviews/Review Till 14th Class/numpy & pandas data science.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 6,
-      "lineCount": 294,
+      "fileCount": 5,
+      "lineCount": 218,
       "files": [
         {
           "name": "numpy & pandas data science.py",
@@ -280,17 +272,9 @@
           "code": "# library ===> pandas\nimport pandas as pd\ndata = {\n    \"country\":[\"iran\", \"sweden\", \"united kingdom\"],\n    \"abbr\":[\"IR\", \"SW\", \"UK\"]\n\n} # Dictionary Or Json\n\ndf = pd.DataFrame(data)\nprint(df)\nprint(df.head())\nprint(df.columns) # ===> *farsi : sar sotoun ha\nprint(df.describe())\nprint(df.shape)\nprint(df.index)\nprint(df.iloc[0])\nprint(df.iloc[2])\nprint(df.iloc[0][0])\nprint(df.iloc[1][1])\nprint(df[\"abbr\"][0])\n\ndata = pd.read_csv(\"Olympic.csv\")\nprint(data.columns)\nprint(data.head())\nprint(data)\nprint(data.shape)\nprint(data.iloc[0])\nprint(data['City'])\nprint(data['Gender'])\n# print(data['Gender']=='Men') # ===> True,Flase\n# print(data[data['Gender'] == 'Men']) ===> True\n# print(data[data['Gender'] == 'Men']) .count())\n# print(data[data['Gender'] == 'Men']) .shape\n# print(data[data['Gender'] =='Men']).shape\n# print(type(data))\nmen = (data[data['Gender'] =='Women']).shape[0]\nwomen = (data[data['Gender'] =='Men']).shape[0]\nfull = men + women\nprint(f\" men : {men}   women : {women}\")\nprint(f\" men : {round((men/full)*100,4)} --- women : {(women/full)*100}\")\ngold = data[data[\"Medal\"]==\"Gold\"].count()[0]\nprint(gold)\nmen = data[(data[\"Gender\"]==\"Men\") & (data[\"Medal\"]==\"Gold\")].shape[0]\nprint(men)\nprint(women)\nprint(f\" men : {men/(women+men)} women : {women/(men+women)}\")\nyear = data[\"Edition\"].drop_duplicates()\nfor x in year.values:\n    men = data[(data[\"Gender\"] == \"Men\") & (data[\"Edition\"] == x)].shape[0]\n    women = data[(data[\"Gender\"] == \"Women\") & (data[\"Edition\"] == x)].shape[0]\nprint(f\" year : {x} men : {men} women : {women}\")\n\n\n\n\n\n\n",
           "lines": 57,
           "bytes": 1610
-        },
-        {
-          "name": "Reviews.py",
-          "path": "projects/Python Course Reviews/Review Till 14th Class/Reviews.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2014th%20Class/Reviews.py",
-          "code": "import random\nimport requests\nimport time\n\n#  Lists :\n\nList1 = [\"saeid\", \"oop\", \"ml\", \"ai\"]\nList1.insert(2, \"python\")\nList1.append(\"ui\")\nList1.extend([\"pandas\", \"numpy\", \"matplotlib\"])\nprint(List1)\n\nList2 = [3, 6, 66, 6666, 3.3, 1.3, 9.1 , 99, 999, 10000000000 ]\nList2.reverse()\nList2.sort()\nprint(List2)\n\nprint(random.choice(List2))\nprint(random.choices(List2))\nprint(random.uniform(3.3, 9.9))\nprint(random.randint(3, 9))\n\n\n\n\n\nList3 = [\"Telegram_Bot\", \"Instagram\", \"YouTube\", 21]\nList3.remove(21)\nprint(List3)\n\nif \"Telegram_Bot\" in List3:\n    for x in List3:\n        print(x, type(x))\n        print(x, \"check\")\n\n#  Inputs ===>>> Loops ====>>>> While :\n\nUsername = str(input(\"Enter Your Username : \"))\nwhile Username != \"saeiddehghan\":\n    print(\"This is Wrong, Please Retry\")\n    Username = str(input(\"Enter Your Username : \"))\n\nPassword = int(input(\"Enter Your Password : \"))\nwhile Password != 6969669:\n    print(\"This is False\")\n    Password = int(input(\"Enter Your Password : \"))\n\nPhone_Number = int(input(\"Enter Your Phone Number : \"))\nwhile Phone_Number != 9103980037:\n    print(\"Wrong Phone Number\")\n    Phone_Number = int(input(\"Enter Your Phone Number\"))\n\nEmail_Adress = str(input(\"Enter Your Email Adress : \"))\nwhile Email_Adress != \"saeiddehghanbusiness@gmail.com\":\n    print(\"Wrong Structure, Retry\")\n    Email_Adress = str(input(\"Enter Your Email Adress : \"))\n\n#  requests :\n\nurl1 = \"https://www.samsung.com/us/mobile/galaxy-fold/\"\ndata1 = requests.get(url1)\nprint(data1.text)\n\nurl2 = \"https://gadgets.ndtv.com/samsung-galaxy-fold-12084#:~:text=Samsung%20Galaxy%20Fold%20is%20powered,Quick%20Charge%202.0%20fast%20charging.\"\ndata2 = requests.get(url2)\ndata2_j = data2.json()\nprint(data2_j)\n\nToken = \"8fb3142b589b277713e3955ffb213233\"\nurl = f\"https://api.openweathermap.org/data/2.5/weather?lat=35&lon=51&appid={Token}\"\ndata = requests.get(url)\ndataj = data.json()\nprint(data_j[\"weather\"][0][\"main\"])\nprint(data_j[\"coord\"][\"lon\"])\n\n\n",
-          "lines": 76,
-          "bytes": 2021
         }
       ],
-      "keywords": "numpy & pandas data science.py numpy & pandas libraries 1.py numpy & pandas libraries 2.py numpy & pandas libraries 3.py numpy & pandas.py reviews.py"
+      "keywords": "numpy & pandas data science.py numpy & pandas libraries 1.py numpy & pandas libraries 2.py numpy & pandas libraries 3.py numpy & pandas.py"
     },
     {
       "id": "review-till-15th-class-data-analysis-visualization",
@@ -376,8 +360,8 @@
       "lesson": "Review Till 16th Class",
       "path": "projects/Python Course Reviews/Review Till 16th Class/11.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 2,
-      "lineCount": 96,
+      "fileCount": 3,
+      "lineCount": 143,
       "files": [
         {
           "name": "11.py",
@@ -394,9 +378,17 @@
           "code": "import numpy as np\nimport pandas as pd\nimport matplotlib.pyplot as plt\nimport requests\nimport random\nimport time as t\na = np.array([1,2,3,4])\nb = np.array([3,3,6,6])\nc = np.dot(a,b)\nd = a * b\ne = np.ones([6,6])\nf = np.arange(21)\nprint(a)\nprint(b)\nprint(c)\nprint(d)\nprint(e)\nprint(f)\n\ndata = {\n    \"Series\":[\"A\", \"S\", \"Note\"],\n    \"Model\":[\"Galaxy-A70\", \"Galaxy-S10\", \"Galaxy-Note20-Ultra\"]\n}\n\ndf = pd.DataFrame(data)\nprint(df)\nprint(df.head())\nprint(df.columns)\n\n# Best Camera Brands Today – Top 10 Camera Manufacturers\n\nCamera_Name = [\"Canon\", \"Nikon\", \"Sony\"]\nTime = [2020, 2019, 2018]\nplt.bar(Camera_Name, Time, color=\"red\")\nplt.xlabel(\"Time\")\nplt.ylabel(\"Camera\")\nplt.title(\"Best Camera Brands Today – Top 10 Camera Manufacturers\")\nplt.show()\nplt.scatter(Camera_Name, Time, color=\"green\")\nplt.xlabel(\"Time\")\nplt.ylabel(\"Camera\")\nplt.title(\"Best Camera Brands Today – Top 10 Camera Manufacturers\")\nplt.show()\n\n# url = \"https://www.digikala.com/\"\n# data1 = requests.get(url)\n# data_j = data1.json()\n# print(data1.text)\n# print(data_j)\n\na = range(120, 160)\nfor x in a:\n    print(chr(x))\n    t.sleep(1)\n\nprint(random.randint(100, 600))\nprint(random.uniform(3.3, 10.60))\n\n\n\n\n\n\n",
           "lines": 63,
           "bytes": 1245
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/4.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2016th%20Class/4.py",
+          "code": "import matplotlib.pyplot as plt\nimport pandas as pd\nimport numpy as np\nimport time as t\nimport requests\n\n\na = np.array([1,2,3,4])\nb = np.array([11,12,13,14])\nc = np.arange(20)\nprint(a)\nprint(b)\nprint(c)\n\n\ndata = {\n    \"Library\":[\"pandas\", \"numpy\", \"matplotlib\", \"psycopg2\"],\n    \"abbr\":[\"pd\", \"np\", \"plt\", \"psql\"]\n}\n\ndf = pd.DataFrame(data)\nprint(df)\nprint(df.head())\nprint(df.columns)\n\nfor x in range(20):\n    print(x)\n   # t.sleep(3)\n\nprint(t.time())\nprint(t.localtime())\n\n\nCompany = [\"Google\", \"Microsoft\", \"Apple\"]\nNetWorths = [\"3345b$\", \"3566775b$\", \"3476b$\"]\n\nplt.bar(Company, NetWorths, color=\"red\")\nplt.show()\nplt.scatter(Company, NetWorths, color=\"orange\")\nplt.show()\n\n\nurl = \"https://www.wikipedia.org\"\ndata1 = requests.get(url)\ndata1_j = data1.json()\nprint(data1_j)\n\n",
+          "lines": 47,
+          "bytes": 825
         }
       ],
-      "keywords": "11.py 15.py"
+      "keywords": "11.py 15.py 4.py"
     },
     {
       "id": "review-till-17th-class-data-analysis-visualization",
@@ -405,8 +397,8 @@
       "lesson": "Review Till 17th Class",
       "path": "projects/Python Course Reviews/Review Till 17th Class/14.py",
       "description": "Working with datasets, NumPy, Pandas, statistics and Matplotlib visualizations.",
-      "fileCount": 12,
-      "lineCount": 148,
+      "fileCount": 13,
+      "lineCount": 195,
       "files": [
         {
           "name": "14.py",
@@ -481,6 +473,14 @@
           "bytes": 111
         },
         {
+          "name": "np & pd & plt.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd & plt.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/np%20%26%20pd%20%26%20plt.py",
+          "code": "import matplotlib.pyplot as plt\nimport pandas as pd\nimport numpy as np\nimport time as t\nimport requests\n\n\na = np.array([1,2,3,4])\nb = np.array([11,12,13,14])\nc = np.arange(20)\nprint(a)\nprint(b)\nprint(c)\n\n\ndata = {\n    \"Library\":[\"pandas\", \"numpy\", \"matplotlib\", \"psycopg2\"],\n    \"abbr\":[\"pd\", \"np\", \"plt\", \"psql\"]\n}\n\ndf = pd.DataFrame(data)\nprint(df)\nprint(df.head())\nprint(df.columns)\n\nfor x in range(20):\n    print(x)\n   # t.sleep(3)\n\nprint(t.time())\nprint(t.localtime())\n\n\nCompany = [\"Google\", \"Microsoft\", \"Apple\"]\nNetWorths = [\"3345b$\", \"3566775b$\", \"3476b$\"]\n\nplt.bar(Company, NetWorths, color=\"red\")\nplt.show()\nplt.scatter(Company, NetWorths, color=\"orange\")\nplt.show()\n\n\nurl = \"https://www.wikipedia.org\"\ndata1 = requests.get(url)\ndata1_j = data1.json()\nprint(data1_j)\n\n",
+          "lines": 47,
+          "bytes": 825
+        },
+        {
           "name": "np & pd.py",
           "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd.py",
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/np%20%26%20pd.py",
@@ -505,7 +505,7 @@
           "bytes": 368
         }
       ],
-      "keywords": "14.py 15.py a_2_.py b_reviewsss.py bb_reviewss.py kaggle_data.py kaggle_data_1.py kaggle_data_2.py kaggle_data_3.py np & pd.py rb_.py rrr.py"
+      "keywords": "14.py 15.py a_2_.py b_reviewsss.py bb_reviewss.py kaggle_data.py kaggle_data_1.py kaggle_data_2.py kaggle_data_3.py np & pd & plt.py np & pd.py rb_.py rrr.py"
     },
     {
       "id": "review-till-15th-class-databases-sql",
@@ -551,8 +551,8 @@
       "lesson": "Review Till 16th Class",
       "path": "projects/Python Course Reviews/Review Till 16th Class/1.py",
       "description": "Relational database connections, SQL queries, cursors and data persistence.",
-      "fileCount": 26,
-      "lineCount": 260,
+      "fileCount": 25,
+      "lineCount": 213,
       "files": [
         {
           "name": "1.py",
@@ -625,14 +625,6 @@
           "code": "import psycopg2 as psql\nconnection = psql.connect(host=\"\", port=\"\", dbname=\"\", user=\"\", password=\"[REDACTED]\")\ncursor = connection.cursor()\ncursor.execut()\nconnection.commit()\nconnection.close()\n",
           "lines": 6,
           "bytes": 195
-        },
-        {
-          "name": "4.py",
-          "path": "projects/Python Course Reviews/Review Till 16th Class/4.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2016th%20Class/4.py",
-          "code": "import matplotlib.pyplot as plt\nimport pandas as pd\nimport numpy as np\nimport time as t\nimport requests\n\n\na = np.array([1,2,3,4])\nb = np.array([11,12,13,14])\nc = np.arange(20)\nprint(a)\nprint(b)\nprint(c)\n\n\ndata = {\n    \"Library\":[\"pandas\", \"numpy\", \"matplotlib\", \"psycopg2\"],\n    \"abbr\":[\"pd\", \"np\", \"plt\", \"psql\"]\n}\n\ndf = pd.DataFrame(data)\nprint(df)\nprint(df.head())\nprint(df.columns)\n\nfor x in range(20):\n    print(x)\n   # t.sleep(3)\n\nprint(t.time())\nprint(t.localtime())\n\n\nCompany = [\"Google\", \"Microsoft\", \"Apple\"]\nNetWorths = [\"3345b$\", \"3566775b$\", \"3476b$\"]\n\nplt.bar(Company, NetWorths, color=\"red\")\nplt.show()\nplt.scatter(Company, NetWorths, color=\"orange\")\nplt.show()\n\n\nurl = \"https://www.wikipedia.org\"\ndata1 = requests.get(url)\ndata1_j = data1.json()\nprint(data1_j)\n\n",
-          "lines": 47,
-          "bytes": 825
         },
         {
           "name": "6.py",
@@ -763,7 +755,7 @@
           "bytes": 510
         }
       ],
-      "keywords": "1.py 13.py 14.py 16.py 17.py 18.py 19.py 2.py 22.py 4.py 6.py 7.py 8.py database_sql_host.py review_database.py reviews_______database.py reviews__database.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviewss___database.py reviewss_database.py reviewsss_database.py select data functions.py update data functions.py"
+      "keywords": "1.py 13.py 14.py 16.py 17.py 18.py 19.py 2.py 22.py 6.py 7.py 8.py database_sql_host.py review_database.py reviews_______database.py reviews__database.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviewss___database.py reviewss_database.py reviewsss_database.py select data functions.py update data functions.py"
     },
     {
       "id": "review-till-17th-class-databases-sql",
@@ -772,8 +764,8 @@
       "lesson": "Review Till 17th Class",
       "path": "projects/Python Course Reviews/Review Till 17th Class/10.py",
       "description": "Relational database connections, SQL queries, cursors and data persistence.",
-      "fileCount": 38,
-      "lineCount": 492,
+      "fileCount": 37,
+      "lineCount": 445,
       "files": [
         {
           "name": "10.py",
@@ -944,14 +936,6 @@
           "bytes": 1155
         },
         {
-          "name": "np & pd & plt.py",
-          "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd & plt.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/np%20%26%20pd%20%26%20plt.py",
-          "code": "import matplotlib.pyplot as plt\nimport pandas as pd\nimport numpy as np\nimport time as t\nimport requests\n\n\na = np.array([1,2,3,4])\nb = np.array([11,12,13,14])\nc = np.arange(20)\nprint(a)\nprint(b)\nprint(c)\n\n\ndata = {\n    \"Library\":[\"pandas\", \"numpy\", \"matplotlib\", \"psycopg2\"],\n    \"abbr\":[\"pd\", \"np\", \"plt\", \"psql\"]\n}\n\ndf = pd.DataFrame(data)\nprint(df)\nprint(df.head())\nprint(df.columns)\n\nfor x in range(20):\n    print(x)\n   # t.sleep(3)\n\nprint(t.time())\nprint(t.localtime())\n\n\nCompany = [\"Google\", \"Microsoft\", \"Apple\"]\nNetWorths = [\"3345b$\", \"3566775b$\", \"3476b$\"]\n\nplt.bar(Company, NetWorths, color=\"red\")\nplt.show()\nplt.scatter(Company, NetWorths, color=\"orange\")\nplt.show()\n\n\nurl = \"https://www.wikipedia.org\"\ndata1 = requests.get(url)\ndata1_j = data1.json()\nprint(data1_j)\n\n",
-          "lines": 47,
-          "bytes": 825
-        },
-        {
           "name": "Review__DataBase_17th_18.py",
           "path": "projects/Python Course Reviews/Review Till 17th Class/Review__DataBase_17th_18.py",
           "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2017th%20Class/Review__DataBase_17th_18.py",
@@ -1080,36 +1064,15 @@
           "bytes": 300
         }
       ],
-      "keywords": "10.py 11.py 12.py 17.py 18.py 19.py 6.py 7.py 8.py 9.py _file.py a__database.py cdgh.py d_database_reviews.py d_database_reviews_2.py d_database_reviews_3.py database 1.py database 2.py dd_2.py dd_3.py dd___.py np & pd & plt.py review__database_17th_18.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviews_database_18-2.py reviewss___database.py reviewss_database.py reviewss_database_smart.py reviewss_database_smart_2.py reviewss_database_smart_3.py reviewss_database_smart_4.py reviewsss_database.py sql_db.py sql_db_2.py sql_db_3.py"
+      "keywords": "10.py 11.py 12.py 17.py 18.py 19.py 6.py 7.py 8.py 9.py _file.py a__database.py cdgh.py d_database_reviews.py d_database_reviews_2.py d_database_reviews_3.py database 1.py database 2.py dd_2.py dd_3.py dd___.py review__database_17th_18.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviews_database_18-2.py reviewss___database.py reviewss_database.py reviewss_database_smart.py reviewss_database_smart_2.py reviewss_database_smart_3.py reviewss_database_smart_4.py reviewsss_database.py sql_db.py sql_db_2.py sql_db_3.py"
     },
     {
-      "id": "review-till-6th-class-games-interactive-projects",
-      "title": "Review Till 6th Class — Games & Interactive Projects",
-      "category": "Games & Interactive Projects",
-      "lesson": "Review Till 6th Class",
-      "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
-      "description": "Game logic, interactive exercises, graphical interfaces and simulations.",
-      "fileCount": 1,
-      "lineCount": 21,
-      "files": [
-        {
-          "name": "SkQ_Game(Function).py",
-          "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/SkQ_Game%28Function%29.py",
-          "code": "def game(p1,p2):\n         if p1=='s' and p2 =='g':\n         return 'p1'\n     elif p1=='s' and p2=='k':\n         return 'p2'\n     elif p1 =='k' and p2=='s':\n         return 'p1'\n\n     elif p1 =='k' and p2 == 'g':\n         return 'p2'\n\n     elif p1 =='g' and p2=='s':\n         return 'p2'\n     elif p1 =='g' and p2 =='k':\n         return 'p1'\n     elif p1==p2:\n         return 'm'\n     else:\n         return 'type error'\n     \ngame('s', 'g')",
-          "lines": 21,
-          "bytes": 459
-        }
-      ],
-      "keywords": "skq_game(function).py"
-    },
-    {
-      "id": "review-till-7th-class-games-interactive-projects",
-      "title": "Review Till 7th Class — Games & Interactive Projects",
-      "category": "Games & Interactive Projects",
+      "id": "review-till-7th-class-desktop-applications-gui",
+      "title": "Review Till 7th Class — Desktop Applications & GUI",
+      "category": "Desktop Applications & GUI",
       "lesson": "Review Till 7th Class",
       "path": "projects/Python Course Reviews/Review Till 7th Class/12.py",
-      "description": "Game logic, interactive exercises, graphical interfaces and simulations.",
+      "description": "Desktop interfaces and graphical applications built with Python GUI toolkits.",
       "fileCount": 1,
       "lineCount": 19,
       "files": [
@@ -1125,25 +1088,25 @@
       "keywords": "12.py"
     },
     {
-      "id": "review-till-6th-class-machine-learning-ai",
-      "title": "Review Till 6th Class — Machine Learning & AI",
-      "category": "Machine Learning & AI",
+      "id": "review-till-6th-class-games-interactive-projects",
+      "title": "Review Till 6th Class — Games & Interactive Projects",
+      "category": "Games & Interactive Projects",
       "lesson": "Review Till 6th Class",
-      "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
-      "description": "Machine-learning workflows, predictive models and artificial-intelligence experiments.",
+      "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
+      "description": "Game logic, interactive exercises and simulations.\n",
       "fileCount": 1,
-      "lineCount": 24,
+      "lineCount": 21,
       "files": [
         {
-          "name": "1.py",
-          "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/1.py",
-          "code": "\nimport random\n\nprint(random.randint(3333, 9999))\nprint(random.uniform(3.33, 9.99))\n\nList = [\"saeid\", \"dehghan\", \"python\", \"php\"]\nrandom.shuffle(List)\nprint(List)\n\n\nprint(random.choices(List))\nprint(random.choice(List))\n\nList2 = [\"pyy\", \"web2py\", \"chainer\", \"Boost\", \"pandas\"]\nList2.append(\"django\")\nList2.extend([\"TensorFlow\", \"PyTorch\", 2020, 2021])\nList2.insert(4, \"FastText\")\nprint(List2)\n\nList3 = [6434, 6547434, 9786544 ,9668990876, 9765324]\nList3.reverse()\nList3.sort()\nprint(List3)",
-          "lines": 24,
-          "bytes": 512
+          "name": "SkQ_Game(Function).py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/SkQ_Game%28Function%29.py",
+          "code": "def game(p1,p2):\n         if p1=='s' and p2 =='g':\n         return 'p1'\n     elif p1=='s' and p2=='k':\n         return 'p2'\n     elif p1 =='k' and p2=='s':\n         return 'p1'\n\n     elif p1 =='k' and p2 == 'g':\n         return 'p2'\n\n     elif p1 =='g' and p2=='s':\n         return 'p2'\n     elif p1 =='g' and p2 =='k':\n         return 'p1'\n     elif p1==p2:\n         return 'm'\n     else:\n         return 'type error'\n     \ngame('s', 'g')",
+          "lines": 21,
+          "bytes": 459
         }
       ],
-      "keywords": "1.py"
+      "keywords": "skq_game(function).py"
     },
     {
       "id": "review-till-10th-class-object-oriented-programming",
@@ -1702,11 +1665,19 @@
       "title": "Review Till 12th Class — Python Fundamentals & Algorithms",
       "category": "Python Fundamentals & Algorithms",
       "lesson": "Review Till 12th Class",
-      "path": "projects/Python Course Reviews/Review Till 12th Class/7.py",
+      "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
       "description": "Core Python syntax, data types, functions, collections and problem-solving exercises.",
-      "fileCount": 4,
-      "lineCount": 33,
+      "fileCount": 5,
+      "lineCount": 45,
       "files": [
+        {
+          "name": "15.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/15.py",
+          "code": "#import requests\nimport time as t\n# url = \"https://angular.io/\"\n# data = requests.get(url)\n# data_j = data.json()\n# print(data_j)\n\nprint(t.time())\nprint(t.localtime())\nfor x in range(20):\n    print(x)\n    t.sleep(2)",
+          "lines": 12,
+          "bytes": 226
+        },
         {
           "name": "7.py",
           "path": "projects/Python Course Reviews/Review Till 12th Class/7.py",
@@ -1740,7 +1711,7 @@
           "bytes": 285
         }
       ],
-      "keywords": "7.py 8.py 9.py strong_password.py"
+      "keywords": "15.py 7.py 8.py 9.py strong_password.py"
     },
     {
       "id": "review-till-14th-class-python-fundamentals-algorithms",
@@ -2116,11 +2087,19 @@
       "title": "Review Till 6th Class — Python Fundamentals & Algorithms",
       "category": "Python Fundamentals & Algorithms",
       "lesson": "Review Till 6th Class",
-      "path": "projects/Python Course Reviews/Review Till 6th Class/2.py",
+      "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
       "description": "Core Python syntax, data types, functions, collections and problem-solving exercises.",
-      "fileCount": 6,
-      "lineCount": 96,
+      "fileCount": 7,
+      "lineCount": 120,
       "files": [
+        {
+          "name": "1.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%206th%20Class/1.py",
+          "code": "\nimport random\n\nprint(random.randint(3333, 9999))\nprint(random.uniform(3.33, 9.99))\n\nList = [\"saeid\", \"dehghan\", \"python\", \"php\"]\nrandom.shuffle(List)\nprint(List)\n\n\nprint(random.choices(List))\nprint(random.choice(List))\n\nList2 = [\"pyy\", \"web2py\", \"chainer\", \"Boost\", \"pandas\"]\nList2.append(\"django\")\nList2.extend([\"TensorFlow\", \"PyTorch\", 2020, 2021])\nList2.insert(4, \"FastText\")\nprint(List2)\n\nList3 = [6434, 6547434, 9786544 ,9668990876, 9765324]\nList3.reverse()\nList3.sort()\nprint(List3)",
+          "lines": 24,
+          "bytes": 512
+        },
         {
           "name": "2.py",
           "path": "projects/Python Course Reviews/Review Till 6th Class/2.py",
@@ -2170,7 +2149,7 @@
           "bytes": 591
         }
       ],
-      "keywords": "2.py 3.py 4.py 5.py 6.py 7.py"
+      "keywords": "1.py 2.py 3.py 4.py 5.py 6.py 7.py"
     },
     {
       "id": "review-till-7th-class-python-fundamentals-algorithms",
@@ -2179,8 +2158,8 @@
       "lesson": "Review Till 7th Class",
       "path": "projects/Python Course Reviews/Review Till 7th Class/10.py",
       "description": "Core Python syntax, data types, functions, collections and problem-solving exercises.",
-      "fileCount": 16,
-      "lineCount": 216,
+      "fileCount": 17,
+      "lineCount": 242,
       "files": [
         {
           "name": "10.py",
@@ -2205,6 +2184,14 @@
           "code": "List = [\"saeid\", \"dehghan\", \"python\", \"vscode\", \"php\"]\nprint(\"  \".join(List))\nList.append(\"pycharm\")\nList.extend([\"server\", \"xampp\", \"new\"])\nList.insert(6, \"Network\")\nprint(List)\n\nList_1 = [342343, 543534543254324, 56565465, 767, 545454, 6554, 6756, 56545, 56546]\nList_1.reverse()\nList_1.sort()\nList_1.remove(767)\nprint(List_1)\n\n",
           "lines": 13,
           "bytes": 342
+        },
+        {
+          "name": "17.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/17.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%207th%20Class/17.py",
+          "code": "import random\nList = [\"saeid\", \"dehghan\", \"python\", \"java\"]\n\nif \"saeid\" in List:\n    for x in List:\n        print(random.choice(List))\n        print(random.choices(List))\n\n\nelse:\n    print(\"Yepp\")\n\nprint(random.randint(3, 10))\nprint(random.uniform(6.3, 9.9))\n\nList1 = [1, 2, 4, 4564, 3245345, 5645674565467, 3456789765466767765]\nList1.reverse()\nList1.sort()\nList1.insert(1, 9)\nprint(List1)\nList2 = [\"python\", \"java\", \"kotlin\", \"php\"]\nList2.insert(1, \"Django\")\nList2.append(\"NetworkX\")\nList2.extend([\"vscode\", \"pycharm\"])\nprint(List2[1].isupper())\nprint(\"  \".join(List2))\n",
+          "lines": 26,
+          "bytes": 597
         },
         {
           "name": "2.py",
@@ -2311,28 +2298,49 @@
           "bytes": 192
         }
       ],
-      "keywords": "10.py 11.py 13.py 2.py 3.py 4.py 5.py 6.py 7.py 8.py efwerf.py time_library.py time_library3.py time_library_2.py time_library_4.py time_library_5.py"
+      "keywords": "10.py 11.py 13.py 17.py 2.py 3.py 4.py 5.py 6.py 7.py 8.py efwerf.py time_library.py time_library3.py time_library_2.py time_library_4.py time_library_5.py"
     },
     {
       "id": "review-till-12th-class-web-development-apis",
       "title": "Review Till 12th Class — Web Development & APIs",
       "category": "Web Development & APIs",
       "lesson": "Review Till 12th Class",
-      "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
+      "path": "projects/Python Course Reviews/Review Till 12th Class/6.py",
       "description": "HTTP requests, external services, web APIs and web-related Python tools.",
       "fileCount": 1,
-      "lineCount": 12,
+      "lineCount": 76,
       "files": [
         {
-          "name": "15.py",
-          "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/15.py",
-          "code": "#import requests\nimport time as t\n# url = \"https://angular.io/\"\n# data = requests.get(url)\n# data_j = data.json()\n# print(data_j)\n\nprint(t.time())\nprint(t.localtime())\nfor x in range(20):\n    print(x)\n    t.sleep(2)",
-          "lines": 12,
-          "bytes": 226
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/6.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2012th%20Class/6.py",
+          "code": "import random\nimport requests\nimport time\n\n#  Lists :\n\nList1 = [\"saeid\", \"oop\", \"ml\", \"ai\"]\nList1.insert(2, \"python\")\nList1.append(\"ui\")\nList1.extend([\"pandas\", \"numpy\", \"matplotlib\"])\nprint(List1)\n\nList2 = [3, 6, 66, 6666, 3.3, 1.3, 9.1 , 99, 999, 10000000000 ]\nList2.reverse()\nList2.sort()\nprint(List2)\n\nprint(random.choice(List2))\nprint(random.choices(List2))\nprint(random.uniform(3.3, 9.9))\nprint(random.randint(3, 9))\n\n\n\n\n\nList3 = [\"Telegram_Bot\", \"Instagram\", \"YouTube\", 21]\nList3.remove(21)\nprint(List3)\n\nif \"Telegram_Bot\" in List3:\n    for x in List3:\n        print(x, type(x))\n        print(x, \"check\")\n\n#  Inputs ===>>> Loops ====>>>> While :\n\nUsername = str(input(\"Enter Your Username : \"))\nwhile Username != \"saeiddehghan\":\n    print(\"This is Wrong, Please Retry\")\n    Username = str(input(\"Enter Your Username : \"))\n\nPassword = int(input(\"Enter Your Password : \"))\nwhile Password != 6969669:\n    print(\"This is False\")\n    Password = int(input(\"Enter Your Password : \"))\n\nPhone_Number = int(input(\"Enter Your Phone Number : \"))\nwhile Phone_Number != 9103980037:\n    print(\"Wrong Phone Number\")\n    Phone_Number = int(input(\"Enter Your Phone Number\"))\n\nEmail_Adress = str(input(\"Enter Your Email Adress : \"))\nwhile Email_Adress != \"saeiddehghanbusiness@gmail.com\":\n    print(\"Wrong Structure, Retry\")\n    Email_Adress = str(input(\"Enter Your Email Adress : \"))\n\n#  requests :\n\nurl1 = \"https://www.samsung.com/us/mobile/galaxy-fold/\"\ndata1 = requests.get(url1)\nprint(data1.text)\n\nurl2 = \"https://gadgets.ndtv.com/samsung-galaxy-fold-12084#:~:text=Samsung%20Galaxy%20Fold%20is%20powered,Quick%20Charge%202.0%20fast%20charging.\"\ndata2 = requests.get(url2)\ndata2_j = data2.json()\nprint(data2_j)\n\nToken = \"8fb3142b589b277713e3955ffb213233\"\nurl = f\"https://api.openweathermap.org/data/2.5/weather?lat=35&lon=51&appid={Token}\"\ndata = requests.get(url)\ndataj = data.json()\nprint(data_j[\"weather\"][0][\"main\"])\nprint(data_j[\"coord\"][\"lon\"])\n\n\n",
+          "lines": 76,
+          "bytes": 2021
         }
       ],
-      "keywords": "15.py"
+      "keywords": "6.py"
+    },
+    {
+      "id": "review-till-14th-class-web-development-apis",
+      "title": "Review Till 14th Class — Web Development & APIs",
+      "category": "Web Development & APIs",
+      "lesson": "Review Till 14th Class",
+      "path": "projects/Python Course Reviews/Review Till 14th Class/Reviews.py",
+      "description": "HTTP requests, external services, web APIs and web-related Python tools.",
+      "fileCount": 1,
+      "lineCount": 76,
+      "files": [
+        {
+          "name": "Reviews.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/Reviews.py",
+          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%2014th%20Class/Reviews.py",
+          "code": "import random\nimport requests\nimport time\n\n#  Lists :\n\nList1 = [\"saeid\", \"oop\", \"ml\", \"ai\"]\nList1.insert(2, \"python\")\nList1.append(\"ui\")\nList1.extend([\"pandas\", \"numpy\", \"matplotlib\"])\nprint(List1)\n\nList2 = [3, 6, 66, 6666, 3.3, 1.3, 9.1 , 99, 999, 10000000000 ]\nList2.reverse()\nList2.sort()\nprint(List2)\n\nprint(random.choice(List2))\nprint(random.choices(List2))\nprint(random.uniform(3.3, 9.9))\nprint(random.randint(3, 9))\n\n\n\n\n\nList3 = [\"Telegram_Bot\", \"Instagram\", \"YouTube\", 21]\nList3.remove(21)\nprint(List3)\n\nif \"Telegram_Bot\" in List3:\n    for x in List3:\n        print(x, type(x))\n        print(x, \"check\")\n\n#  Inputs ===>>> Loops ====>>>> While :\n\nUsername = str(input(\"Enter Your Username : \"))\nwhile Username != \"saeiddehghan\":\n    print(\"This is Wrong, Please Retry\")\n    Username = str(input(\"Enter Your Username : \"))\n\nPassword = int(input(\"Enter Your Password : \"))\nwhile Password != 6969669:\n    print(\"This is False\")\n    Password = int(input(\"Enter Your Password : \"))\n\nPhone_Number = int(input(\"Enter Your Phone Number : \"))\nwhile Phone_Number != 9103980037:\n    print(\"Wrong Phone Number\")\n    Phone_Number = int(input(\"Enter Your Phone Number\"))\n\nEmail_Adress = str(input(\"Enter Your Email Adress : \"))\nwhile Email_Adress != \"saeiddehghanbusiness@gmail.com\":\n    print(\"Wrong Structure, Retry\")\n    Email_Adress = str(input(\"Enter Your Email Adress : \"))\n\n#  requests :\n\nurl1 = \"https://www.samsung.com/us/mobile/galaxy-fold/\"\ndata1 = requests.get(url1)\nprint(data1.text)\n\nurl2 = \"https://gadgets.ndtv.com/samsung-galaxy-fold-12084#:~:text=Samsung%20Galaxy%20Fold%20is%20powered,Quick%20Charge%202.0%20fast%20charging.\"\ndata2 = requests.get(url2)\ndata2_j = data2.json()\nprint(data2_j)\n\nToken = \"8fb3142b589b277713e3955ffb213233\"\nurl = f\"https://api.openweathermap.org/data/2.5/weather?lat=35&lon=51&appid={Token}\"\ndata = requests.get(url)\ndataj = data.json()\nprint(data_j[\"weather\"][0][\"main\"])\nprint(data_j[\"coord\"][\"lon\"])\n\n\n",
+          "lines": 76,
+          "bytes": 2021
+        }
+      ],
+      "keywords": "reviews.py"
     },
     {
       "id": "review-till-15th-class-web-development-apis",
@@ -2383,8 +2391,8 @@
       "lesson": "Review Till 7th Class",
       "path": "projects/Python Course Reviews/Review Till 7th Class/1.py",
       "description": "HTTP requests, external services, web APIs and web-related Python tools.",
-      "fileCount": 12,
-      "lineCount": 120,
+      "fileCount": 11,
+      "lineCount": 94,
       "files": [
         {
           "name": "1.py",
@@ -2417,14 +2425,6 @@
           "code": "import requests\nurl = \"https://www.python.org/\"\ndata = requests.get(url)\nprint(data.text)",
           "lines": 4,
           "bytes": 92
-        },
-        {
-          "name": "17.py",
-          "path": "projects/Python Course Reviews/Review Till 7th Class/17.py",
-          "raw": "https://raw.githubusercontent.com/saaeiddev/Python/main/projects/Python%20Course%20Reviews/Review%20Till%207th%20Class/17.py",
-          "code": "import random\nList = [\"saeid\", \"dehghan\", \"python\", \"java\"]\n\nif \"saeid\" in List:\n    for x in List:\n        print(random.choice(List))\n        print(random.choices(List))\n\n\nelse:\n    print(\"Yepp\")\n\nprint(random.randint(3, 10))\nprint(random.uniform(6.3, 9.9))\n\nList1 = [1, 2, 4, 4564, 3245345, 5645674565467, 3456789765466767765]\nList1.reverse()\nList1.sort()\nList1.insert(1, 9)\nprint(List1)\nList2 = [\"python\", \"java\", \"kotlin\", \"php\"]\nList2.insert(1, \"Django\")\nList2.append(\"NetworkX\")\nList2.extend([\"vscode\", \"pycharm\"])\nprint(List2[1].isupper())\nprint(\"  \".join(List2))\n",
-          "lines": 26,
-          "bytes": 597
         },
         {
           "name": "18.py",
@@ -2483,7 +2483,7 @@
           "bytes": 126
         }
       ],
-      "keywords": "1.py 14.py 15.py 16.py 17.py 18.py 19.py 20.py 21.py 9.py requests.py requests_2.py"
+      "keywords": "1.py 14.py 15.py 16.py 18.py 19.py 20.py 21.py 9.py requests.py requests_2.py"
     },
     {
       "id": "review-till-8th-class-web-development-apis",
