@@ -1,0 +1,5 @@
+file = open("My_Skills.txt", "w+")
+file.write("Best Skills in The Universes")
+file.read()
+file.readlines()
+file.close()

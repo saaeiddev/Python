@@ -1,0 +1,14 @@
+class Saeidbank():
+    def __init__(self, name, lastname, job,  balance):
+        self.name = name
+        self.lastname = lastname
+        self.job = job
+        self.balance = balance
+
+acc1 = Saeidbank("john", "oxford", "financialmanager", 1000000)
+acc2 = Saeidbank("mike", "newman", "manager", 1000000)
+acc3 = Saeidbank("henry", "hill", "seller", 10000000000)
+
+print(f"acc1. name : {acc1.name} --- acc1. lastname : {acc1.lastname} --- acc1. job : {acc1.job} --- acc1. balance : {acc1.balance}")
+print(f"acc2. name : {acc2.name} --- acc2. lastname : {acc2.lastname} --- acc2. job : {acc2.job} --- acc2. balance : {acc2.balance}")
+print(f"acc3. name : {acc3.name} --- acc3. lastname : {acc3.lastname} --- acc3. job : {acc3.job} --- acc3. balance : {acc3.balance}")

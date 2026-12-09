@@ -1,0 +1,1514 @@
+{
+  "generatedFrom": "Python Course Reviews (1).rar",
+  "totalProjects": 1,
+  "totalPythonFiles": 249,
+  "categories": [
+    "Python Fundamentals & Algorithms"
+  ],
+  "projects": [
+    {
+      "id": "python-course-reviews",
+      "title": "Python Course Reviews",
+      "category": "Python Fundamentals & Algorithms",
+      "description": "249 Python source file(s) from the original coursework archive.",
+      "fileCount": 249,
+      "sourceFiles": [
+        {
+          "name": "1.py",
+          "path": "projects/Python Course Reviews/Review Till 10th Class/1.py",
+          "lines": 41,
+          "bytes": 1146
+        },
+        {
+          "name": "2.py",
+          "path": "projects/Python Course Reviews/Review Till 10th Class/2.py",
+          "lines": 56,
+          "bytes": 2014
+        },
+        {
+          "name": "3.py",
+          "path": "projects/Python Course Reviews/Review Till 10th Class/3.py",
+          "lines": 54,
+          "bytes": 1657
+        },
+        {
+          "name": "Class Plane B52.py",
+          "path": "projects/Python Course Reviews/Review Till 10th Class/Class Plane B52.py",
+          "lines": 53,
+          "bytes": 1850
+        },
+        {
+          "name": "Class Plane().py",
+          "path": "projects/Python Course Reviews/Review Till 11th Class/Class Plane().py",
+          "lines": 54,
+          "bytes": 1657
+        },
+        {
+          "name": "a_11th_1.py",
+          "path": "projects/Python Course Reviews/Review Till 11th Class/a_11th_1.py",
+          "lines": 31,
+          "bytes": 518
+        },
+        {
+          "name": "b_11th_2.py",
+          "path": "projects/Python Course Reviews/Review Till 11th Class/b_11th_2.py",
+          "lines": 30,
+          "bytes": 1035
+        },
+        {
+          "name": "c_11th_3.py",
+          "path": "projects/Python Course Reviews/Review Till 11th Class/c_11th_3.py",
+          "lines": 46,
+          "bytes": 1095
+        },
+        {
+          "name": "d_11th_4.py",
+          "path": "projects/Python Course Reviews/Review Till 11th Class/d_11th_4.py",
+          "lines": 31,
+          "bytes": 518
+        },
+        {
+          "name": "points.py",
+          "path": "projects/Python Course Reviews/Review Till 11th Class/points.py",
+          "lines": 41,
+          "bytes": 997
+        },
+        {
+          "name": "10.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/10.py",
+          "lines": 3,
+          "bytes": 58
+        },
+        {
+          "name": "11.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/11.py",
+          "lines": 32,
+          "bytes": 657
+        },
+        {
+          "name": "12.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/12.py",
+          "lines": 24,
+          "bytes": 580
+        },
+        {
+          "name": "14.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/14.py",
+          "lines": 16,
+          "bytes": 249
+        },
+        {
+          "name": "15.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/15.py",
+          "lines": 12,
+          "bytes": 226
+        },
+        {
+          "name": "16.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/16.py",
+          "lines": 20,
+          "bytes": 373
+        },
+        {
+          "name": "2.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/2.py",
+          "lines": 38,
+          "bytes": 898
+        },
+        {
+          "name": "3.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/3.py",
+          "lines": 41,
+          "bytes": 997
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/4.py",
+          "lines": 34,
+          "bytes": 784
+        },
+        {
+          "name": "5.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/5.py",
+          "lines": 17,
+          "bytes": 738
+        },
+        {
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/6.py",
+          "lines": 76,
+          "bytes": 2021
+        },
+        {
+          "name": "7.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/7.py",
+          "lines": 0,
+          "bytes": 0
+        },
+        {
+          "name": "8.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/8.py",
+          "lines": 18,
+          "bytes": 375
+        },
+        {
+          "name": "9.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/9.py",
+          "lines": 6,
+          "bytes": 92
+        },
+        {
+          "name": "Point.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/Point.py",
+          "lines": 16,
+          "bytes": 352
+        },
+        {
+          "name": "Strong_Password.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/Strong_Password.py",
+          "lines": 9,
+          "bytes": 284
+        },
+        {
+          "name": "main.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/main.py",
+          "lines": 39,
+          "bytes": 729
+        },
+        {
+          "name": "reviews_pandas_library.py",
+          "path": "projects/Python Course Reviews/Review Till 12th Class/reviews_pandas_library.py",
+          "lines": 26,
+          "bytes": 551
+        },
+        {
+          "name": "Ers bari review.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/Ers bari review.py",
+          "lines": 24,
+          "bytes": 379
+        },
+        {
+          "name": "Reviews.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/Reviews.py",
+          "lines": 76,
+          "bytes": 2021
+        },
+        {
+          "name": "Reviewss.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/Reviewss.py",
+          "lines": 17,
+          "bytes": 738
+        },
+        {
+          "name": "Strong_Password.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/Strong_Password.py",
+          "lines": 9,
+          "bytes": 284
+        },
+        {
+          "name": "class Bank review.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/class Bank review.py",
+          "lines": 27,
+          "bytes": 723
+        },
+        {
+          "name": "class Car 2.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/class Car 2.py",
+          "lines": 55,
+          "bytes": 1008
+        },
+        {
+          "name": "class Car review.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/class Car review.py",
+          "lines": 42,
+          "bytes": 1035
+        },
+        {
+          "name": "class Car.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/class Car.py",
+          "lines": 49,
+          "bytes": 886
+        },
+        {
+          "name": "date_time_library_1.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/date_time_library_1.py",
+          "lines": 20,
+          "bytes": 395
+        },
+        {
+          "name": "date_time_library_2.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/date_time_library_2.py",
+          "lines": 20,
+          "bytes": 395
+        },
+        {
+          "name": "numpy & pandas data science.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/numpy & pandas data science.py",
+          "lines": 57,
+          "bytes": 1625
+        },
+        {
+          "name": "numpy & pandas libraries 1.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/numpy & pandas libraries 1.py",
+          "lines": 30,
+          "bytes": 586
+        },
+        {
+          "name": "numpy & pandas libraries 2.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/numpy & pandas libraries 2.py",
+          "lines": 17,
+          "bytes": 442
+        },
+        {
+          "name": "numpy & pandas libraries 3.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/numpy & pandas libraries 3.py",
+          "lines": 57,
+          "bytes": 1625
+        },
+        {
+          "name": "numpy & pandas.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/numpy & pandas.py",
+          "lines": 57,
+          "bytes": 1610
+        },
+        {
+          "name": "time_library.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/time_library.py",
+          "lines": 14,
+          "bytes": 309
+        },
+        {
+          "name": "time_library_2.py",
+          "path": "projects/Python Course Reviews/Review Till 14th Class/time_library_2.py",
+          "lines": 6,
+          "bytes": 106
+        },
+        {
+          "name": "3.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/3.py",
+          "lines": 8,
+          "bytes": 221
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/4.py",
+          "lines": 25,
+          "bytes": 623
+        },
+        {
+          "name": "5.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/5.py",
+          "lines": 38,
+          "bytes": 898
+        },
+        {
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/6.py",
+          "lines": 5,
+          "bytes": 111
+        },
+        {
+          "name": "7.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/7.py",
+          "lines": 22,
+          "bytes": 405
+        },
+        {
+          "name": "Inheritance.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/Inheritance.py",
+          "lines": 22,
+          "bytes": 381
+        },
+        {
+          "name": "Matplotlib library charts.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/Matplotlib library charts.py",
+          "lines": 25,
+          "bytes": 623
+        },
+        {
+          "name": "connection.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/connection.py",
+          "lines": 15,
+          "bytes": 419
+        },
+        {
+          "name": "library_matplotlib_charts1.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/library_matplotlib_charts1.py",
+          "lines": 32,
+          "bytes": 608
+        },
+        {
+          "name": "library_matplotlib_charts2.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/library_matplotlib_charts2.py",
+          "lines": 35,
+          "bytes": 642
+        },
+        {
+          "name": "library_matplotlib_charts3.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/library_matplotlib_charts3.py",
+          "lines": 72,
+          "bytes": 1452
+        },
+        {
+          "name": "r_class_python.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/r_class_python.py",
+          "lines": 11,
+          "bytes": 449
+        },
+        {
+          "name": "re.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/re.py",
+          "lines": 5,
+          "bytes": 86
+        },
+        {
+          "name": "select data functions.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/select data functions.py",
+          "lines": 24,
+          "bytes": 599
+        },
+        {
+          "name": "threading.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/threading.py",
+          "lines": 30,
+          "bytes": 604
+        },
+        {
+          "name": "update data functions.py",
+          "path": "projects/Python Course Reviews/Review Till 15th Class/update data functions.py",
+          "lines": 19,
+          "bytes": 536
+        },
+        {
+          "name": "1.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/1.py",
+          "lines": 6,
+          "bytes": 346
+        },
+        {
+          "name": "10.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/10.py",
+          "lines": 6,
+          "bytes": 127
+        },
+        {
+          "name": "11.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/11.py",
+          "lines": 33,
+          "bytes": 545
+        },
+        {
+          "name": "12.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/12.py",
+          "lines": 15,
+          "bytes": 202
+        },
+        {
+          "name": "13.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/13.py",
+          "lines": 6,
+          "bytes": 338
+        },
+        {
+          "name": "14.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/14.py",
+          "lines": 8,
+          "bytes": 357
+        },
+        {
+          "name": "15.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/15.py",
+          "lines": 63,
+          "bytes": 1245
+        },
+        {
+          "name": "16.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/16.py",
+          "lines": 6,
+          "bytes": 340
+        },
+        {
+          "name": "17.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/17.py",
+          "lines": 6,
+          "bytes": 339
+        },
+        {
+          "name": "18.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/18.py",
+          "lines": 6,
+          "bytes": 349
+        },
+        {
+          "name": "19.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/19.py",
+          "lines": 6,
+          "bytes": 354
+        },
+        {
+          "name": "2.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/2.py",
+          "lines": 7,
+          "bytes": 347
+        },
+        {
+          "name": "20.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/20.py",
+          "lines": 10,
+          "bytes": 220
+        },
+        {
+          "name": "21.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/21.py",
+          "lines": 135,
+          "bytes": 3175
+        },
+        {
+          "name": "22.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/22.py",
+          "lines": 6,
+          "bytes": 191
+        },
+        {
+          "name": "3.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/3.py",
+          "lines": 33,
+          "bytes": 813
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/4.py",
+          "lines": 47,
+          "bytes": 825
+        },
+        {
+          "name": "5.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/5.py",
+          "lines": 28,
+          "bytes": 525
+        },
+        {
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/6.py",
+          "lines": 6,
+          "bytes": 339
+        },
+        {
+          "name": "7.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/7.py",
+          "lines": 6,
+          "bytes": 341
+        },
+        {
+          "name": "8.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/8.py",
+          "lines": 6,
+          "bytes": 338
+        },
+        {
+          "name": "9.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/9.py",
+          "lines": 23,
+          "bytes": 634
+        },
+        {
+          "name": "Class and Inheritance.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Class and Inheritance.py",
+          "lines": 109,
+          "bytes": 2650
+        },
+        {
+          "name": "DataBase_SQL_host.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/DataBase_SQL_host.py",
+          "lines": 6,
+          "bytes": 355
+        },
+        {
+          "name": "Review_DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Review_DataBase.py",
+          "lines": 6,
+          "bytes": 356
+        },
+        {
+          "name": "Reviews_DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviews_DataBase.py",
+          "lines": 9,
+          "bytes": 437
+        },
+        {
+          "name": "Reviews_DataBase16.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviews_DataBase16.py",
+          "lines": 10,
+          "bytes": 354
+        },
+        {
+          "name": "Reviews_DataBase_16-2.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviews_DataBase_16-2.py",
+          "lines": 14,
+          "bytes": 436
+        },
+        {
+          "name": "Reviews__DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviews__DataBase.py",
+          "lines": 8,
+          "bytes": 452
+        },
+        {
+          "name": "Reviews__DataBase16-1.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviews__DataBase16-1.py",
+          "lines": 10,
+          "bytes": 360
+        },
+        {
+          "name": "Reviews_______DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviews_______DataBase.py",
+          "lines": 7,
+          "bytes": 351
+        },
+        {
+          "name": "Reviewss_DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviewss_DataBase.py",
+          "lines": 9,
+          "bytes": 442
+        },
+        {
+          "name": "Reviewss___Database.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviewss___Database.py",
+          "lines": 8,
+          "bytes": 435
+        },
+        {
+          "name": "Reviewsss_DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/Reviewsss_DataBase.py",
+          "lines": 8,
+          "bytes": 445
+        },
+        {
+          "name": "select data functions.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/select data functions.py",
+          "lines": 24,
+          "bytes": 591
+        },
+        {
+          "name": "update data functions.py",
+          "path": "projects/Python Course Reviews/Review Till 16th Class/update data functions.py",
+          "lines": 19,
+          "bytes": 527
+        },
+        {
+          "name": "1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/1.py",
+          "lines": 7,
+          "bytes": 113
+        },
+        {
+          "name": "10.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/10.py",
+          "lines": 11,
+          "bytes": 358
+        },
+        {
+          "name": "11.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/11.py",
+          "lines": 32,
+          "bytes": 933
+        },
+        {
+          "name": "12.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/12.py",
+          "lines": 13,
+          "bytes": 399
+        },
+        {
+          "name": "14.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/14.py",
+          "lines": 28,
+          "bytes": 642
+        },
+        {
+          "name": "15.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/15.py",
+          "lines": 6,
+          "bytes": 118
+        },
+        {
+          "name": "16.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/16.py",
+          "lines": 33,
+          "bytes": 742
+        },
+        {
+          "name": "17.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/17.py",
+          "lines": 6,
+          "bytes": 372
+        },
+        {
+          "name": "18.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/18.py",
+          "lines": 8,
+          "bytes": 507
+        },
+        {
+          "name": "19.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/19.py",
+          "lines": 7,
+          "bytes": 305
+        },
+        {
+          "name": "2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/2.py",
+          "lines": 17,
+          "bytes": 307
+        },
+        {
+          "name": "20.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/20.py",
+          "lines": 23,
+          "bytes": 615
+        },
+        {
+          "name": "21.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/21.py",
+          "lines": 52,
+          "bytes": 1038
+        },
+        {
+          "name": "22.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/22.py",
+          "lines": 51,
+          "bytes": 918
+        },
+        {
+          "name": "3.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/3.py",
+          "lines": 32,
+          "bytes": 541
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/4.py",
+          "lines": 9,
+          "bytes": 195
+        },
+        {
+          "name": "4_1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/4_1.py",
+          "lines": 5,
+          "bytes": 164
+        },
+        {
+          "name": "4_2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/4_2.py",
+          "lines": 6,
+          "bytes": 110
+        },
+        {
+          "name": "4_3.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/4_3.py",
+          "lines": 12,
+          "bytes": 150
+        },
+        {
+          "name": "5.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/5.py",
+          "lines": 10,
+          "bytes": 151
+        },
+        {
+          "name": "5_1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/5_1.py",
+          "lines": 15,
+          "bytes": 176
+        },
+        {
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/6.py",
+          "lines": 6,
+          "bytes": 325
+        },
+        {
+          "name": "7.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/7.py",
+          "lines": 8,
+          "bytes": 425
+        },
+        {
+          "name": "8.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/8.py",
+          "lines": 8,
+          "bytes": 411
+        },
+        {
+          "name": "9.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/9.py",
+          "lines": 8,
+          "bytes": 326
+        },
+        {
+          "name": "DataBase 1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/DataBase 1.py",
+          "lines": 6,
+          "bytes": 341
+        },
+        {
+          "name": "DataBase 2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/DataBase 2.py",
+          "lines": 6,
+          "bytes": 338
+        },
+        {
+          "name": "Kaggle_Data_1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Kaggle_Data_1.py",
+          "lines": 7,
+          "bytes": 111
+        },
+        {
+          "name": "Kaggle_Data_2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Kaggle_Data_2.py",
+          "lines": 5,
+          "bytes": 131
+        },
+        {
+          "name": "Kaggle_Data_3.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Kaggle_Data_3.py",
+          "lines": 5,
+          "bytes": 111
+        },
+        {
+          "name": "Review__DataBase_17th_18.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Review__DataBase_17th_18.py",
+          "lines": 6,
+          "bytes": 343
+        },
+        {
+          "name": "Reviews_DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviews_DataBase.py",
+          "lines": 9,
+          "bytes": 437
+        },
+        {
+          "name": "Reviews_DataBase16.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviews_DataBase16.py",
+          "lines": 10,
+          "bytes": 354
+        },
+        {
+          "name": "Reviews_DataBase_16-2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviews_DataBase_16-2.py",
+          "lines": 14,
+          "bytes": 436
+        },
+        {
+          "name": "Reviews_DataBase_18-2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviews_DataBase_18-2.py",
+          "lines": 8,
+          "bytes": 431
+        },
+        {
+          "name": "Reviews__DataBase16-1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviews__DataBase16-1.py",
+          "lines": 10,
+          "bytes": 360
+        },
+        {
+          "name": "Reviewss_DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviewss_DataBase.py",
+          "lines": 9,
+          "bytes": 442
+        },
+        {
+          "name": "Reviewss_DataBase_smart.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviewss_DataBase_smart.py",
+          "lines": 6,
+          "bytes": 369
+        },
+        {
+          "name": "Reviewss_DataBase_smart_2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviewss_DataBase_smart_2.py",
+          "lines": 8,
+          "bytes": 459
+        },
+        {
+          "name": "Reviewss_DataBase_smart_3.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviewss_DataBase_smart_3.py",
+          "lines": 17,
+          "bytes": 422
+        },
+        {
+          "name": "Reviewss_DataBase_smart_4.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviewss_DataBase_smart_4.py",
+          "lines": 7,
+          "bytes": 305
+        },
+        {
+          "name": "Reviewss___Database.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviewss___Database.py",
+          "lines": 8,
+          "bytes": 435
+        },
+        {
+          "name": "Reviewsss_DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/Reviewsss_DataBase.py",
+          "lines": 8,
+          "bytes": 445
+        },
+        {
+          "name": "_file.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/_file.py",
+          "lines": 29,
+          "bytes": 601
+        },
+        {
+          "name": "a_2_.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/a_2_.py",
+          "lines": 34,
+          "bytes": 556
+        },
+        {
+          "name": "a__Class and Inheritance.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/a__Class and Inheritance.py",
+          "lines": 109,
+          "bytes": 2650
+        },
+        {
+          "name": "a__DataBase.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/a__DataBase.py",
+          "lines": 6,
+          "bytes": 341
+        },
+        {
+          "name": "b_reviewsss.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/b_reviewsss.py",
+          "lines": 5,
+          "bytes": 96
+        },
+        {
+          "name": "bb_reviewss.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/bb_reviewss.py",
+          "lines": 2,
+          "bytes": 74
+        },
+        {
+          "name": "c_class_bank.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/c_class_bank.py",
+          "lines": 31,
+          "bytes": 720
+        },
+        {
+          "name": "c_class_car.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/c_class_car.py",
+          "lines": 23,
+          "bytes": 612
+        },
+        {
+          "name": "c_class_points.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/c_class_points.py",
+          "lines": 70,
+          "bytes": 1703
+        },
+        {
+          "name": "cdgh.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/cdgh.py",
+          "lines": 69,
+          "bytes": 1239
+        },
+        {
+          "name": "d_DataBase_Reviews.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/d_DataBase_Reviews.py",
+          "lines": 6,
+          "bytes": 326
+        },
+        {
+          "name": "d_DataBase_Reviews_2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/d_DataBase_Reviews_2.py",
+          "lines": 9,
+          "bytes": 484
+        },
+        {
+          "name": "d_DataBase_Reviews_3.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/d_DataBase_Reviews_3.py",
+          "lines": 7,
+          "bytes": 312
+        },
+        {
+          "name": "dd_2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/dd_2.py",
+          "lines": 8,
+          "bytes": 453
+        },
+        {
+          "name": "dd_3.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/dd_3.py",
+          "lines": 8,
+          "bytes": 305
+        },
+        {
+          "name": "dd___.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/dd___.py",
+          "lines": 43,
+          "bytes": 1196
+        },
+        {
+          "name": "fdbg.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/fdbg.py",
+          "lines": 20,
+          "bytes": 292
+        },
+        {
+          "name": "ff.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/ff.py",
+          "lines": 51,
+          "bytes": 1088
+        },
+        {
+          "name": "fun_.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/fun_.py",
+          "lines": 13,
+          "bytes": 155
+        },
+        {
+          "name": "kaggle_data.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/kaggle_data.py",
+          "lines": 2,
+          "bytes": 23
+        },
+        {
+          "name": "ljghhb.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/ljghhb.py",
+          "lines": 72,
+          "bytes": 1103
+        },
+        {
+          "name": "np & pd & plt.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd & plt.py",
+          "lines": 47,
+          "bytes": 825
+        },
+        {
+          "name": "np & pd.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/np & pd.py",
+          "lines": 33,
+          "bytes": 545
+        },
+        {
+          "name": "pgc_1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/pgc_1.py",
+          "lines": 72,
+          "bytes": 1103
+        },
+        {
+          "name": "pgc_2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/pgc_2.py",
+          "lines": 46,
+          "bytes": 1006
+        },
+        {
+          "name": "r_.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/r_.py",
+          "lines": 21,
+          "bytes": 387
+        },
+        {
+          "name": "rb_.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/rb_.py",
+          "lines": 6,
+          "bytes": 127
+        },
+        {
+          "name": "rr__.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/rr__.py",
+          "lines": 15,
+          "bytes": 400
+        },
+        {
+          "name": "rrr.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/rrr.py",
+          "lines": 15,
+          "bytes": 368
+        },
+        {
+          "name": "sql_db.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/sql_db.py",
+          "lines": 6,
+          "bytes": 351
+        },
+        {
+          "name": "sql_db_2.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/sql_db_2.py",
+          "lines": 8,
+          "bytes": 454
+        },
+        {
+          "name": "sql_db_3.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/sql_db_3.py",
+          "lines": 7,
+          "bytes": 305
+        },
+        {
+          "name": "t_1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/t_1.py",
+          "lines": 72,
+          "bytes": 1103
+        },
+        {
+          "name": "tfhb.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/tfhb.py",
+          "lines": 57,
+          "bytes": 1258
+        },
+        {
+          "name": "threading 1.py",
+          "path": "projects/Python Course Reviews/Review Till 17th Class/threading 1.py",
+          "lines": 28,
+          "bytes": 525
+        },
+        {
+          "name": "Data_Types_In_Python.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Data_Types_In_Python.py",
+          "lines": 57,
+          "bytes": 1312
+        },
+        {
+          "name": "Dictionary.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Dictionary.py",
+          "lines": 37,
+          "bytes": 694
+        },
+        {
+          "name": "Dynamical_Data_Type.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Dynamical_Data_Type.py",
+          "lines": 15,
+          "bytes": 131
+        },
+        {
+          "name": "Function.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Function.py",
+          "lines": 14,
+          "bytes": 246
+        },
+        {
+          "name": "Index.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Index.py",
+          "lines": 16,
+          "bytes": 240
+        },
+        {
+          "name": "Input.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Input.py",
+          "lines": 21,
+          "bytes": 589
+        },
+        {
+          "name": "Libraries(random).py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Libraries(random).py",
+          "lines": 6,
+          "bytes": 212
+        },
+        {
+          "name": "Libraries(random)2.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Libraries(random)2.py",
+          "lines": 4,
+          "bytes": 84
+        },
+        {
+          "name": "Libraries(random)3.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Libraries(random)3.py",
+          "lines": 2,
+          "bytes": 44
+        },
+        {
+          "name": "Lists.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Lists.py",
+          "lines": 12,
+          "bytes": 367
+        },
+        {
+          "name": "Lists2.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Lists2.py",
+          "lines": 10,
+          "bytes": 207
+        },
+        {
+          "name": "Log_file_Open(text).py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Log_file_Open(text).py",
+          "lines": 6,
+          "bytes": 168
+        },
+        {
+          "name": "Log_file_Open(text)2.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Log_file_Open(text)2.py",
+          "lines": 4,
+          "bytes": 108
+        },
+        {
+          "name": "Variable_And_Data.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/Variable_And_Data.py",
+          "lines": 18,
+          "bytes": 390
+        },
+        {
+          "name": "ord.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/ord.py",
+          "lines": 4,
+          "bytes": 80
+        },
+        {
+          "name": "random_randint.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/random_randint.py",
+          "lines": 12,
+          "bytes": 249
+        },
+        {
+          "name": "randomrandintrandom.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/randomrandintrandom.py",
+          "lines": 3,
+          "bytes": 78
+        },
+        {
+          "name": "wfg.py",
+          "path": "projects/Python Course Reviews/Review Till 5th Class/wfg.py",
+          "lines": 8,
+          "bytes": 186
+        },
+        {
+          "name": "1.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/1.py",
+          "lines": 24,
+          "bytes": 512
+        },
+        {
+          "name": "2.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/2.py",
+          "lines": 19,
+          "bytes": 497
+        },
+        {
+          "name": "3.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/3.py",
+          "lines": 13,
+          "bytes": 305
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/4.py",
+          "lines": 3,
+          "bytes": 107
+        },
+        {
+          "name": "5.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/5.py",
+          "lines": 23,
+          "bytes": 716
+        },
+        {
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/6.py",
+          "lines": 18,
+          "bytes": 509
+        },
+        {
+          "name": "7.py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/7.py",
+          "lines": 20,
+          "bytes": 591
+        },
+        {
+          "name": "SkQ_Game(Function).py",
+          "path": "projects/Python Course Reviews/Review Till 6th Class/SkQ_Game(Function).py",
+          "lines": 21,
+          "bytes": 459
+        },
+        {
+          "name": "1.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/1.py",
+          "lines": 4,
+          "bytes": 129
+        },
+        {
+          "name": "10.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/10.py",
+          "lines": 20,
+          "bytes": 473
+        },
+        {
+          "name": "11.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/11.py",
+          "lines": 25,
+          "bytes": 838
+        },
+        {
+          "name": "12.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/12.py",
+          "lines": 19,
+          "bytes": 616
+        },
+        {
+          "name": "13.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/13.py",
+          "lines": 13,
+          "bytes": 342
+        },
+        {
+          "name": "14.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/14.py",
+          "lines": 5,
+          "bytes": 94
+        },
+        {
+          "name": "15.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/15.py",
+          "lines": 33,
+          "bytes": 602
+        },
+        {
+          "name": "16.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/16.py",
+          "lines": 4,
+          "bytes": 92
+        },
+        {
+          "name": "17.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/17.py",
+          "lines": 26,
+          "bytes": 597
+        },
+        {
+          "name": "18.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/18.py",
+          "lines": 5,
+          "bytes": 101
+        },
+        {
+          "name": "19.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/19.py",
+          "lines": 13,
+          "bytes": 199
+        },
+        {
+          "name": "2.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/2.py",
+          "lines": 36,
+          "bytes": 612
+        },
+        {
+          "name": "20.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/20.py",
+          "lines": 10,
+          "bytes": 265
+        },
+        {
+          "name": "21.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/21.py",
+          "lines": 8,
+          "bytes": 160
+        },
+        {
+          "name": "3.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/3.py",
+          "lines": 10,
+          "bytes": 235
+        },
+        {
+          "name": "4.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/4.py",
+          "lines": 21,
+          "bytes": 411
+        },
+        {
+          "name": "5.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/5.py",
+          "lines": 21,
+          "bytes": 517
+        },
+        {
+          "name": "6.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/6.py",
+          "lines": 20,
+          "bytes": 345
+        },
+        {
+          "name": "7.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/7.py",
+          "lines": 5,
+          "bytes": 123
+        },
+        {
+          "name": "8.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/8.py",
+          "lines": 3,
+          "bytes": 142
+        },
+        {
+          "name": "9.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/9.py",
+          "lines": 4,
+          "bytes": 123
+        },
+        {
+          "name": "efwerf.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/efwerf.py",
+          "lines": 0,
+          "bytes": 0
+        },
+        {
+          "name": "requests.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/requests.py",
+          "lines": 4,
+          "bytes": 125
+        },
+        {
+          "name": "requests_2.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/requests_2.py",
+          "lines": 4,
+          "bytes": 126
+        },
+        {
+          "name": "time_library.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/time_library.py",
+          "lines": 4,
+          "bytes": 195
+        },
+        {
+          "name": "time_library3.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/time_library3.py",
+          "lines": 9,
+          "bytes": 144
+        },
+        {
+          "name": "time_library_2.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/time_library_2.py",
+          "lines": 3,
+          "bytes": 150
+        },
+        {
+          "name": "time_library_4.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/time_library_4.py",
+          "lines": 14,
+          "bytes": 311
+        },
+        {
+          "name": "time_library_5.py",
+          "path": "projects/Python Course Reviews/Review Till 7th Class/time_library_5.py",
+          "lines": 12,
+          "bytes": 192
+        },
+        {
+          "name": "2.py",
+          "path": "projects/Python Course Reviews/Review Till 8th Class/2.py",
+          "lines": 8,
+          "bytes": 200
+        },
+        {
+          "name": "main.py",
+          "path": "projects/Python Course Reviews/Review Till 8th Class/main.py",
+          "lines": 5,
+          "bytes": 160
+        },
+        {
+          "name": "11.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/11.py",
+          "lines": 14,
+          "bytes": 778
+        },
+        {
+          "name": "11_1.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/11_1.py",
+          "lines": 31,
+          "bytes": 1217
+        },
+        {
+          "name": "Bank(Class).py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Bank(Class).py",
+          "lines": 29,
+          "bytes": 847
+        },
+        {
+          "name": "Bank_Account.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Bank_Account.py",
+          "lines": 25,
+          "bytes": 1270
+        },
+        {
+          "name": "Bank_Account9.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Bank_Account9.py",
+          "lines": 44,
+          "bytes": 1986
+        },
+        {
+          "name": "Bank_Class.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Bank_Class.py",
+          "lines": 31,
+          "bytes": 1086
+        },
+        {
+          "name": "Class 10.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class 10.py",
+          "lines": 14,
+          "bytes": 668
+        },
+        {
+          "name": "Class 6.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class 6.py",
+          "lines": 10,
+          "bytes": 571
+        },
+        {
+          "name": "Class 7.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class 7.py",
+          "lines": 9,
+          "bytes": 439
+        },
+        {
+          "name": "Class 9th 2.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class 9th 2.py",
+          "lines": 7,
+          "bytes": 235
+        },
+        {
+          "name": "Class 9th 3.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class 9th 3.py",
+          "lines": 33,
+          "bytes": 1200
+        },
+        {
+          "name": "Class 9th_1.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class 9th_1.py",
+          "lines": 11,
+          "bytes": 540
+        },
+        {
+          "name": "Class2.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class2.py",
+          "lines": 11,
+          "bytes": 378
+        },
+        {
+          "name": "Class3.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Class3.py",
+          "lines": 12,
+          "bytes": 521
+        },
+        {
+          "name": "Human(Class).py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/Human(Class).py",
+          "lines": 12,
+          "bytes": 349
+        },
+        {
+          "name": "main.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/main.py",
+          "lines": 12,
+          "bytes": 343
+        },
+        {
+          "name": "requests.py",
+          "path": "projects/Python Course Reviews/Review Till 9th Class/Class/requests.py",
+          "lines": 10,
+          "bytes": 288
+        }
+      ],
+      "searchText": "python course reviews python course reviews/review till 10th class/1.py python course reviews/review till 10th class/2.py python course reviews/review till 10th class/3.py python course reviews/review till 10th class/class plane b52.py python course reviews/review till 11th class/class plane().py python course reviews/review till 11th class/a_11th_1.py python course reviews/review till 11th class/b_11th_2.py python course reviews/review till 11th class/c_11th_3.py python course reviews/review till 11th class/d_11th_4.py python course reviews/review till 11th class/points.py python course reviews/review till 12th class/10.py python course reviews/review till 12th class/11.py python course reviews/review till 12th class/12.py python course reviews/review till 12th class/14.py python course reviews/review till 12th class/15.py python course reviews/review till 12th class/16.py python course reviews/review till 12th class/2.py python course reviews/review till 12th class/3.py python course reviews/review till 12th class/4.py python course reviews/review till 12th class/5.py python course reviews/review till 12th class/6.py python course reviews/review till 12th class/7.py python course reviews/review till 12th class/8.py python course reviews/review till 12th class/9.py python course reviews/review till 12th class/point.py python course reviews/review till 12th class/strong_password.py python course reviews/review till 12th class/main.py python course reviews/review till 12th class/reviews_pandas_library.py python course reviews/review till 14th class/ers bari review.py python course reviews/review till 14th class/reviews.py python course reviews/review till 14th class/reviewss.py python course reviews/review till 14th class/strong_password.py python course reviews/review till 14th class/class bank review.py python course reviews/review till 14th class/class car 2.py python course reviews/review till 14th class/class car review.py python course reviews/review till 14th class/class car.py python course reviews/review till 14th class/date_time_library_1.py python course reviews/review till 14th class/date_time_library_2.py python course reviews/review till 14th class/numpy & pandas data science.py python course reviews/review till 14th class/numpy & pandas libraries 1.py python course reviews/review till 14th class/numpy & pandas libraries 2.py python course reviews/review till 14th class/numpy & pandas libraries 3.py python course reviews/review till 14th class/numpy & pandas.py python course reviews/review till 14th class/time_library.py python course reviews/review till 14th class/time_library_2.py python course reviews/review till 15th class/3.py python course reviews/review till 15th class/4.py python course reviews/review till 15th class/5.py python course reviews/review till 15th class/6.py python course reviews/review till 15th class/7.py python course reviews/review till 15th class/inheritance.py python course reviews/review till 15th class/matplotlib library charts.py python course reviews/review till 15th class/connection.py python course reviews/review till 15th class/library_matplotlib_charts1.py python course reviews/review till 15th class/library_matplotlib_charts2.py python course reviews/review till 15th class/library_matplotlib_charts3.py python course reviews/review till 15th class/r_class_python.py python course reviews/review till 15th class/re.py python course reviews/review till 15th class/select data functions.py python course reviews/review till 15th class/threading.py python course reviews/review till 15th class/update data functions.py python course reviews/review till 16th class/1.py python course reviews/review till 16th class/10.py python course reviews/review till 16th class/11.py python course reviews/review till 16th class/12.py python course reviews/review till 16th class/13.py python course reviews/review till 16th class/14.py python course reviews/review till 16th class/15.py python course reviews/review till 16th class/16.py python course reviews/review till 16th class/17.py python course reviews/review till 16th class/18.py python course reviews/review till 16th class/19.py python course reviews/review till 16th class/2.py python course reviews/review till 16th class/20.py python course reviews/review till 16th class/21.py python course reviews/review till 16th class/22.py python course reviews/review till 16th class/3.py python course reviews/review till 16th class/4.py python course reviews/review till 16th class/5.py python course reviews/review till 16th class/6.py python course reviews/review till 16th class/7.py python course reviews/review till 16th class/8.py python course reviews/review till 16th class/9.py python course reviews/review till 16th class/class and inheritance.py python course reviews/review till 16th class/database_sql_host.py python course reviews/review till 16th class/review_database.py python course reviews/review till 16th class/reviews_database.py python course reviews/review till 16th class/reviews_database16.py python course reviews/review till 16th class/reviews_database_16-2.py python course reviews/review till 16th class/reviews__database.py python course reviews/review till 16th class/reviews__database16-1.py python course reviews/review till 16th class/reviews_______database.py python course reviews/review till 16th class/reviewss_database.py python course reviews/review till 16th class/reviewss___database.py python course reviews/review till 16th class/reviewsss_database.py python course reviews/review till 16th class/select data functions.py python course reviews/review till 16th class/update data functions.py python course reviews/review till 17th class/1.py python course reviews/review till 17th class/10.py python course reviews/review till 17th class/11.py python course reviews/review till 17th class/12.py python course reviews/review till 17th class/14.py python course reviews/review till 17th class/15.py python course reviews/review till 17th class/16.py python course reviews/review till 17th class/17.py python course reviews/review till 17th class/18.py python course reviews/review till 17th class/19.py python course reviews/review till 17th class/2.py python course reviews/review till 17th class/20.py python course reviews/review till 17th class/21.py python course reviews/review till 17th class/22.py python course reviews/review till 17th class/3.py python course reviews/review till 17th class/4.py python course reviews/review till 17th class/4_1.py python course reviews/review till 17th class/4_2.py python course reviews/review till 17th class/4_3.py python course reviews/review till 17th class/5.py python course reviews/review till 17th class/5_1.py python course reviews/review till 17th class/6.py python course reviews/review till 17th class/7.py python course reviews/review till 17th class/8.py python course reviews/review till 17th class/9.py python course reviews/review till 17th class/database 1.py python course reviews/review till 17th class/database 2.py python course reviews/review till 17th class/kaggle_data_1.py python course reviews/review till 17th class/kaggle_data_2.py python course reviews/review till 17th class/kaggle_data_3.py python course reviews/review till 17th class/review__database_17th_18.py python course reviews/review till 17th class/reviews_database.py python course reviews/review till 17th class/reviews_database16.py python course reviews/review till 17th class/reviews_database_16-2.py python course reviews/review till 17th class/reviews_database_18-2.py python course reviews/review till 17th class/reviews__database16-1.py python course reviews/review till 17th class/reviewss_database.py python course reviews/review till 17th class/reviewss_database_smart.py python course reviews/review till 17th class/reviewss_database_smart_2.py python course reviews/review till 17th class/reviewss_database_smart_3.py python course reviews/review till 17th class/reviewss_database_smart_4.py python course reviews/review till 17th class/reviewss___database.py python course reviews/review till 17th class/reviewsss_database.py python course reviews/review till 17th class/_file.py python course reviews/review till 17th class/a_2_.py python course reviews/review till 17th class/a__class and inheritance.py python course reviews/review till 17th class/a__database.py python course reviews/review till 17th class/b_reviewsss.py python course reviews/review till 17th class/bb_reviewss.py python course reviews/review till 17th class/c_class_bank.py python course reviews/review till 17th class/c_class_car.py python course reviews/review till 17th class/c_class_points.py python course reviews/review till 17th class/cdgh.py python course reviews/review till 17th class/d_database_reviews.py python course reviews/review till 17th class/d_database_reviews_2.py python course reviews/review till 17th class/d_database_reviews_3.py python course reviews/review till 17th class/dd_2.py python course reviews/review till 17th class/dd_3.py python course reviews/review till 17th class/dd___.py python course reviews/review till 17th class/fdbg.py python course reviews/review till 17th class/ff.py python course reviews/review till 17th class/fun_.py python course reviews/review till 17th class/kaggle_data.py python course reviews/review till 17th class/ljghhb.py python course reviews/review till 17th class/np & pd & plt.py python course reviews/review till 17th class/np & pd.py python course reviews/review till 17th class/pgc_1.py python course reviews/review till 17th class/pgc_2.py python course reviews/review till 17th class/r_.py python course reviews/review till 17th class/rb_.py python course reviews/review till 17th class/rr__.py python course reviews/review till 17th class/rrr.py python course reviews/review till 17th class/sql_db.py python course reviews/review till 17th class/sql_db_2.py python course reviews/review till 17th class/sql_db_3.py python course reviews/review till 17th class/t_1.py python course reviews/review till 17th class/tfhb.py python course reviews/review till 17th class/threading 1.py python course reviews/review till 5th class/data_types_in_python.py python course reviews/review till 5th class/dictionary.py python course reviews/review till 5th class/dynamical_data_type.py python course reviews/review till 5th class/function.py python course reviews/review till 5th class/index.py python course reviews/review till 5th class/input.py python course reviews/review till 5th class/libraries(random).py python course reviews/review till 5th class/libraries(random)2.py python course reviews/review till 5th class/libraries(random)3.py python course reviews/review till 5th class/lists.py python course reviews/review till 5th class/lists2.py python course reviews/review till 5th class/log_file_open(text).py python course reviews/review till 5th class/log_file_open(text)2.py python course reviews/review till 5th class/variable_and_data.py python course reviews/review till 5th class/ord.py python course reviews/review till 5th class/random_randint.py python course reviews/review till 5th class/randomrandintrandom.py python course reviews/review till 5th class/wfg.py python course reviews/review till 6th class/1.py python course reviews/review till 6th class/2.py python course reviews/review till 6th class/3.py python course reviews/review till 6th class/4.py python course reviews/review till 6th class/5.py python course reviews/review till 6th class/6.py python course reviews/review till 6th class/7.py python course reviews/review till 6th class/skq_game(function).py python course reviews/review till 7th class/1.py python course reviews/review till 7th class/10.py python course reviews/review till 7th class/11.py python course reviews/review till 7th class/12.py python course reviews/review till 7th class/13.py python course reviews/review till 7th class/14.py python course reviews/review till 7th class/15.py python course reviews/review till 7th class/16.py python course reviews/review till 7th class/17.py python course reviews/review till 7th class/18.py python course reviews/review till 7th class/19.py python course reviews/review till 7th class/2.py python course reviews/review till 7th class/20.py python course reviews/review till 7th class/21.py python course reviews/review till 7th class/3.py python course reviews/review till 7th class/4.py python course reviews/review till 7th class/5.py python course reviews/review till 7th class/6.py python course reviews/review till 7th class/7.py python course reviews/review till 7th class/8.py python course reviews/review till 7th class/9.py python course reviews/review till 7th class/efwerf.py python course reviews/review till 7th class/requests.py python course reviews/review till 7th class/requests_2.py python course reviews/review till 7th class/time_library.py python course reviews/review till 7th class/time_library3.py python course reviews/review till 7th class/time_library_2.py python course reviews/review till 7th class/time_library_4.py python course reviews/review till 7th class/time_library_5.py python course reviews/review till 8th class/2.py python course reviews/review till 8th class/main.py python course reviews/review till 9th class/class/11.py python course reviews/review till 9th class/class/11_1.py python course reviews/review till 9th class/class/bank(class).py python course reviews/review till 9th class/class/bank_account.py python course reviews/review till 9th class/class/bank_account9.py python course reviews/review till 9th class/class/bank_class.py python course reviews/review till 9th class/class/class 10.py python course reviews/review till 9th class/class/class 6.py python course reviews/review till 9th class/class/class 7.py python course reviews/review till 9th class/class/class 9th 2.py python course reviews/review till 9th class/class/class 9th 3.py python course reviews/review till 9th class/class/class 9th_1.py python course reviews/review till 9th class/class/class2.py python course reviews/review till 9th class/class/class3.py python course reviews/review till 9th class/class/human(class).py python course reviews/review till 9th class/class/main.py python course reviews/review till 9th class/class/requests.py class car():\n    def __init__(self, engine_power, model, color):\n        self.engine_power = engine_power\n        self.model = model\n        self.color = color\n        self.full_bak = 100\n        self.bak = 90\n        self.x = 0\n        self.y = 0\n\nclass taxi(car):\n    def __init__(self, model, year, engine, li):\n        super().__init__(model, year, engine) #super\n        self.li = li\n\n    def full_fuel(self, number):\n        self.bak += number + 10\n\n    def __str__(self):\n        return super().__str__()+f\" li : {self.li}\"\n\n    def x_movement(self, number_x):\n\n        check = abs(number_x * 0.1) #==== >> ***abs***\n        if self.bak >= check:\n            self.x += number_x\n            self.bak -= check\n        else:\n            move_number = self.bak * 10\n            if number > 0:\n                self.x += move_number\n            elif number < 0:\n                self.x -= move_number\n                self.bak = 0\n\ntaxi1 = taxi(\"benz\", 200, \"yellow\", \"darous\")\nprint(taxi1) # taxi az car() ers mibarad # class car()\ntaxi1.full_fuel(20)\nprint(taxi1.bak)\ntaxi1.x_movement(30)\nprint(taxi1.x)\n\nclass plane():\n    def __init__(self, name, model, type, enginepower, enginetype, length, weight, topspeed): #these are attributes for class *(plane class)*\n        self.name = name\n        self.model = model\n        self.type = type\n        self.enginepower = enginepower\n        self.enginetype = enginetype\n        self.length = length\n        self.weight = weight\n        self.topspeed = topspeed\n        self.max_fuel_capacity = 100000\n        self.fuel = 690\n        self.x = 0\n        self.y = 0\n        self.z = 0\n\n    def full_fuel(self, number):\n        if number > 0:\n            self.fuel += number\n\n    def move_x(self, number):\n        check = abs(number * 0.1)  # ==== >> ***abs***\n        if self.fuel >= check:\n            self.x += number\n            self.fuel -= check\n        else:\n            move_number = self.fuel * 10\n            if number > 0:\n                self.x += move_number\n            elif number < 0:\n                self.x -= move_number\n                self.fuel = 0\n\n    def move_y(self, number):\n        if number > 0:  # ====>> *farsi : *agar number ***manfi*** nabood yani mosbat\n            self.y += number\n\n    def move_z(self, number):\n        if number > 0:\n            self.z += number\n\nplane1 = plane(\"northrop grumman b-2 spirit\", \"northrop grumman b-2 spirit\", \"stealth bomber\", 100000000000, \"turbo fan & general electric 118\", 36336, 33456774, \"1.010 km/h\")\nplane1.move_x(34567)\nplane1.move_y(3696969)\nplane1.move_z(32456789)\nplane1.full_fuel(600000)\n\nprint(f\" name : {plane1.name} --- model : {plane1.model} --- type : {plane1.type} --- engine power : {plane1.enginepower} --- engine type : {plane1.enginetype} --- length : {plane1.length} --- weight : {plane1.weight} --- topspeed : {plane1.topspeed}\")\nprint(f\" x : {plane1.x} --- y : {plane1.y} --- z : {plane1.z}\")\nprint(f\" fuel : {plane1.fuel}\")\nprint(plane1) # this is a ***object*** a"
+    }
+  ]
+}
