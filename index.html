@@ -123,13 +123,34 @@ code[class*=language-]{font:inherit!important;text-shadow:none!important}
 footer{flex-direction:column}.modal-backdrop{padding:0;align-items:stretch}.modal{width:100%;height:100%;min-height:0;border-radius:0}
 .modal-body{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}.file-sidebar{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:7px}.file-heading{display:none}.file-button{width:auto;min-width:max-content;max-width:220px}.modal-head{padding:13px}.modal-title{font-size:14px}.modal-desc{max-width:68vw}.code-toolbar{padding:8px 10px}pre[class*=language-]{padding:14px!important;font-size:9px!important}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* Certificate section */
+.credential-section{position:relative;display:grid;grid-template-columns:.82fr 1.18fr;gap:30px;align-items:center;margin:0 0 76px;padding:26px;border:1px solid rgba(84,229,220,.2);border-radius:19px;background:radial-gradient(ellipse at 100% 0%,rgba(84,229,220,.09),transparent 48%),linear-gradient(135deg,rgba(17,31,54,.88),rgba(9,17,33,.94));overflow:hidden}
+.credential-copy{position:relative;z-index:1}.credential-copy h2{font-size:clamp(27px,3vw,37px);margin:0 0 12px}.credential-intro{color:#90a5c0;font-size:11px;line-height:1.85;max-width:420px;margin:0 0 20px}
+.credential-provider{display:inline-flex;align-items:center;gap:8px;margin-bottom:13px;padding:7px 10px;border:1px solid rgba(255,211,108,.2);border-radius:999px;background:rgba(255,211,108,.055);color:#f0d58c;font:9px var(--mono);letter-spacing:.08em}
+.credential-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:20px 0}
+.credential-fact{padding:12px;border:1px solid rgba(146,181,223,.12);border-radius:11px;background:rgba(5,13,26,.38)}
+.credential-fact span{display:block;color:#7187a4;font:8px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:7px}
+.credential-fact b{color:#e6f4ff;font-size:13px;font-weight:700}
+.credential-period{color:#7187a4;font:9px/1.8 var(--mono);margin:7px 0 16px}
+.credential-note{color:#6f86a2;font-size:8px;line-height:1.6;margin:0 0 17px}
+.credential-action{display:inline-flex;align-items:center;gap:9px;padding:11px 14px;border:1px solid rgba(84,229,220,.28);border-radius:10px;background:rgba(84,229,220,.09);color:var(--cyan);font-size:10px;font-weight:800}
+.credential-action:hover{background:rgba(84,229,220,.15);box-shadow:0 0 23px rgba(84,229,220,.1)}
+.credential-visual{min-width:0;padding:10px;border:1px solid rgba(146,181,223,.17);border-radius:15px;background:linear-gradient(145deg,rgba(3,9,19,.72),rgba(17,29,49,.65));box-shadow:0 18px 44px rgba(0,0,0,.22)}
+.credential-image-bar{display:flex;justify-content:space-between;gap:10px;padding:3px 3px 11px;color:#758aa5;font:8px var(--mono);letter-spacing:.1em}
+.credential-image-link{display:block;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:9px;background:#101e34}
+.credential-image{display:block;width:100%;height:auto;transition:transform .35s ease}
+.credential-image-link:hover .credential-image{transform:scale(1.018)}
+@media(max-width:900px){.credential-section{grid-template-columns:1fr;gap:22px}}
+@media(max-width:700px){.credential-section{padding:17px;margin-bottom:58px}.credential-image-bar{font-size:7px}.credential-fact{padding:10px}.credential-fact b{font-size:12px}}
+
 </style>
 </head>
 <body>
 <div class="shell">
 <header class="topbar">
 <a class="brand" href="#"><span class="brand-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo"></span><span>PYTHON <b>//</b> UNIVERSE</span></a>
-<nav class="nav"><a href="#explorer">PROJECTS</a><a href="#about">ABOUT</a><a class="repo-link" href="https://github.com/saaeiddev/Python" target="_blank" rel="noreferrer">⌘ &nbsp; GITHUB REPO</a></nav>
+<nav class="nav"><a href="#explorer">PROJECTS</a><a href="#credentials">CERTIFICATE</a><a href="#about">ABOUT</a><a class="repo-link" href="https://github.com/saaeiddev/Python" target="_blank" rel="noreferrer">⌘ &nbsp; GITHUB REPO</a></nav>
 </header>
 <section class="hero">
 <div class="hero-copy-block">
@@ -162,6 +183,31 @@ footer{flex-direction:column}.modal-backdrop{padding:0;align-items:stretch}.moda
 <div><div class="kicker">02 / HOW IT WORKS</div><h3>One archive. A universe of code.</h3><p>The original RAR archive is extracted into this repository. The project index groups related files by their course folder and detected topic. Open a collection to browse its source files, inspect syntax-highlighted code, copy snippets or download individual scripts.</p></div>
 <div class="steps"><div class="step"><b>01 / IMPORT</b><span>Extract the original coursework archive.</span></div><div class="step"><b>02 / CATEGORISE</b><span>Group source files by topic and lesson.</span></div><div class="step"><b>03 / EXPLORE</b><span>Search, inspect and download code.</span></div></div>
 </section>
+
+<section class="credential-section" id="credentials">
+  <div class="credential-copy">
+    <div class="kicker">03 / PROFESSIONAL CREDENTIAL</div>
+    <div class="credential-provider">✦ &nbsp; TEHRAN INSTITUTE OF TECHNOLOGY</div>
+    <h2>Programming with Python.</h2>
+    <p class="credential-intro">Certificate of Completion awarded for successfully completing the Programming with Python course. Added to the Python project archive as part of my learning journey.</p>
+    <div class="credential-facts">
+      <div class="credential-fact"><span>Course duration</span><b>60 hours</b></div>
+      <div class="credential-fact"><span>Final score</span><b>100 / 100</b></div>
+      <div class="credential-fact"><span>Issued</span><b>05 Dec 2026</b></div>
+      <div class="credential-fact"><span>Certificate no.</span><b>1328508</b></div>
+    </div>
+    <div class="credential-period">COURSE PERIOD &nbsp; 28 JUL 2020 — 06 OCT 2020</div>
+    <p class="credential-note">Public portfolio copy. The personal national ID number and QR verification code are concealed for privacy.</p>
+    <a class="credential-action" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" target="_blank" rel="noreferrer">VIEW CERTIFICATE ↗</a>
+  </div>
+  <div class="credential-visual">
+    <div class="credential-image-bar"><span>PYTHON / CERTIFICATE OF COMPLETION</span><span>2026 · 01</span></div>
+    <a class="credential-image-link" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" target="_blank" rel="noreferrer" aria-label="Open the Python certificate in a new tab">
+      <img class="credential-image" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" alt="Programming with Python certificate of completion from Tehran Institute of Technology">
+    </a>
+  </div>
+</section>
+
 <footer><span>AMIR SAEID DEHGHAN · PYTHON PROJECT UNIVERSE</span><span><a href="https://github.com/saaeiddev" target="_blank" rel="noreferrer">GITHUB</a> &nbsp;·&nbsp; <a href="https://github.com/saaeiddev/python-course-projects" target="_blank" rel="noreferrer">SOURCE ARCHIVE</a></span></footer>
 </div>
 <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
