@@ -120,6 +120,15 @@ def lesson_for(path: Path) -> str:
         return parts[0]
     return "General Python Exercises"
 
+def extract_libraries(files: list[dict]) -> list[str]:
+    modules = set()
+    for file in files:
+        for line in file["code"].splitlines():
+            match = re.match(r"\\s*(?:import|from)\\s+([A-Za-z_]\\w*(?:\\.[A-Za-z_]\\w*)*)", line)
+            if match:
+                modules.add(match.group(1).split(".")[0])
+    return sorted(modules, key=str.lower)
+
 def slug(value: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", value.lower())).strip("-")
 
@@ -172,6 +181,7 @@ def main() -> None:
         title = normalize_name(lesson) + " — " + category
         project_id = slug(lesson + "-" + category)
         file_names = [item["name"] for item in files]
+        libraries = extract_libraries(files)
         projects.append({
             "id": project_id,
             "title": title,
@@ -182,7 +192,8 @@ def main() -> None:
             "fileCount": len(files),
             "lineCount": sum(item["lines"] for item in files),
             "files": files,
-            "keywords": " ".join(file_names).lower(),
+            "libraries": libraries,
+            "keywords": " ".join(file_names + libraries + [category]).lower(),
         })
 
     category_counts = Counter(p["category"] for p in projects)
