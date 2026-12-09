@@ -167,6 +167,28 @@ footer{flex-direction:column}.modal-backdrop{padding:0;align-items:stretch}.moda
 @media(max-width:960px){.credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.credential-section{padding:17px}.credential-grid{grid-template-columns:1fr}.credential-card{padding:12px}.credential-card p{min-height:0}}
 
+
+/* In-browser Python execution console */
+.code-area.console-open{grid-template-rows:auto minmax(135px,1fr) minmax(118px,auto)}
+.run-button{border-color:rgba(84,229,220,.35);background:linear-gradient(110deg,rgba(84,229,220,.16),rgba(93,156,255,.12));color:#75f1e4}
+.run-button:hover{color:#fff;background:rgba(84,229,220,.2);box-shadow:0 0 17px rgba(84,229,220,.11)}
+.run-button:disabled{opacity:.55;cursor:wait}
+.stop-button{border-color:rgba(255,112,112,.28);color:#ff9b9b}
+.stop-button:hover{border-color:rgba(255,112,112,.6);color:#fff}
+.stop-button[hidden]{display:none}
+.run-console{display:none;grid-template-rows:auto minmax(0,1fr);min-height:112px;max-height:210px;overflow:hidden;border-top:1px solid rgba(146,181,223,.12);background:#070d18}
+.run-console.visible{display:grid}
+.run-console-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 14px;border-bottom:1px solid rgba(146,181,223,.08);color:#8ea8c5;font:8px var(--mono);letter-spacing:.1em}
+.run-console-tools{display:flex;align-items:center;gap:10px}
+#run-state{color:var(--cyan);letter-spacing:.06em}
+.run-indicator{display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:#62e2b8;box-shadow:0 0 9px #62e2b8;vertical-align:middle}
+.run-console.running .run-indicator{background:#ffd36c;box-shadow:0 0 9px #ffd36c;animation:runPulse 1s ease-in-out infinite}
+.run-console.is-error .run-indicator{background:#ff7777;box-shadow:0 0 9px #ff7777}
+@keyframes runPulse{50%{opacity:.3}}
+.run-output{min-height:70px;max-height:170px;overflow:auto;margin:0;padding:11px 14px;color:#b7d4e9;white-space:pre-wrap;overflow-wrap:anywhere;background:transparent;font:9px/1.75 var(--mono)}
+.run-console.is-error .run-output{color:#ffaaa7}
+@media(max-width:700px){.code-area.console-open{grid-template-rows:auto minmax(125px,1fr) minmax(120px,auto)}.code-toolbar{align-items:flex-start}.code-toolbar-actions{flex-wrap:wrap;justify-content:flex-end}.run-output{font-size:8px}}
+
 </style>
 </head>
 <body>
@@ -250,7 +272,7 @@ footer{flex-direction:column}.modal-backdrop{padding:0;align-items:stretch}.moda
 <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
 <div class="modal">
 <div class="modal-head"><div><div class="modal-kicker" id="modal-kicker">PROJECT SOURCE</div><div class="modal-title" id="modal-title">Project collection</div><div class="modal-desc" id="modal-description"></div></div><button class="icon-button" id="close-modal" type="button" aria-label="Close source viewer">×</button></div>
-<div class="modal-body"><aside class="file-sidebar"><div class="file-heading">SOURCE FILES</div><div id="file-list"></div></aside><div class="code-area"><div class="code-toolbar"><span id="active-file">SOURCE.PY</span><div class="code-toolbar-actions"><button class="small-button" id="copy-code" type="button">COPY</button><button class="small-button" id="download-code" type="button">DOWNLOAD</button><a class="small-button" id="open-raw" target="_blank" rel="noreferrer">RAW ↗</a></div></div><div class="code-scroll"><pre class="language-python"><code class="language-python" id="code-content"># Select a file to inspect its source code.</code></pre></div></div></div>
+<div class="modal-body"><aside class="file-sidebar"><div class="file-heading">SOURCE FILES</div><div id="file-list"></div></aside><div class="code-area"><div class="code-toolbar"><span id="active-file">SOURCE.PY</span><div class="code-toolbar-actions"><button class="small-button run-button" id="run-code" type="button">▶ RUN</button><button class="small-button stop-button" id="stop-code" type="button" hidden>■ STOP</button><button class="small-button" id="copy-code" type="button">COPY</button><button class="small-button" id="download-code" type="button">DOWNLOAD</button><a class="small-button" id="open-raw" target="_blank" rel="noreferrer">RAW ↗</a></div></div><div class="code-scroll"><pre class="language-python"><code class="language-python" id="code-content"># Select a file to inspect its source code.</code></pre></div><section class="run-console" id="run-console" aria-live="polite"><div class="run-console-head"><span><i class="run-indicator" id="run-indicator"></i> EXECUTION OUTPUT</span><div class="run-console-tools"><span id="run-state">READY</span><button class="small-button" id="clear-console" type="button">CLEAR</button></div></div><pre class="run-output" id="run-output">Select a Python file and press RUN to execute it in your browser.</pre></section></div></div></div>
 </div></div>
 <div class="toast" id="toast"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
@@ -262,6 +284,10 @@ const DATA_URL = "./data/projects.json";
 const PYTHON_LOGO = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg";
 const $ = (selector) => document.querySelector(selector);
 const state = { projects: [], categories: [], category: "All", currentProject: null, currentFile: null };
+let activePythonWorker = null;
+let pythonRunTimer = null;
+let pythonBootTimer = null;
+let pythonRunId = 0;
 
 function esc(value) {
   return String(value === undefined || value === null ? "" : value).replace(/[&<>"']/g, (char) => ({
@@ -373,15 +399,141 @@ function openProject(id) {
   showFile(project.files[0]);
   $("#modal").classList.add("open"); document.body.style.overflow = "hidden";
 }
+function clearPythonTimers() {
+  if (pythonRunTimer) clearTimeout(pythonRunTimer);
+  if (pythonBootTimer) clearTimeout(pythonBootTimer);
+  pythonRunTimer = null; pythonBootTimer = null;
+}
+function updateRunStatus(label, mode = "") {
+  $("#run-state").textContent = label;
+  const panel = $("#run-console");
+  panel.classList.toggle("running", mode === "running");
+  panel.classList.toggle("is-error", mode === "error");
+}
+function appendRunOutput(text) {
+  if (!text) return;
+  const output = $("#run-output");
+  output.textContent += (output.textContent ? "\n" : "") + text;
+  output.scrollTop = output.scrollHeight;
+}
+function finishPythonRun() {
+  clearPythonTimers();
+  if (activePythonWorker) { activePythonWorker.terminate(); activePythonWorker = null; }
+  $("#run-code").disabled = false;
+  $("#run-code").textContent = "▶ RUN";
+  $("#stop-code").hidden = true;
+}
+function stopPythonRun(showMessage = true) {
+  if (!activePythonWorker) return;
+  finishPythonRun();
+  updateRunStatus("STOPPED", "error");
+  if (showMessage) appendRunOutput("[Execution stopped. The Python worker was terminated.]");
+}
+function resetPythonConsole() {
+  if (activePythonWorker) stopPythonRun(false);
+  $("#run-console").classList.remove("visible", "running", "is-error");
+  $(".code-area").classList.remove("console-open");
+  $("#run-output").textContent = "Select a Python file and press RUN to execute it in your browser.";
+  updateRunStatus("READY");
+}
+function runPythonFile() {
+  if (!state.currentFile || !state.currentFile.code) {
+    notify("No Python source is available for this file.");
+    return;
+  }
+  if (activePythonWorker) stopPythonRun(false);
+  const source = state.currentFile.code;
+  const currentId = ++pythonRunId;
+  $("#run-console").classList.add("visible");
+  $(".code-area").classList.add("console-open");
+  $("#run-console").classList.remove("is-error");
+  $("#run-output").textContent = "Preparing the browser-based Python runtime…";
+  updateRunStatus("LOADING PYTHON", "running");
+  $("#run-code").disabled = true;
+  $("#run-code").textContent = "RUNNING…";
+  $("#stop-code").hidden = false;
+
+  try {
+    activePythonWorker = new Worker(new URL("./python-runner.mjs", import.meta.url), { type: "module" });
+  } catch (error) {
+    finishPythonRun();
+    updateRunStatus("WORKER UNAVAILABLE", "error");
+    appendRunOutput("Could not start the Python worker: " + error.message);
+    return;
+  }
+
+  const worker = activePythonWorker;
+  pythonBootTimer = setTimeout(() => {
+    if (activePythonWorker !== worker) return;
+    finishPythonRun();
+    updateRunStatus("RUNTIME TIMEOUT", "error");
+    appendRunOutput("The Python runtime or package download took too long. Check your connection and try again.");
+  }, 90000);
+
+  worker.addEventListener("message", (event) => {
+    const data = event.data || {};
+    if (data.id !== currentId || activePythonWorker !== worker) return;
+
+    if (data.type === "status") {
+      updateRunStatus(data.stage === "running" ? "RUNNING PYTHON" : data.text.toUpperCase(), data.stage === "running" ? "running" : "");
+      if (data.stage === "running") {
+        clearTimeout(pythonBootTimer); pythonBootTimer = null;
+        $("#run-output").textContent = "▶ Python execution started…";
+        pythonRunTimer = setTimeout(() => {
+          if (activePythonWorker !== worker) return;
+          finishPythonRun();
+          updateRunStatus("TIME LIMIT REACHED", "error");
+          appendRunOutput("Execution was stopped after 20 seconds to keep the page responsive.");
+        }, 20000);
+      }
+    } else if (data.type === "stdout") {
+      appendRunOutput(data.text);
+    } else if (data.type === "stderr") {
+      appendRunOutput("[stderr] " + data.text);
+      $("#run-console").classList.add("is-error");
+    } else if (data.type === "done") {
+      finishPythonRun();
+      updateRunStatus("FINISHED · " + Number(data.elapsed || 0).toFixed(0) + " MS");
+      appendRunOutput("\n✓ Process finished.");
+      $("#run-console").classList.remove("running");
+    } else if (data.type === "error") {
+      finishPythonRun();
+      updateRunStatus("EXECUTION ERROR", "error");
+      appendRunOutput(data.message || "Unknown Python error.");
+    }
+  });
+
+  worker.addEventListener("error", (event) => {
+    if (activePythonWorker !== worker) return;
+    finishPythonRun();
+    updateRunStatus("WORKER ERROR", "error");
+    appendRunOutput(event.message || "The Python worker failed to load.");
+  });
+
+  worker.postMessage({ id: currentId, code: source });
+}
+
 function showFile(file) {
+  if (activePythonWorker) stopPythonRun(false);
+  resetPythonConsole();
   state.currentFile = file;
   $("#active-file").textContent = file.path + " · " + file.lines + " LINES";
   $("#open-raw").href = file.raw;
   const code = $("#code-content"); code.textContent = file.code || "# Empty source file";
   if (window.Prism) window.Prism.highlightElement(code);
 }
-function closeModal() { $("#modal").classList.remove("open"); document.body.style.overflow = ""; }
+function closeModal() {
+  if (activePythonWorker) stopPythonRun(false);
+  $("#modal").classList.remove("open"); document.body.style.overflow = "";
+}
 
+$("#run-code").addEventListener("click", runPythonFile);
+$("#stop-code").addEventListener("click", () => stopPythonRun(true));
+$("#clear-console").addEventListener("click", () => {
+  $("#run-output").textContent = "";
+  $("#run-console").classList.remove("is-error");
+  if (!activePythonWorker) updateRunStatus("READY");
+});
 $("#search").addEventListener("input", renderProjects);
 $("#sort").addEventListener("change", renderProjects);
 $("#close-modal").addEventListener("click", closeModal);
