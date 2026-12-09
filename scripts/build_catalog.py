@@ -210,6 +210,22 @@ def main() -> None:
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    summary = {
+        key: value for key, value in payload.items() if key != "projects"
+    }
+    summary["projects"] = [
+        {
+            key: value for key, value in project.items() if key not in {"files", "keywords"}
+        }
+        | {"sourceFiles": [
+            {k: file[k] for k in ("name", "path", "raw", "lines", "bytes")}
+            for file in project["files"]
+        ]}
+        for project in projects
+    ]
+    (ROOT / "project-catalog.json").write_text(
+        json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
     print("=== PYTHON PROJECT CATALOGUE ===")
     print(f"Python source files indexed: {payload['totalFiles']}")
     print(f"Lesson/category project cards: {payload['totalProjects']}")
