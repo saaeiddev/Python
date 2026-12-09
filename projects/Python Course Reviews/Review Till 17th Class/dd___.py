@@ -2,7 +2,7 @@ import psycopg2 as psql
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-connection = psql.connect(host="localhost", port="5432", dbname="postgres", user="postgres", password="SAEID999")
+connection = psql.connect(host="localhost", port="5432", dbname="postgres", user="postgres", password="[REDACTED]")
 cursor = connection.cursor()
 cursor.execute(""" CREATE TABLE saeidpl (name text NOT NULL, lastname text NOT NULL, number text NOT NULL, birthdate text NOT NULL, code text NOT NULL);""")
 connection.commit()

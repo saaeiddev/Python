@@ -1,6 +1,6 @@
 import psycopg2 as psql
 import random
-connection = psql.connect(host="localhost", port="5432", dbname="postgres", user="postgres", password="SAEID999")
+connection = psql.connect(host="localhost", port="5432", dbname="postgres", user="postgres", password="[REDACTED]")
 cursor = connection.cursor()
 postgres_select_query = """ select * from smartsaeid"""
 cursor.execute(postgres_select_query)

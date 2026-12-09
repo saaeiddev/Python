@@ -1,6 +1,6 @@
 import psycopg2 as psql   # update ===>> update query
 def select_data(name,id):
-    connection = psql.connect(host="62.220.100.170", port="20543", dbname="test_mo", user="test", password="test123456")
+    connection = psql.connect(host="62.220.100.170", port="20543", dbname="test_mo", user="test", password="[REDACTED]")
     cursor = connection.cursor()
     sql_update_query = """UPDATE from test_moj SET name=%s WHERE id= %s;"""
     cursor.execute(sql_update_query, (name, id,))
