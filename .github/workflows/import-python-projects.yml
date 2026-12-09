@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - .github/workflows/import-python-projects.yml
+      - scripts/build_catalog.py
   workflow_dispatch:
 
 permissions:
