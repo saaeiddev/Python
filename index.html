@@ -144,6 +144,29 @@ footer{flex-direction:column}.modal-backdrop{padding:0;align-items:stretch}.moda
 @media(max-width:900px){.credential-section{grid-template-columns:1fr;gap:22px}}
 @media(max-width:700px){.credential-section{padding:17px;margin-bottom:58px}.credential-image-bar{font-size:7px}.credential-fact{padding:10px}.credential-fact b{font-size:12px}}
 
+
+/* Multi-certificate collection */
+.credential-section{display:block;padding:27px;margin:0 0 76px}
+.credential-heading{max-width:720px;margin-bottom:23px}
+.credential-heading h2{font-size:clamp(27px,3.3vw,38px);margin:0 0 10px}
+.credential-heading p{margin:0;color:#90a5c0;font-size:11px;line-height:1.85}
+.credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.credential-card{min-width:0;display:flex;flex-direction:column;padding:13px;border:1px solid rgba(146,181,223,.15);border-radius:14px;background:linear-gradient(145deg,rgba(17,30,52,.85),rgba(7,14,27,.92));transition:border-color .2s,transform .2s,box-shadow .2s}
+.credential-card:hover{transform:translateY(-3px);border-color:rgba(84,229,220,.38);box-shadow:0 13px 30px rgba(0,0,0,.22)}
+.credential-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.credential-provider{margin:0;padding:7px 9px;font-size:8px;letter-spacing:.04em}
+.credential-type{color:#8196b0;font:8px var(--mono);letter-spacing:.1em;text-align:right}
+.credential-card h3{margin:0 0 7px;color:#edf7ff;font-size:16px;line-height:1.35;letter-spacing:-.035em}
+.credential-card p{min-height:35px;margin:0 0 13px;color:#8da1bb;font-size:9px;line-height:1.7}
+.credential-image-link{margin-top:auto;display:block;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:9px;background:#101e34}
+.credential-image{display:block;width:100%;height:auto;transition:transform .35s ease}
+.credential-image-link:hover .credential-image{transform:scale(1.025)}
+.credential-card-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;padding-top:10px;border-top:1px solid rgba(146,181,223,.1);color:#8196b0;font:8px var(--mono);letter-spacing:.06em}
+.credential-card-footer a{color:var(--cyan);font-weight:700}
+.credential-card-footer a:hover{color:#fff}
+@media(max-width:960px){.credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.credential-section{padding:17px}.credential-grid{grid-template-columns:1fr}.credential-card{padding:12px}.credential-card p{min-height:0}}
+
 </style>
 </head>
 <body>
@@ -184,27 +207,41 @@ footer{flex-direction:column}.modal-backdrop{padding:0;align-items:stretch}.moda
 <div class="steps"><div class="step"><b>01 / IMPORT</b><span>Extract the original coursework archive.</span></div><div class="step"><b>02 / CATEGORISE</b><span>Group source files by topic and lesson.</span></div><div class="step"><b>03 / EXPLORE</b><span>Search, inspect and download code.</span></div></div>
 </section>
 
+
 <section class="credential-section" id="credentials">
-  <div class="credential-copy">
-    <div class="kicker">03 / PROFESSIONAL CREDENTIAL</div>
-    <div class="credential-provider">✦ &nbsp; TEHRAN INSTITUTE OF TECHNOLOGY</div>
-    <h2>Programming with Python.</h2>
-    <p class="credential-intro">Certificate of Completion awarded for successfully completing the Programming with Python course. Added to the Python project archive as part of my learning journey.</p>
-    <div class="credential-facts">
-      <div class="credential-fact"><span>Course duration</span><b>60 hours</b></div>
-      <div class="credential-fact"><span>Final score</span><b>100 / 100</b></div>
-      <div class="credential-fact"><span>Issued</span><b>05 Dec 2026</b></div>
-      <div class="credential-fact"><span>Certificate no.</span><b>1328508</b></div>
-    </div>
-    <div class="credential-period">COURSE PERIOD &nbsp; 28 JUL 2020 — 06 OCT 2020</div>
-    <p class="credential-note">Public portfolio copy. The personal national ID number and QR verification code are concealed for privacy.</p>
-    <a class="credential-action" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" target="_blank" rel="noreferrer">VIEW CERTIFICATE ↗</a>
+  <div class="credential-heading">
+    <div class="kicker">03 / CERTIFICATIONS & PROFESSIONAL LEARNING</div>
+    <h2>Certificates &amp; learning milestones.</h2>
+    <p>A selection of completed training in Python programming and applied artificial intelligence, presented as part of my technical learning journey.</p>
   </div>
-  <div class="credential-visual">
-    <div class="credential-image-bar"><span>PYTHON / CERTIFICATE OF COMPLETION</span><span>2026 · 01</span></div>
-    <a class="credential-image-link" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" target="_blank" rel="noreferrer" aria-label="Open the Python certificate in a new tab">
-      <img class="credential-image" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" alt="Programming with Python certificate of completion from Tehran Institute of Technology">
-    </a>
+  <div class="credential-grid">
+    <article class="credential-card">
+      <div class="credential-card-top"><div class="credential-provider">TEHRAN INSTITUTE OF TECHNOLOGY</div><span class="credential-type">PROGRAMMING</span></div>
+      <h3>Programming with Python</h3>
+      <p>60-hour course · Final score: 100/100 · Issued 05 Dec 2026.</p>
+      <a class="credential-image-link" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" target="_blank" rel="noreferrer" aria-label="Open Programming with Python certificate">
+        <img class="credential-image" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" alt="Programming with Python certificate of completion from Tehran Institute of Technology">
+      </a>
+      <div class="credential-card-footer"><span>COURSE CERTIFICATE</span><a href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/d33d07a8-376f-4274-b765-6808d253b6b2.jpg" target="_blank" rel="noreferrer">VIEW ↗</a></div>
+    </article>
+    <article class="credential-card">
+      <div class="credential-card-top"><div class="credential-provider">OPENAI ACADEMY</div><span class="credential-type">ARTIFICIAL INTELLIGENCE</span></div>
+      <h3>AI Foundations</h3>
+      <p>Course completion certificate · Issued 22 Jul 2026.</p>
+      <a class="credential-image-link" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/90bc9272-5e58-4745-9e86-712a72a00fce.jpg" target="_blank" rel="noreferrer" aria-label="Open OpenAI AI Foundations certificate">
+        <img class="credential-image" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/90bc9272-5e58-4745-9e86-712a72a00fce.jpg" alt="OpenAI Academy Course Completion Certificate for AI Foundations">
+      </a>
+      <div class="credential-card-footer"><span>OPENAI ACADEMY</span><a href="https://academy.openai.com/public/certificate/5qeajzy1fu" target="_blank" rel="noreferrer">VERIFY ↗</a></div>
+    </article>
+    <article class="credential-card">
+      <div class="credential-card-top"><div class="credential-provider">OPENAI ACADEMY</div><span class="credential-type">APPLIED AI</span></div>
+      <h3>Applied AI Foundations</h3>
+      <p>Course completion certificate · Issued 22 Jul 2026.</p>
+      <a class="credential-image-link" href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/eaaf01d7-5550-42d0-b12e-368f8d1e7a94.jpg" target="_blank" rel="noreferrer" aria-label="Open OpenAI Applied AI Foundations certificate">
+        <img class="credential-image" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3MsNbHBHfRK7xkLpUeRlfSNI2E2/eaaf01d7-5550-42d0-b12e-368f8d1e7a94.jpg" alt="OpenAI Academy Course Completion Certificate for Applied AI Foundations">
+      </a>
+      <div class="credential-card-footer"><span>OPENAI ACADEMY</span><span>CERTIFICATE</span></div>
+    </article>
   </div>
 </section>
 
