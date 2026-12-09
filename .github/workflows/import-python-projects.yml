@@ -49,7 +49,9 @@ jobs:
           git add -A projects data project-catalog.json
           if ! git diff --cached --quiet; then
             git commit -m "Import and categorise Python coursework projects"
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           else
             echo "No extracted project changes to commit."
           fi
