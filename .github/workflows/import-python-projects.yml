@@ -1,0 +1,154 @@
+name: Import Python coursework archive
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-python-projects.yml
+
+permissions:
+  contents: write
+
+jobs:
+  extract-and-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out destination repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Install RAR extractor
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y p7zip-full
+
+      - name: Download and extract coursework archive
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/python-archive projects
+          curl --fail --location --retry 3 \
+            'https://raw.githubusercontent.com/saaeiddev/python-course-projects/main/Python%20Course%20Reviews%20(1).rar' \
+            --output /tmp/python-course-projects.rar
+          7z x /tmp/python-course-projects.rar -o/tmp/python-archive -y
+          cp -a /tmp/python-archive/. projects/
+
+      - name: Build searchable project catalog
+        run: |
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+
+          root = Path("projects")
+          ignored = {".git", "__pycache__", ".ipynb_checkpoints", ".idea", ".vscode", "node_modules"}
+          code_exts = {".py", ".pyw"}
+          all_files = [
+              p for p in root.rglob("*")
+              if p.is_file() and not any(part in ignored for part in p.parts)
+          ]
+          py_files = sorted(p for p in all_files if p.suffix.lower() in code_exts)
+
+          def clean_name(value):
+              value = re.sub(r"[_-]+", " ", value)
+              value = re.sub(r"\s+", " ", value).strip()
+              return value or "Untitled Python Project"
+
+          def category_for(paths, contents):
+              text = " ".join(paths).lower() + " " + contents.lower()
+              rules = [
+                  ("Natural Language Processing", [r"\bnltk\b", r"\bspacy\b", "natural language", "sentiment", "tf-idf", "tfidf", "tokeniz", "wordcloud", "stopwords", "textblob"]),
+                  ("Computer Vision & Image Processing", [r"\bcv2\b", r"\bopencv\b", "image processing", "image segmentation", "edge detection", "pillow", "pil.", "face detection", "object detection"]),
+                  ("Machine Learning", [r"\bscikit[- ]learn\b", r"\bsklearn\b", "randomforest", "random forest", "decisiontree", "decision tree", "regression", "classification", "kmeans", "k-means", "svm", "train_test_split"]),
+                  ("Data Analysis & Visualization", [r"\bpandas\b", r"\bnumpy\b", r"\bmatplotlib\b", r"\bseaborn\b", "data analysis", "data visualization", "plotly", "statistics", "correlation"]),
+                  ("Artificial Intelligence", [r"\bartificial intelligence\b", r"\bneural network\b", r"\bperceptron\b", "expert system", "fuzzy logic", "heuristic", "minimax", "a star", "a* search", "genetic algorithm"]),
+                  ("Games & Simulations", [r"\bpygame\b", "game development", "tic tac toe", "snake game", "simulation", "game loop"]),
+                  ("Web Development & APIs", [r"\bflask\b", r"\bdjango\b", r"\bfastapi\b", "beautifulsoup", "web scraping", "rest api", "http request"]),
+                  ("Automation & Utilities", [r"\bselenium\b", "automation", "file organizer", "web crawler", "renam", "scraper", "schedule"]),
+              ]
+              for category, terms in rules:
+                  if any(re.search(term, text) if term.startswith(r"\\b") else term in text for term in terms):
+                      return category
+              return "Python Fundamentals & Algorithms"
+
+          # Treat each first-level folder as a project collection. Standalone root files become individual projects.
+          grouped = {}
+          for p in py_files:
+              rel = p.relative_to(root)
+              key = rel.parts[0] if len(rel.parts) > 1 else f"__root__/{p.stem}"
+              grouped.setdefault(key, []).append(p)
+
+          projects = []
+          for key, files in sorted(grouped.items(), key=lambda item: item[0].lower()):
+              relative_paths = [str(p.relative_to(root)).replace("\\", "/") for p in files]
+              sample = []
+              for p in files:
+                  try:
+                      sample.append(p.read_text(encoding="utf-8", errors="replace")[:50000])
+                  except Exception:
+                      pass
+              combined = "\n".join(sample)
+              folder_name = key.split("/")[-1] if key.startswith("__root__/") else key
+              title = clean_name(folder_name)
+              parent_readmes = []
+              if not key.startswith("__root__/"):
+                  folder = root / key
+                  if folder.is_dir():
+                      parent_readmes = [q for q in [folder / "README.md", folder / "readme.md", folder / "README.txt"] if q.exists()]
+              description = ""
+              if parent_readmes:
+                  try:
+                      description = parent_readmes[0].read_text(encoding="utf-8", errors="replace").strip()[:700]
+                  except Exception:
+                      pass
+              projects.append({
+                  "id": re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-"),
+                  "title": title,
+                  "category": category_for(relative_paths, combined),
+                  "description": description or f"{len(files)} Python source file(s) from the original coursework archive.",
+                  "fileCount": len(files),
+                  "sourceFiles": [
+                      {
+                          "name": Path(path).name,
+                          "path": "projects/" + path,
+                          "lines": next((len((root / path).read_text(encoding="utf-8", errors="replace").splitlines()) for _ in [0]), 0),
+                          "bytes": (root / path).stat().st_size
+                      }
+                      for path in relative_paths
+                  ],
+                  "searchText": (title + " " + " ".join(relative_paths) + " " + combined[:3000]).lower()
+              })
+
+          catalog = {
+              "generatedFrom": "Python Course Reviews (1).rar",
+              "totalProjects": len(projects),
+              "totalPythonFiles": len(py_files),
+              "categories": sorted({p["category"] for p in projects}),
+              "projects": projects
+          }
+          Path("project-catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
+
+          print("=== PYTHON ARCHIVE INSPECTION ===")
+          print(f"Archive files extracted: {len(all_files)}")
+          print(f"Python source files: {len(py_files)}")
+          print(f"Project groups: {len(projects)}")
+          print("Categories:")
+          for category in catalog["categories"]:
+              count = sum(1 for p in projects if p["category"] == category)
+              print(f"  - {category}: {count} projects")
+          print("PROJECTS:")
+          for p in projects:
+              print(f"  [{p['category']}] {p['title']} | {p['fileCount']} source file(s)")
+              for f in p["sourceFiles"]:
+                  print(f"      {f['path']} ({f['lines']} lines)")
+          PY
+
+      - name: Commit extracted projects and catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects project-catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Import and catalog Python coursework projects"
+            git push
+          else
+            echo "No extracted project changes to commit."
+          fi
