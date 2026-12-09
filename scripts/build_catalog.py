@@ -124,7 +124,7 @@ def extract_libraries(files: list[dict]) -> list[str]:
     modules = set()
     for file in files:
         for line in file["code"].splitlines():
-            match = re.match(r"\\s*(?:import|from)\\s+([A-Za-z_]\\w*(?:\\.[A-Za-z_]\\w*)*)", line)
+            match = re.match(r"\s*(?:import|from)\s+([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)", line)
             if match:
                 modules.add(match.group(1).split(".")[0])
     return sorted(modules, key=str.lower)
