@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:48:47.290673+00:00",
+  "generatedAt": "2026-12-09T09:49:34.903535+00:00",
   "source": "https://github.com/saaeiddev/python-course-projects",
   "repository": "saaeiddev/Python",
   "totalProjects": 38,
@@ -68,8 +68,10 @@
           "bytes": 58
         }
       ],
-      "libraries": [],
-      "keywords": "10.py automation & utilities"
+      "libraries": [
+        "datetime"
+      ],
+      "keywords": "10.py datetime automation & utilities"
     },
     {
       "id": "review-till-14th-class-automation-utilities",
@@ -98,8 +100,10 @@
           "bytes": 395
         }
       ],
-      "libraries": [],
-      "keywords": "date_time_library_1.py date_time_library_2.py automation & utilities"
+      "libraries": [
+        "datetime"
+      ],
+      "keywords": "date_time_library_1.py date_time_library_2.py datetime automation & utilities"
     },
     {
       "id": "review-till-15th-class-automation-utilities",
@@ -120,8 +124,12 @@
           "bytes": 604
         }
       ],
-      "libraries": [],
-      "keywords": "threading.py automation & utilities"
+      "libraries": [
+        "re",
+        "threading",
+        "time"
+      ],
+      "keywords": "threading.py re threading time automation & utilities"
     },
     {
       "id": "review-till-16th-class-automation-utilities",
@@ -150,8 +158,13 @@
           "bytes": 525
         }
       ],
-      "libraries": [],
-      "keywords": "12.py 5.py automation & utilities"
+      "libraries": [
+        "datetime",
+        "random",
+        "threading",
+        "time"
+      ],
+      "keywords": "12.py 5.py datetime random threading time automation & utilities"
     },
     {
       "id": "review-till-17th-class-automation-utilities",
@@ -172,8 +185,11 @@
           "bytes": 525
         }
       ],
-      "libraries": [],
-      "keywords": "threading 1.py automation & utilities"
+      "libraries": [
+        "threading",
+        "time"
+      ],
+      "keywords": "threading 1.py threading time automation & utilities"
     },
     {
       "id": "review-till-12th-class-data-analysis-visualization",
@@ -226,8 +242,13 @@
           "bytes": 551
         }
       ],
-      "libraries": [],
-      "keywords": "11.py 12.py 14.py 16.py reviews_pandas_library.py data analysis & visualization"
+      "libraries": [
+        "datetime",
+        "numpy",
+        "pandas",
+        "time"
+      ],
+      "keywords": "11.py 12.py 14.py 16.py reviews_pandas_library.py datetime numpy pandas time data analysis & visualization"
     },
     {
       "id": "review-till-14th-class-data-analysis-visualization",
@@ -280,8 +301,11 @@
           "bytes": 1610
         }
       ],
-      "libraries": [],
-      "keywords": "numpy & pandas data science.py numpy & pandas libraries 1.py numpy & pandas libraries 2.py numpy & pandas libraries 3.py numpy & pandas.py data analysis & visualization"
+      "libraries": [
+        "numpy",
+        "pandas"
+      ],
+      "keywords": "numpy & pandas data science.py numpy & pandas libraries 1.py numpy & pandas libraries 2.py numpy & pandas libraries 3.py numpy & pandas.py numpy pandas data analysis & visualization"
     },
     {
       "id": "review-till-15th-class-data-analysis-visualization",
@@ -358,8 +382,16 @@
           "bytes": 623
         }
       ],
-      "libraries": [],
-      "keywords": "3.py 4.py 5.py 7.py library_matplotlib_charts1.py library_matplotlib_charts2.py library_matplotlib_charts3.py matplotlib library charts.py data analysis & visualization"
+      "libraries": [
+        "datetime",
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "random",
+        "requests",
+        "time"
+      ],
+      "keywords": "3.py 4.py 5.py 7.py library_matplotlib_charts1.py library_matplotlib_charts2.py library_matplotlib_charts3.py matplotlib library charts.py datetime matplotlib numpy pandas random requests time data analysis & visualization"
     },
     {
       "id": "review-till-16th-class-data-analysis-visualization",
@@ -396,8 +428,15 @@
           "bytes": 825
         }
       ],
-      "libraries": [],
-      "keywords": "11.py 15.py 4.py data analysis & visualization"
+      "libraries": [
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "random",
+        "requests",
+        "time"
+      ],
+      "keywords": "11.py 15.py 4.py matplotlib numpy pandas random requests time data analysis & visualization"
     },
     {
       "id": "review-till-17th-class-data-analysis-visualization",
@@ -514,8 +553,14 @@
           "bytes": 368
         }
       ],
-      "libraries": [],
-      "keywords": "14.py 15.py a_2_.py b_reviewsss.py bb_reviewss.py kaggle_data.py kaggle_data_1.py kaggle_data_2.py kaggle_data_3.py np & pd & plt.py np & pd.py rb_.py rrr.py data analysis & visualization"
+      "libraries": [
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "requests",
+        "time"
+      ],
+      "keywords": "14.py 15.py a_2_.py b_reviewsss.py bb_reviewss.py kaggle_data.py kaggle_data_1.py kaggle_data_2.py kaggle_data_3.py np & pd & plt.py np & pd.py rb_.py rrr.py matplotlib numpy pandas requests time data analysis & visualization"
     },
     {
       "id": "review-till-15th-class-databases-sql",
@@ -552,8 +597,10 @@
           "bytes": 517
         }
       ],
-      "libraries": [],
-      "keywords": "connection.py select data functions.py update data functions.py databases & sql"
+      "libraries": [
+        "psycopg2"
+      ],
+      "keywords": "connection.py select data functions.py update data functions.py psycopg2 databases & sql"
     },
     {
       "id": "review-till-16th-class-databases-sql",
@@ -766,8 +813,10 @@
           "bytes": 510
         }
       ],
-      "libraries": [],
-      "keywords": "1.py 13.py 14.py 16.py 17.py 18.py 19.py 2.py 22.py 6.py 7.py 8.py database_sql_host.py review_database.py reviews_______database.py reviews__database.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviewss___database.py reviewss_database.py reviewsss_database.py select data functions.py update data functions.py databases & sql"
+      "libraries": [
+        "psycopg2"
+      ],
+      "keywords": "1.py 13.py 14.py 16.py 17.py 18.py 19.py 2.py 22.py 6.py 7.py 8.py database_sql_host.py review_database.py reviews_______database.py reviews__database.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviewss___database.py reviewss_database.py reviewsss_database.py select data functions.py update data functions.py psycopg2 databases & sql"
     },
     {
       "id": "review-till-17th-class-databases-sql",
@@ -1076,8 +1125,16 @@
           "bytes": 300
         }
       ],
-      "libraries": [],
-      "keywords": "10.py 11.py 12.py 17.py 18.py 19.py 6.py 7.py 8.py 9.py _file.py a__database.py cdgh.py d_database_reviews.py d_database_reviews_2.py d_database_reviews_3.py database 1.py database 2.py dd_2.py dd_3.py dd___.py review__database_17th_18.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviews_database_18-2.py reviewss___database.py reviewss_database.py reviewss_database_smart.py reviewss_database_smart_2.py reviewss_database_smart_3.py reviewss_database_smart_4.py reviewsss_database.py sql_db.py sql_db_2.py sql_db_3.py databases & sql"
+      "libraries": [
+        "matplotlib",
+        "numpy",
+        "pandas",
+        "psycopg2",
+        "random",
+        "requests",
+        "time"
+      ],
+      "keywords": "10.py 11.py 12.py 17.py 18.py 19.py 6.py 7.py 8.py 9.py _file.py a__database.py cdgh.py d_database_reviews.py d_database_reviews_2.py d_database_reviews_3.py database 1.py database 2.py dd_2.py dd_3.py dd___.py review__database_17th_18.py reviews__database16-1.py reviews_database.py reviews_database16.py reviews_database_16-2.py reviews_database_18-2.py reviewss___database.py reviewss_database.py reviewss_database_smart.py reviewss_database_smart_2.py reviewss_database_smart_3.py reviewss_database_smart_4.py reviewsss_database.py sql_db.py sql_db_2.py sql_db_3.py matplotlib numpy pandas psycopg2 random requests time databases & sql"
     },
     {
       "id": "review-till-7th-class-desktop-applications-gui",
@@ -1098,8 +1155,11 @@
           "bytes": 616
         }
       ],
-      "libraries": [],
-      "keywords": "12.py desktop applications & gui"
+      "libraries": [
+        "os",
+        "tkinter"
+      ],
+      "keywords": "12.py os tkinter desktop applications & gui"
     },
     {
       "id": "review-till-6th-class-games-interactive-projects",
@@ -1428,8 +1488,10 @@
           "bytes": 2650
         }
       ],
-      "libraries": [],
-      "keywords": "21.py 3.py 9.py class and inheritance.py object-oriented programming"
+      "libraries": [
+        "random"
+      ],
+      "keywords": "21.py 3.py 9.py class and inheritance.py random object-oriented programming"
     },
     {
       "id": "review-till-17th-class-object-oriented-programming",
@@ -1538,8 +1600,10 @@
           "bytes": 1258
         }
       ],
-      "libraries": [],
-      "keywords": "20.py 21.py 22.py a__class and inheritance.py c_class_bank.py c_class_car.py c_class_points.py ljghhb.py pgc_1.py pgc_2.py t_1.py tfhb.py object-oriented programming"
+      "libraries": [
+        "random"
+      ],
+      "keywords": "20.py 21.py 22.py a__class and inheritance.py c_class_bank.py c_class_car.py c_class_points.py ljghhb.py pgc_1.py pgc_2.py t_1.py tfhb.py random object-oriented programming"
     },
     {
       "id": "review-till-9th-class-object-oriented-programming",
@@ -1680,8 +1744,10 @@
           "bytes": 343
         }
       ],
-      "libraries": [],
-      "keywords": "11.py 11_1.py bank(class).py bank_account.py bank_account9.py bank_class.py class 10.py class 6.py class 7.py class 9th 2.py class 9th 3.py class 9th_1.py class2.py class3.py human(class).py main.py object-oriented programming"
+      "libraries": [
+        "self"
+      ],
+      "keywords": "11.py 11_1.py bank(class).py bank_account.py bank_account9.py bank_class.py class 10.py class 6.py class 7.py class 9th 2.py class 9th 3.py class 9th_1.py class2.py class3.py human(class).py main.py self object-oriented programming"
     },
     {
       "id": "review-till-12th-class-python-fundamentals-algorithms",
@@ -1734,8 +1800,12 @@
           "bytes": 285
         }
       ],
-      "libraries": [],
-      "keywords": "15.py 7.py 8.py 9.py strong_password.py python fundamentals & algorithms"
+      "libraries": [
+        "random",
+        "string",
+        "time"
+      ],
+      "keywords": "15.py 7.py 8.py 9.py strong_password.py random string time python fundamentals & algorithms"
     },
     {
       "id": "review-till-14th-class-python-fundamentals-algorithms",
@@ -1772,8 +1842,12 @@
           "bytes": 106
         }
       ],
-      "libraries": [],
-      "keywords": "strong_password.py time_library.py time_library_2.py python fundamentals & algorithms"
+      "libraries": [
+        "random",
+        "string",
+        "time"
+      ],
+      "keywords": "strong_password.py time_library.py time_library_2.py random string time python fundamentals & algorithms"
     },
     {
       "id": "review-till-15th-class-python-fundamentals-algorithms",
@@ -1794,8 +1868,10 @@
           "bytes": 86
         }
       ],
-      "libraries": [],
-      "keywords": "re.py python fundamentals & algorithms"
+      "libraries": [
+        "re"
+      ],
+      "keywords": "re.py re python fundamentals & algorithms"
     },
     {
       "id": "review-till-16th-class-python-fundamentals-algorithms",
@@ -1950,8 +2026,11 @@
           "bytes": 400
         }
       ],
-      "libraries": [],
-      "keywords": "1.py 16.py 2.py 3.py 4.py 4_1.py 4_2.py 4_3.py 5.py 5_1.py fdbg.py ff.py fun_.py r_.py rr__.py python fundamentals & algorithms"
+      "libraries": [
+        "random",
+        "time"
+      ],
+      "keywords": "1.py 16.py 2.py 3.py 4.py 4_1.py 4_2.py 4_3.py 5.py 5_1.py fdbg.py ff.py fun_.py r_.py rr__.py random time python fundamentals & algorithms"
     },
     {
       "id": "review-till-5th-class-python-fundamentals-algorithms",
@@ -2108,8 +2187,10 @@
           "bytes": 186
         }
       ],
-      "libraries": [],
-      "keywords": "data_types_in_python.py dictionary.py dynamical_data_type.py function.py index.py input.py libraries(random).py libraries(random)2.py libraries(random)3.py lists.py lists2.py log_file_open(text).py log_file_open(text)2.py ord.py random_randint.py randomrandintrandom.py variable_and_data.py wfg.py python fundamentals & algorithms"
+      "libraries": [
+        "random"
+      ],
+      "keywords": "data_types_in_python.py dictionary.py dynamical_data_type.py function.py index.py input.py libraries(random).py libraries(random)2.py libraries(random)3.py lists.py lists2.py log_file_open(text).py log_file_open(text)2.py ord.py random_randint.py randomrandintrandom.py variable_and_data.py wfg.py random python fundamentals & algorithms"
     },
     {
       "id": "review-till-6th-class-python-fundamentals-algorithms",
@@ -2178,8 +2259,10 @@
           "bytes": 591
         }
       ],
-      "libraries": [],
-      "keywords": "1.py 2.py 3.py 4.py 5.py 6.py 7.py python fundamentals & algorithms"
+      "libraries": [
+        "random"
+      ],
+      "keywords": "1.py 2.py 3.py 4.py 5.py 6.py 7.py random python fundamentals & algorithms"
     },
     {
       "id": "review-till-7th-class-python-fundamentals-algorithms",
@@ -2328,8 +2411,11 @@
           "bytes": 192
         }
       ],
-      "libraries": [],
-      "keywords": "10.py 11.py 13.py 17.py 2.py 3.py 4.py 5.py 6.py 7.py 8.py efwerf.py time_library.py time_library3.py time_library_2.py time_library_4.py time_library_5.py python fundamentals & algorithms"
+      "libraries": [
+        "random",
+        "time"
+      ],
+      "keywords": "10.py 11.py 13.py 17.py 2.py 3.py 4.py 5.py 6.py 7.py 8.py efwerf.py time_library.py time_library3.py time_library_2.py time_library_4.py time_library_5.py random time python fundamentals & algorithms"
     },
     {
       "id": "review-till-12th-class-web-development-apis",
@@ -2350,8 +2436,12 @@
           "bytes": 2021
         }
       ],
-      "libraries": [],
-      "keywords": "6.py web development & apis"
+      "libraries": [
+        "random",
+        "requests",
+        "time"
+      ],
+      "keywords": "6.py random requests time web development & apis"
     },
     {
       "id": "review-till-14th-class-web-development-apis",
@@ -2372,8 +2462,12 @@
           "bytes": 2021
         }
       ],
-      "libraries": [],
-      "keywords": "reviews.py web development & apis"
+      "libraries": [
+        "random",
+        "requests",
+        "time"
+      ],
+      "keywords": "reviews.py random requests time web development & apis"
     },
     {
       "id": "review-till-15th-class-web-development-apis",
@@ -2394,8 +2488,10 @@
           "bytes": 111
         }
       ],
-      "libraries": [],
-      "keywords": "6.py web development & apis"
+      "libraries": [
+        "requests"
+      ],
+      "keywords": "6.py requests web development & apis"
     },
     {
       "id": "review-till-16th-class-web-development-apis",
@@ -2416,8 +2512,10 @@
           "bytes": 127
         }
       ],
-      "libraries": [],
-      "keywords": "10.py web development & apis"
+      "libraries": [
+        "requests"
+      ],
+      "keywords": "10.py requests web development & apis"
     },
     {
       "id": "review-till-7th-class-web-development-apis",
@@ -2518,8 +2616,11 @@
           "bytes": 126
         }
       ],
-      "libraries": [],
-      "keywords": "1.py 14.py 15.py 16.py 18.py 19.py 20.py 21.py 9.py requests.py requests_2.py web development & apis"
+      "libraries": [
+        "random",
+        "requests"
+      ],
+      "keywords": "1.py 14.py 15.py 16.py 18.py 19.py 20.py 21.py 9.py requests.py requests_2.py random requests web development & apis"
     },
     {
       "id": "review-till-8th-class-web-development-apis",
@@ -2548,8 +2649,10 @@
           "bytes": 160
         }
       ],
-      "libraries": [],
-      "keywords": "2.py main.py web development & apis"
+      "libraries": [
+        "requests"
+      ],
+      "keywords": "2.py main.py requests web development & apis"
     },
     {
       "id": "review-till-9th-class-web-development-apis",
@@ -2570,8 +2673,10 @@
           "bytes": 288
         }
       ],
-      "libraries": [],
-      "keywords": "requests.py web development & apis"
+      "libraries": [
+        "requests"
+      ],
+      "keywords": "requests.py requests web development & apis"
     }
   ]
 }
